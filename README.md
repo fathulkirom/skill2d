@@ -48,9 +48,9 @@ Foundation charter and initial Code Illustrator draft exist. Unified roadmap est
 ## Primary priority: cost-efficient professional film production
 Economical coding models are the primary design target across all 19 competencies, not a fallback tier. Premium models are optional, never required or automatically selected. Preserve the same artistic and audiovisual acceptance criteria regardless of model price.
 
-- Keep core skill instructions concise; load only relevant references, recipes and examples.
+- Keep core instructions clear; load as much relevant context, references, recipes and examples as needed for quality. Do not impose artificial input, output, reasoning or cumulative token quotas on economical models. Allow sufficient exploration, implementation and repair. Provider context/output limits remain technical constraints; use checkpoints and continuation rather than sacrificing quality. Owner-approved spending limits remain binding; seek approval before exceeding them.
 - Decompose complex shots into bounded tasks with explicit inputs, outputs and acceptance checks.
-- Prefer proven, editable code techniques and deterministic calculations over repeated speculative generation.
+- Prefer proven, editable code techniques and deterministic calculations where appropriate; allow substantial original implementation and exploration when quality benefits.
 - Use lightweight previews, objective automated checks and targeted repairs before expensive final renders. Human or capable visual review remains necessary for artistic acceptance.
 - Preserve approved work and reuse applicable knowledge without forcing repetitive visual templates.
 - Record reusable lessons, failure causes and correction methods; avoid redundant context and duplicated instructions.
