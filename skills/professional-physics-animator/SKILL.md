@@ -18,3 +18,11 @@ Test free fall against analytic reference, contact penetration, anchor drift, mo
 A bicycle brakes near a puddle while a person sets a partially filled cup on a table; include wheel-ground contact, splash timing, liquid settling and cloth response. Compare analytic/authored and numerical approaches where appropriate. Record actual visual evidence, physical assumptions, tolerances, cost and time. NOT_RUN.
 ## Research
 External liabru/matter-js README and src/constraint/Constraint.js blob b4c86b3d83fe170cc0289983ddb88cdda5673c52 inspected in part for distance constraints, stiffness, damping, inverse mass and timestep stability. This is an implementation reference, not an external agent skill benchmark. Independently authored principles; no code, assets or engine imported. License verification and comparative external skill research pending. Actual benchmark NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03 action, S11 units, S37 material/contact geometry.
+- Proposed writes: physical trajectories, contact events and simulation assumptions.
+- Coordinate with: S08/S09/S39/S40/S17.
+- Invariant: physics timestep is independent of render FPS; authored exceptions require explicit intent and no unsupported accuracy claims.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
