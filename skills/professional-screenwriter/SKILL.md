@@ -37,3 +37,11 @@ Original exercise: a father sets two cups on a table each morning; after his dau
 ## External research
 Candidate: https://github.com/jtydhr88/screenwriting-skills ; sw-dialogue (blob c2c01466f83b7136a741d22dcdbebb43788618f9), sw-story-structure and sw-scene-craft were accessed; full companion reference audit and immutable revision capture pending. MIT applies to upstream original work, not third-party quotations (see upstream LICENSE and NOTICE). No upstream text, examples or assets vendored. Adapt general craft principles independently. Do not force fixed act ratios, mandatory conflict, or scene counts.
 Benchmark under ../../benchmarks/EXTERNAL_SKILL_PROTOCOL.md. Actual comparative runs NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: approved canon, audience and factual evidence.
+- Proposed writes: semantic beats, claim qualifications, spoken text proposals and intent.
+- Coordinate with: S02/S03/S14/S17.
+- Invariant: Estimates never override measured approved audio; difficult visuals do not authorize script changes.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
