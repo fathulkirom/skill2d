@@ -18,3 +18,11 @@ Record asset origin, author, license, attribution, commercial permissions, voice
 Code-drawn cafe scene: footsteps approach, door opens, rain becomes muffled, chair moves, cup contacts table, conversation pauses. Compare generic effects against material-specific Foley and spatial ambience with restrained music. Test contact sync, intelligibility, silence, loudness and actual listening. Record model, time, cost and rights. NOT_RUN.
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-sound-designer/references/playbook.md inspected. salomonMuriel/media-production-skills README blob 22e3b3483b35368f30fbeb5477c41629fc044ec3 and skills/sound-design/SKILL.md blob dd9d5102965782db3c6f36a340ef5483c7e3d9ce inspected. External skill is primarily non-video audio and delegates film sound to cinetic; direct cinetic inspection pending. Independently adapt transient alignment, stem mixing, splice comparison and encoded-output measurement. Reject fixed SFX gain/density, mandatory ducking amounts, paid judges and one-review limits. MIT claimed in README, license file not verified. No upstream code or assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01 approved speech, S09 contact events, S14 timeline and S41 acoustic world state.
+- Proposed writes: measured alignment, cue sheet, stems and mix proposals.
+- Coordinate with: S08/S14/S16/S18/S19.
+- Invariant: Preserve locked source audio and rights; measured sample onset and decoded sync govern sound placement.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
