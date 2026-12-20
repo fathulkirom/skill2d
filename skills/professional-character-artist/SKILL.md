@@ -5,6 +5,7 @@ description: Design original full-body human characters with coherent anatomy, f
 # S06 Professional Character Artist — draft 0.1
 Follow art direction and project locks. Use economical models without artificial token limits. Draw entirely through code, no stickman default, generated sprites, external visual assets or 3D models.
 ## Identity and anatomy
+For detailed anatomical masses and pose-dependent contour construction, read [S20](../professional-human-anatomy-artist/SKILL.md). This skill integrates those techniques into complete character design, rather than defining competing anatomical rules.
 Define individual stature, build, age, posture, silhouette, facial landmarks, hairline and clothing. Use measured character-local landmarks, not a universal head-count or gender stereotype. Establish gesture, ribcage and pelvis masses, shoulder girdle, limb lengths and joint positions. Refine asymmetric organic contours around anatomical landmarks; preserve elbow, knee, wrist and ankle structure during bending. Separate physical proportions from projected lengths. Use pose-specific 2D contours and view variants for foreshortening.
 ## Face and expression
 Construct cranium and jaw as coherent shapes. Establish face centerline, brow, eyes, nose, mouth, ears and chin in each view. Shift visible landmarks and occlusion consistently when turning; do not slide features across a flat oval. Design neutral and motivated expressions with coordinated eyelids, brows, cheeks and mouth. Maintain identity across expressions, lighting and framing.
