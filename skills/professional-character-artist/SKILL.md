@@ -18,3 +18,11 @@ Create original front/profile/three-quarter and expression studies as required b
 Design two distinct adults with different builds and clothing, show each standing, sitting, turning and holding a cup. Evaluate identity, anatomical credibility, contact, contour continuity and readability. No fixed revision limit. Record actual results or NOT_RUN.
 ## Research
 External arlinamid/draw-better-svg SKILL.md blob ff0aa350836870728c2cd538a0fa8df445ceab40 and references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected (latter partially). Independently adapt landmark-based construction and joint/view checks; explicitly exclude implicit 3D skeleton, ray marching, bundled code, fixed anatomical ratios and mandatory review server. MIT metadata observed; license file verification pending. No external source text or assets vendored. Actual benchmark NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S04/S30 identity and S20 anatomy, S08 pose requirements.
+- Proposed writes: character contours, attachment landmarks and view-specific variants.
+- Coordinate with: S08/S21/S23/S27.
+- Invariant: Preserve intrinsic identity and distinguish projected limb length from physical length.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
