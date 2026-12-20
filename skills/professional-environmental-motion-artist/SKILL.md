@@ -22,3 +22,11 @@ Render actual footage with and without supporting motion, compare matched timing
 A cafe and adjoining street transition from calm to a gust and rain: fan rotates, steam rises, curtain responds to door opening, pedestrians and bicycle pass, puddle ripples and window light changes. Include a quiet conversational beat and reverse shot. Compare static background, generic independent loops and causal state-aware motion at matched duration and camera. Assess narrative focus, naturalness, spatial continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S09 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f partially inspected. Independently adapt stable moving-part IDs, deliberate pivots, overlapping action and loop seam checks. Reject logo-specific timing presets, mandatory shared periods, fixed motion budgets and CSS-only workflow. Independent environmental-motion skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S09 choreography, S31–S39 environment states, S14 timing.
+- Proposed writes: causal ambient motion, mechanical state and event schedules.
+- Coordinate with: S12/S16/S17/S18/S41.
+- Invariant: shared forcing and event IDs govern coupled effects; collaboration cycles are not unsolved causal loops.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
