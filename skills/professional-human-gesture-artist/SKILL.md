@@ -3,7 +3,7 @@ name: professional-human-gesture-artist
 description: Direct and implement expressive human posture, gesture and nonverbal acting through original full-code 2D animation.
 ---
 # S22 Professional Human Gesture Artist — draft 0.1
-Extend S03, S08, S09, S20 and S21. Existing Remotion/FFmpeg, original SVG/Canvas/TypeScript; no new engine, 3D models or external visual assets. Economical models first without artificial token or revision ceilings.
+Extend S03, S08, S09, S20 and S21. Existing Remotion/FFmpeg, original SVG/Canvas/TypeScript; no new engine, 3D models or unlicensed external assets. Economical models first without artificial token or revision ceilings.
 ## Performance intent
 For each beat identify character objective, stimulus, knowledge, relationship, attention, physical constraints and change. Select observable behavior rather than a generic emotion preset. Consider restrained, expressive and deliberately ambiguous alternatives. Culture, individual habits, disability and context affect gesture; never infer personality, deception or emotion with certainty from posture alone.
 ## Pose and gesture
@@ -14,6 +14,8 @@ Author local joint landmarks and pose-specific contours. Use [S29](../profession
 Use the shared narrative event and actor-specific knowledge, not a common emotional clock. Listeners may anticipate, misunderstand, conceal or react later when justified; coordinate facial and body cues without forcing synchronous peaks. Track each actor independently: gaze target, listening, turn-taking, reaction latency, personal distance, reach and physical contact. Coordinate two-person handoff via shared prop world anchor and ownership transition. Respect individual movement range and established characterization. Stillness, hesitation and incomplete gestures may convey more than constant movement. Preserve pose, velocity, gaze and support state across cuts unless motivated discontinuity.
 ## Evidence and repair
 Render silhouette/key pose studies and actual continuous footage. Review muted for readability, with audio for timing, and consecutive frames for contact and contour defects. Check support drift, reach, joint continuity, unintended clipping, repeated gesture patterns and audience comprehension. Use matched alternatives and record observed defects, root cause and retest. Do not infer artistic PASS from pose sheets alone; mark unavailable playback NOT_RUN.
+
+At the intended framing, distinguish the gesture's purpose before exposing the hand. If the beat has no hand-object action, a quiet hand hidden by the table or resting with clear support may be more readable than a staged reach. Keep one palm contour, use only the digits visible from the chosen view, and repair silhouette or blocking before layering extra finger lines. Verify sleeve continuity and table contact in the composite.
 ## Original benchmark
 Two adults at a cafe: one asks a difficult question, the other pauses, shifts weight, looks away, begins a gesture then withdraws it, and passes a cup. Compare generic synchronized gestures against motivated individual performances with identical dialogue and framing. Evaluate readability, contact, identity, timing and naturalness; record model, cost and time. NOT_RUN.
 ## Research
