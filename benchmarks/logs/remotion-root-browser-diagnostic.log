@@ -1,0 +1,9 @@
+Remotion 4.0.550 API selectComposition diagnostic, isolated temporary console markers, 8-second timeout.
+BROWSER error A05_ENTRY_EXECUTED
+BROWSER error A05_ROOT_REGISTER_CALLED
+BROWSER error A05_ROOT_RENDER
+BROWSER error A05_COMPS_BEGIN
+BROWSER error Uncaught Error: A delayRender() "Waiting for root component to load" was called but not cleared after 6000ms.
+SELECT_ERROR A delayRender() "Waiting for root component to load" ...
+
+Interpretation: entry code ran, registerRoot() returned, React root component ran, and RegisteredCompositions began. Root-ready callback still did not complete. The official generic troubleshooting suggestion that the entry point simply does not call registerRoot() is not sufficient to explain this run. Specific failure remains unresolved. Temporary console markers were reverted; no credential or private data was recorded.
