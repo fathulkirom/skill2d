@@ -1,0 +1,19 @@
+# I07 Cross-Skill Knowledge Sharing v1
+Normative extension of AGENTS.md and I02–I06. Knowledge is reusable guidance, not canonical episode state, permission, or proof of execution. No new engine, mandatory database, external asset bank or paid service.
+## Knowledge types and scope
+Theory, technique, mathematical model, implementation pattern, diagnostic, failure case, artistic option, benchmark observation, and verified repair. Distinguish general principle, conditional technique, project convention, shot-specific decision and unverified hypothesis. A technique may apply to multiple domains without being copied into each skill.
+## Canonical knowledge record
+Use stable knowledge ID, revision, title, owning competency or shared location, relevant skill IDs, semantic aliases, prerequisites, assumptions, units, applicability, contraindications, source provenance (URL/path and immutable revision when available), license/rights status, evidence references, validation status and supersession links. Separate original explanation from external material. Do not copy unlicensed source or claim verification absent evidence. Store secrets and private project data outside reusable public knowledge.
+## Sharing and discovery
+Reference canonical knowledge by ID/path and revision where reproducibility matters. Use I05 discovery and I04 state routes to find relevant producers and consumers. Read full relevant guidance before applying; do not infer validity from tags. A consumer adapts the technique to its scope and records any departures. If duplicate guidance conflicts, compare provenance, assumptions, scope and evidence via I06; consolidate only when equivalent, preserve meaningful alternatives. Avoid mandatory all-to-all links and repeated copies.
+## Transfer and feedback
+Capture observed defect, baseline, causal hypothesis, intervention, comparison and residual risks. Separate observations from interpretation. Share with affected competencies using explicit applicability and invalidation conditions. A local repair is not automatically a universal rule; generalization requires independent examples and clean controls. Proposed guidance remains draft until relevant evidence supports it. Update canonical reference and notify affected consumers through repository changes and dependency review; no claim of automatic runtime notification. Preserve approved production state and revalidate affected proofs before adopting changed guidance.
+## Illustrative transfer cases (NOT_RUN)
+- Hand grip: S25/S23 share local anchors and contact constraints with S08/S29/S37; S19 checks sliding and silhouette. One object transform, not duplicate tracks.
+- Foot contact: S24/S26 share world anchor and event timing with S39/S16/S17; camera motion does not change world contact.
+- Atmosphere: S45/S12 share medium transmission with S46/S43/S47; avoid applying attenuation twice.
+- Audio timing: S17/S14 share rational frame/sample mapping with S08/S15/S18; preserve approved audio.
+- Texture: S44/S27 share surface-local coordinates and deterministic seeds with S05/S18; avoid screen-space crawling.
+- Negative result: an excessive camera move obscures action in one shot; retain scoped evidence rather than prohibit camera motion globally.
+## Validation and scale
+Check unique IDs, resolvable references, revision compatibility, explicit assumptions, provenance and rights, no circular normative authority, and consumer-specific applicability. Benchmark transfer against isolated skill use with matched tasks and actual outputs; record defects, quality, repair effort and actual resource use. No artificial token, skill or revision quotas. I08 will define integrated acceptance and I09 learning promotion; until tested, evidence status remains NOT_RUN. New knowledge may live in existing skill references; shared records are optional when a canonical source already exists.
