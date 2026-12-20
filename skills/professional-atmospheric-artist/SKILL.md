@@ -20,3 +20,11 @@ Render clear air, layered haze, local fog, occluded shafts and moving smoke with
 A tropical forest at dawn opens onto a cafe interior: layered mist, sun through foliage, window shaft interrupted by a moving adult, steam above a cup and clearing exterior. Include quiet clear-air control and lateral camera movement. Compare generic overlays with depth-aware atmosphere and motivated illumination at matched timing. Assess depth, focal clarity, occlusion, naturalness, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S43 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f partially inspected. Independently adapt bounded masks, layered gradients, motivated rays and renderer-specific color checks. Reject fixed opacity, fixed ray counts, universal fog recipes and unsupported portability. Independent atmospheric skill comparison, optical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S38 weather, S12 source ledger, S42 distances and S40 emission events.
+- Proposed writes: medium density, transmission and scattering approximations.
+- Coordinate with: S16/S43/S46/S47/S17.
+- Invariant: Use shared medium and light state; avoid double attenuation between passes and distinguish subjective atmosphere.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
