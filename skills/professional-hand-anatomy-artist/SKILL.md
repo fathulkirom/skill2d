@@ -18,3 +18,11 @@ Test open hand, fist, pinch, pointing, palm/back/side views, grip and release, w
 A clothed adult writes a note, picks up a handled cup, types a short message and hands the cup to another adult. Compare generic mitten/segmented fingers against pose-dependent contours and object-specific grip anchors with identical framing and timing. Measure contact residual, silhouette readability, naturalness, render time and cost. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S23 inspected. Independently adapt knuckle landmarks, finger articulation and contact constraints. Reject upstream 3D skeleton, ray marching and fixed anatomical ratios. Independent hand anatomy and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S20 anatomy, S23 rig, S37 object geometry and S22 intent.
+- Proposed writes: hand contours, grip anchors and release events.
+- Coordinate with: S08/S29/S17/S41.
+- Invariant: One shared prop transform and ownership transition; occluded digits need not be visible.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
