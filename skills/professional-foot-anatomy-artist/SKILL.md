@@ -18,3 +18,11 @@ Test barefoot and shod standing, heel strike, flat support, toe-off, tiptoe, sta
 An adult in flexible shoes walks across a sidewalk, climbs a step, pivots and stops; a second barefoot adult rises onto toes and steps onto a mat. Compare rigid foot rotation against articulated contact-aware contours with matched timing and camera. Measure anchor drift, penetration, naturalness, render time and cost. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S24 inspected. Independently adapt ankle landmarks, heel/instep construction and terrain contact. Reject upstream 3D skeleton, ray marching and fixed ratios. Independent foot anatomy/biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S20 foot anatomy, S24 gait, S11 terrain and S27 footwear.
+- Proposed writes: sole contours, heel/toe anchors and contact geometry.
+- Coordinate with: S23/S24/S29/S17.
+- Invariant: World support anchor stays consistent across camera changes; distinguish heel/toe roll from unintended sliding.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
