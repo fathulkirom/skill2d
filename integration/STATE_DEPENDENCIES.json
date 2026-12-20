@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "status": "proposed semantic routing, not validated production dependencies",
+  "flows": [
+    {
+      "state": "story.beat",
+      "proposers": [
+        "S01"
+      ],
+      "consumers": [
+        "S02",
+        "S03",
+        "S09",
+        "S14",
+        "S15",
+        "S17",
+        "S49",
+        "S50"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "design.identity",
+      "proposers": [
+        "S04",
+        "S06",
+        "S30",
+        "S49"
+      ],
+      "consumers": [
+        "S05",
+        "S08",
+        "S20",
+        "S21",
+        "S23",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S47"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "world.layout",
+      "proposers": [
+        "S07",
+        "S11",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S50"
+      ],
+      "consumers": [
+        "S03",
+        "S13",
+        "S24",
+        "S35",
+        "S36",
+        "S37",
+        "S39",
+        "S42",
+        "S48"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "action.contact",
+      "proposers": [
+        "S08",
+        "S10",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S29",
+        "S36",
+        "S37"
+      ],
+      "consumers": [
+        "S09",
+        "S16",
+        "S17",
+        "S27",
+        "S39",
+        "S40",
+        "S41",
+        "S46"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "weather.forcing",
+      "proposers": [
+        "S38"
+      ],
+      "consumers": [
+        "S10",
+        "S27",
+        "S28",
+        "S35",
+        "S36",
+        "S39",
+        "S40",
+        "S44",
+        "S45",
+        "S46",
+        "S17"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "camera.projection",
+      "proposers": [
+        "S13",
+        "S42"
+      ],
+      "consumers": [
+        "S05",
+        "S11",
+        "S20",
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S48"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "light.material",
+      "proposers": [
+        "S12",
+        "S44",
+        "S47"
+      ],
+      "consumers": [
+        "S05",
+        "S16",
+        "S43",
+        "S45",
+        "S46",
+        "S18"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "timeline.audio",
+      "proposers": [
+        "S14",
+        "S17"
+      ],
+      "consumers": [
+        "S08",
+        "S09",
+        "S13",
+        "S15",
+        "S16",
+        "S18",
+        "S21",
+        "S40",
+        "S41"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "render.evidence",
+      "proposers": [
+        "S18"
+      ],
+      "consumers": [
+        "S19",
+        "S41"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "continuity.state",
+      "proposers": [
+        "S41"
+      ],
+      "consumers": [
+        "S03",
+        "S09",
+        "S14",
+        "S30",
+        "S38",
+        "S50"
+      ],
+      "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    }
+  ]
+}
