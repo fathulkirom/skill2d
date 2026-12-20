@@ -18,3 +18,11 @@ Render silhouette/key pose studies and actual continuous footage. Review muted f
 Two adults at a cafe: one asks a difficult question, the other pauses, shifts weight, looks away, begins a gesture then withdraws it, and passes a cup. Compare generic synchronized gestures against motivated individual performances with identical dialogue and framing. Evaluate readability, contact, identity, timing and naturalness; record model, cost and time. NOT_RUN.
 ## Research
 WORLD-EXPLAINED .agents/skills/professional-animation-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected. Independently adapt motivation, silhouette, contact and overlapping action. Reject fixed lag, amplitude, loop and pose quotas. Additional independent gesture research, license verification and comparative benchmark pending; no upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03 objective, S21 gaze, S29 support and S17 cues.
+- Proposed writes: gesture poses, reaction timing and interaction proposals.
+- Coordinate with: S08/S23/S25/S24.
+- Invariant: Independent actor intent shares contact and ownership events; stillness is valid.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
