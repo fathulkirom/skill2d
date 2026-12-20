@@ -13,22 +13,34 @@ Develop professional illustration and animation capabilities for code-generated 
 - Preserve artistic freedom and avoid rigid templates.
 - Executor-neutral: Dot, Codex, OpenCode and other capable agents.
 
-## Roadmap
-1. Professional Code Illustrator
-2. Professional Character Artist
-3. Professional Environment Artist
-4. Professional Character Animator
-5. Professional Physics Animator
-6. Professional Spatial Designer
-7. Professional Lighting Artist
-8. Professional Cinematographer
-9. Professional Motion Designer
-10. Professional VFX Artist
-11. Professional Remotion Developer
-12. Professional Animation Auditor
+## Unified professional skill roadmap
+One repository integrates filmmaking and computational art. Roles are competencies, not separate agents or mandatory pipeline stages.
+
+1. Professional Screenwriter
+2. Professional Creative Director
+3. Professional Film Director
+4. Professional Art Director
+5. Professional Code Illustrator
+6. Professional Character Artist
+7. Professional Environment Artist
+8. Professional Character Animator
+9. Professional Animation Director
+10. Professional Physics Animator
+11. Professional Spatial Designer
+12. Professional Lighting and Material Artist
+13. Professional Cinematographer
+14. Professional Film Editor
+15. Professional Motion Graphics Designer
+16. Professional VFX Artist
+17. Professional Sound Designer
+18. Professional Remotion Developer
+19. Professional Film and Animation Auditor
+
+## Internal source adaptation
+Study the ten Adaptive Professional Film Production Skills V2 from fathulkirom/WORLD-EXPLAINED at commit cfeebda5601caa1227567012e7bfa55c6d535e55. Initial review covered AGENTS.md, skills/professional-film-production/README.md and ADAPTIVE_DIRECTION.md. Preserve adaptive creative decisions, narrative meaning, spatial and temporal continuity, actual audiovisual review and root-cause repair. Separate motion graphics from VFX implementation while maintaining shared art direction. Do not inherit episode-specific assignments, stickman constraints, retired engines or branch-specific production HOLD as universal policy. Respect the authority and locks of each consuming project. Source repository remains read-only. Individual role files, playbooks, contract, casebook and rights review remain pending; no upstream files copied.
 
 ## Adaptation protocol
 Work incrementally. Verify upstream repository, exact source revision, license and attribution before incorporating external material. Distinguish independently authored techniques from copied or adapted code. Do not copy unlicensed material. Each competency must cover principles, applicability, implementation examples, failure modes, corrections and acceptance criteria. Validate actual rendered motion where possible; mark untested examples explicitly. Do not claim visual quality from source inspection alone.
 
 ## Status
-Foundation charter only. External source audits, skill implementation and rendered benchmarks are pending. No production engine or external dependencies introduced. Do not modify other repositories as part of this project.
+Foundation charter and initial Code Illustrator draft exist. Unified roadmap established; individual film skill adaptation, deeper source audits and rendered benchmarks are pending. No production engine or external dependencies introduced. Do not modify other repositories as part of this project.
