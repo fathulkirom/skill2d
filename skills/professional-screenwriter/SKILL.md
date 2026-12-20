@@ -3,7 +3,7 @@ name: professional-screenwriter
 description: Develop and audit spoken narration, dialogue, dramatic structure, factual claims and visual narrative beats for full-code cinematic 2D films.
 ---
 
-# S01 Professional Screenwriter — draft 0.1
+# S01 Professional Screenwriter — draft 0.2
 
 Read project authority and approved inputs. Apply ../../playbooks/LOW_COST_PRODUCTION.md: economical model first, no artificial token limits, quality first. Do not change locked narration, audio, model or spending authorization.
 
@@ -25,3 +25,15 @@ Check opening promise/payoff, causal coherence, factual qualifications, natural 
 
 ## Source and status
 Independent adaptation informed by WORLD-EXPLAINED commit cfeebda5601caa1227567012e7bfa55c6d535e55, .agents/skills/professional-screenwriter/SKILL.md and references/playbook.md. Both inspected. No episode-specific examples or source files copied. Detailed recipes, additional references and actual model benchmarks pending.
+
+
+## Advanced narrative design
+For character-driven scenes, identify what each participant wants, what prevents it, their observable strategy and what changes after the encounter. Use action and reaction, including deliberate stillness. Do not impose conflict on contemplative or explanatory scenes.
+Track what the audience knows versus what characters know; select suspense, surprise or anticipation deliberately. Connect scenes through meaningful changes in action, sound, place or objects. Maintain a continuity ledger for character knowledge, possessions and physical state.
+For dialogue, test whether lines remain distinguishable without speaker labels. Replace redundant exposition with behavior when comprehension survives. Avoid stereotyped speech and forced poetic lines. Let a character's choice contradict their words when justified.
+For each difficult beat, explore alternative visual carriers: a concrete action, a changing environment, an object interaction, a reaction or an explanatory graphic. Select based on meaning and feasibility, not token count. Preserve room for silence and action completion.
+Original exercise: a father sets two cups on a table each morning; after his daughter moves away, he still reaches for the second cup. Later he places it beside a ringing phone. Explore how the object, blocking, sound and pauses convey change without explicit narration. This is an exercise, not a mandatory template.
+
+## External research
+Candidate: https://github.com/jtydhr88/screenwriting-skills ; sw-dialogue (blob c2c01466f83b7136a741d22dcdbebb43788618f9), sw-story-structure and sw-scene-craft were accessed; full companion reference audit and immutable revision capture pending. MIT applies to upstream original work, not third-party quotations (see upstream LICENSE and NOTICE). No upstream text, examples or assets vendored. Adapt general craft principles independently. Do not force fixed act ratios, mandatory conflict, or scene counts.
+Benchmark under ../../benchmarks/EXTERNAL_SKILL_PROTOCOL.md. Actual comparative runs NOT_RUN.
