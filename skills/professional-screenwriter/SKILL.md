@@ -28,6 +28,7 @@ Independent adaptation informed by WORLD-EXPLAINED commit cfeebda5601caa12275670
 
 
 ## Advanced narrative design
+S01 is the reference for semantic beats, character knowledge and causal narrative progression. S02/S03/S09/S14/S48 consume these anchors and may propose revisions with evidence; visual coverage or editorial choices do not silently rewrite approved spoken text or story facts.
 For character-driven scenes, identify what each participant wants, what prevents it, their observable strategy and what changes after the encounter. Use action and reaction, including deliberate stillness. Do not impose conflict on contemplative or explanatory scenes.
 For each consequential beat record stimulus, what each character actually knows or believes, objective, choice, observable consequence and audience inference. Keep private intention distinct from visible evidence; do not expose future knowledge through premature reactions. Track what the audience knows versus what characters know; select suspense, surprise or anticipation deliberately. Connect scenes through meaningful changes in action, sound, place or objects. Maintain a continuity ledger for character knowledge, possessions and physical state.
 For dialogue, test whether lines remain distinguishable without speaker labels. Replace redundant exposition with behavior when comprehension survives. Avoid stereotyped speech and forced poetic lines. Let a character's choice contradict their words when justified.
