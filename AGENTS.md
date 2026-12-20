@@ -14,6 +14,7 @@ Select skills by narrative beat, entities, actions, conditions and observed defe
 ## Cross-domain propagation
 A change to canonical state triggers review of affected geometry, animation, contacts, material, lighting, optics, sound, editorial timing and continuity. E.g. rain affects wetness, cloth, friction, puddles, reflection, visibility and sound; a foot contact drives splash and Foley at the same event time. Do not infer every effect must appear. Resolve coupled updates together; preserve unchanged approved work. Invalidate dependent proofs and render cache only where affected. Check adjacent shots and full playback.
 ## Acceptance
+Follow [I10 Integrated Benchmark](benchmarks/INTEGRATED_BENCHMARK.md) for matched evaluation of individual, integrated and improved skills.
 Follow [I08 Integrated Quality Gates](integration/QUALITY_GATES.md) for applicability, actual audiovisual evidence, repair and release readiness.
 S19 coordinates integrated audit, not a replacement for specialist review. Actual audiovisual evidence, deterministic technical checks, causal repairs and regression are required for production acceptance. PASS/FAIL/NOT_RUN/N/A with reasons; draft knowledge is not proof of capability. No automatic aesthetic or AI-authorship verdict. Record reusable lessons with source and evidence, without blindly generalizing episode-specific decisions.
 ## Continuous learning
