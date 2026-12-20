@@ -1,0 +1,60 @@
+{
+  "schema": 2,
+  "id": "checkpoint-relative-outputs",
+  "decision": "accepted",
+  "problem": "EP003 scene renders completed, then orchestrator checkpointing failed: \"Invalid checkpoint outputs\".",
+  "rootCause": "Render callbacks returned absolute Windows paths; checkpoint outputs must be root-relative POSIX paths.",
+  "technique": "Return paths relative to the orchestrator root with forward slashes from render callbacks.",
+  "why": "Any executor storing renders outside the repo (required: media outside Git) hits this immediately.",
+  "what": "Contract fix in EP003 producer render outputs (engine-wide rule documented by test).",
+  "how": "relative(root, dest).replaceAll(\"\\\\\",\"/\") in produce.mjs renderScene return value.",
+  "whenToApply": "Every runSceneRenders/runModules handler returning file outputs on any platform.",
+  "whereApplies": [
+    "core/checkpoint.mjs consumers",
+    "core/modular/render-adapter.mjs hosts"
+  ],
+  "whatIfOmitted": "Successful renders are discarded at checkpoint time; multi-hour work repeats.",
+  "alternatives": [
+    "Relax checkpoint path rules (rejected: breaks verifyCheckpoint containment model)",
+    "Store media inside repo (rejected: violates source-only Git)"
+  ],
+  "applicableContexts": [
+    "orchestrator modules",
+    "external media roots"
+  ],
+  "limitations": [
+    "16 GiB-profile hosts verified on Windows; POSIX relative paths unaffected"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 (full rehearsal render)"
+    ],
+    "untested": [
+      "macOS EP003 render"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/ep003/produce.mjs",
+      "core/checkpoint.mjs"
+    ],
+    "tests": [
+      "core/checkpoint-integrity.test.mjs"
+    ]
+  },
+  "evidence": [
+    "2711547dce4f2ab275610b42b3a35e942870169b3560a807583933aba06a1305",
+    "13ff4b11520120331924eb409b475b5262e0c519a9dde4edfd7afde36f012aa7",
+    "d70af02c4489b4268242d39736732b31a907ff3194f20705f41626ac092ac522",
+    "eeb1c63c6ab13cda4e9e05869624d6294984c0a74032933331ed48ca520021d9"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

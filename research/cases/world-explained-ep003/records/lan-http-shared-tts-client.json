@@ -1,0 +1,57 @@
+{
+  "schema": 2,
+  "id": "lan-http-shared-tts-client",
+  "decision": "accepted",
+  "problem": "Modular TTS client rejects the authorized shared server URL http://192.168.1.33:8787 with \"HTTPS required\", while ttsctl accepts it.",
+  "rootCause": "createTtsClient allowed plain HTTP only for localhost, contradicting the LAN-deployed shared server design and the EP003 charter.",
+  "technique": "Allow HTTP for loopback and RFC1918/link-local hosts (plus .local); keep HTTPS mandatory for any public host.",
+  "why": "Executor-neutral production must reach the existing shared LAN TTS server from any authorized executor host.",
+  "what": "Trusted-LAN HTTP allowance in the modular scene-audio client.",
+  "how": "isLoopbackOrPrivateHost() parses IPv4 ranges 127/8, 10/8, 172.16/12, 192.168/16, 169.254/16, ::1, localhost, *.local.",
+  "whenToApply": "Clients configured for owner-LAN services; never for public endpoints.",
+  "whereApplies": [
+    "core/modular/scene-audio.mjs createTtsClient"
+  ],
+  "whatIfOmitted": "Every non-localhost executor is blocked from the shared TTS despite charter authorization.",
+  "alternatives": [
+    "SSH tunnel only (rejected as sole path: adds friction the ttsctl contract already avoids)",
+    "Allow HTTP for all hosts (rejected: leaks credentials over public networks)"
+  ],
+  "applicableContexts": [
+    "owner LAN deployments",
+    "executor-neutral clients"
+  ],
+  "limitations": [
+    "Hostname-based trust is a deployment convenience, not a security boundary; LAN trust remains the owner network assumption",
+    "IPv6 private ranges beyond ::1 not specially handled"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 (unit)"
+    ],
+    "untested": [
+      "live LAN submit (requires owner-configured WE_TTS_KEY)"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/modular/scene-audio.mjs"
+    ],
+    "tests": [
+      "core/modular/scene-audio-url.test.mjs"
+    ]
+  },
+  "evidence": [
+    "dc8398ea0fbe8c05af4e9a2e4b5304f7ed5797cf28f3e80edabdf3f8cd6ebb33",
+    "d8346ba8cd469ce2ad0d4dae2d54a081cccedca8d88381c1fca53a0b9ec14cd2"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

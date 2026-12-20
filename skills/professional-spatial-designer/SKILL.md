@@ -35,3 +35,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Research-driven refinement R05/R07/R08
 See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R05/R08: Define a spatial graph with containment, adjacency, portals and traversable paths. Store local-to-parent affine transforms; compute world transform by parent matrix multiplication, reject cycles and singular transforms when inverse mapping is required. Validate room-to-room continuity and camera-specific projection. Actual benchmark NOT_RUN.
+
+## R09 network topology and physical space
+See [R09 Electric Grid Visualization](../../research/asset2d/R09_ELECTRIC_GRID_VISUALIZATION.md). Model diagram nodes/edges separately from world-space equipment and building anchors. A left-to-right flow graphic is an editorial abstraction; it does not prove a real network is a single chain. In physical scenes, relate transformer yards, gantries, poles and buildings with a consistent camera, ground plane and depth order. Preserve topology state separately from object position, and mark unsupported jurisdiction-specific details unknown.

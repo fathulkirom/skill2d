@@ -37,3 +37,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Integrated quality gates (I08)
 Apply [I08 Integrated Quality Gates](../../integration/QUALITY_GATES.md) as the shared gate matrix. Coordinate relevant specialists and record applicability, artifact-specific evidence, causal repair, regression and release readiness separately from owner acceptance. Actual gate execution remains NOT_RUN until evidence is collected.
+
+## R09 infrastructure audit
+When a film shows a power network, separately inspect physical perspective, topology, protection-state logic, factual labels and editorial simplification. A coherent icon diagram is not evidence of a real topology; a successful SVG render is not evidence that viewers understand the sequence. Record exact timestamps, inspect state transitions at normal speed and keep unsupported voltage, protection and restoration details out of the claim set.

@@ -40,3 +40,6 @@ Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate functional 
 
 ## Research-driven refinement R04/R06
 See [source register](../../research/asset2d/R04_R06_CLOTH_MECHANISMS.md). R06: Define rigid mechanisms with pivot, axis, range, rest state and input/output coupling. Distinguish lever arm from visual object length; validate opening, closing and held states, contact and occlusion. Use exact asset version and editable component geometry. Actual benchmark NOT_RUN.
+
+## R09 electrical infrastructure objects
+See [R09 Electric Grid Visualization](../../research/asset2d/R09_ELECTRIC_GRID_VISUALIZATION.md). Keep transformer, circuit breaker, disconnect switch, bus, conductor and distribution transformer as distinct object types. A transformer changes voltage; a breaker interrupts current under an appropriate fault/protection condition; a disconnect switch isolates equipment and is not interchangeable with a breaker. Draw only the function supported by a source. Use generic silhouettes when voltage class and regional standards are unknown, and label schematic devices as illustrative rather than operational.

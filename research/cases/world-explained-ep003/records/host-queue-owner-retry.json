@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "id": "host-queue-owner-retry",
+  "decision": "accepted",
+  "problem": "A failed host-queue render job is terminal: rerunning the same idempotent job throws \"Job ended as failed\" forever.",
+  "rootCause": "runQueuedTask reused succeeded jobs but had no safe requeue path for failed/cancelled work after a fix.",
+  "technique": "Add owner-only queue.retry() (failed/cancelled/interrupted → queued, attempts/history preserved), call it from runQueuedTask before acquire, and recover dead-owner jobs via queue.recoverStale() at producer startup.",
+  "why": "Long renders fail for fixable reasons; safe resume must not require deleting queue history or new job identities.",
+  "what": "Executor-owned retry lifecycle in the device-local host queue.",
+  "how": "retry() validates executor ownership under the queue lock, stamps a retried event; runQueuedTask retries only its own descriptor executor.",
+  "whenToApply": "Any queued render/task after a root-cause fix, same executor, same inputs.",
+  "whereApplies": [
+    "core/modular/host-queue.mjs",
+    "core/modular/render-adapter.mjs consumers"
+  ],
+  "whatIfOmitted": "Operators must hand-edit queue state or mint duplicate jobs, breaking idempotency and provenance.",
+  "alternatives": [
+    "Manual JSON surgery (rejected: unsafe, unaudited)",
+    "New jobId per attempt (rejected: loses dedupe/provenance)"
+  ],
+  "applicableContexts": [
+    "device-local queues",
+    "long renders",
+    "crash/failure recovery"
+  ],
+  "limitations": [
+    "Retry does not change inputs: changed cache keys naturally create new jobs",
+    "Live-owner protection unchanged; retries never steal running jobs"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0"
+    ],
+    "untested": [
+      "macOS rerun (queue code is platform-neutral; prior suite passed on Mac in repo history)"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/modular/host-queue.mjs"
+    ],
+    "tests": [
+      "core/modular/host-queue.test.mjs"
+    ]
+  },
+  "evidence": [
+    "09c38e78d4ab9be3488bf48b9e27d2372ebd571e251a61d9971cc51c31aa194d",
+    "9b75da9cacb41d05701e0589bff9daba948053cd9bd846062d438dd23c04de49"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

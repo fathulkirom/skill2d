@@ -77,3 +77,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Research-driven refinement R05/R07/R08
 See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R08: Define SVG viewBox, positive dimensions, local coordinate convention and preserveAspectRatio explicitly. Compose parent/local affine transforms; namespace IDs and references per instance. Test non-square viewport, nested transforms, anchor round-trip and zero-size rejection. Actual benchmark NOT_RUN.
+
+## R09 infrastructure illustration
+Use [R09 Electric Grid Visualization](../../research/asset2d/R09_ELECTRIC_GRID_VISUALIZATION.md) when drawing power-network scenes. Separate symbolic network topology from physical placement: an educational line can be simplified, while equipment silhouettes and ground contact still need plausible construction and scale. Build stable named SVG layers for equipment, conductors, flow, protection state and loads. Do not add voltage marks or fault symbols without sourced context. Inspect the rendered graphic at final frame size; verify the cause/effect path stays legible when overlaid on characters and typography.

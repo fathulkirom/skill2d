@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "id": "fractional-storyboard-actual-audio",
+  "decision": "accepted",
+  "problem": "EP003 storyboard beats authored before narration cannot know actual TTS durations; fixed-frame stories mismatch real audio windows.",
+  "rootCause": "Authored beats need relative timing so the same storyboard binds to any actual scene-audio duration without stretching cues.",
+  "technique": "Author beats with weights and fractional actor/cue timing; buildSceneStory distributes exact scene frames and converts fractions, preserving compileSceneStory equality.",
+  "why": "Scene-based TTS durations vary by provider/voice/revision; visuals must follow actual audio, never the reverse.",
+  "what": "Duration-agnostic EP003 storyboard binding (weights + fractions → exact frames).",
+  "how": "distributeFrames() with minimum beat frames; bindActor() converts at/dur fractions; cues sort by fractional frame.",
+  "whenToApply": "Long-form episodes with per-scene TTS and multiple renderer revisions.",
+  "whereApplies": [
+    "core/ep003/story.mjs",
+    "core/modular/render-adapter.mjs compileSceneStory consumers"
+  ],
+  "whatIfOmitted": "Every voice revision forces manual retiming of every beat; silent stretch/cut bugs enter audio sync.",
+  "alternatives": [
+    "Fixed-frame stories per voice (rejected: brittle, duplicates editorial work)",
+    "Stretch motion to fit (rejected by render-adapter contract)"
+  ],
+  "applicableContexts": [
+    "scene-based narration pipelines",
+    "multi-executor handoff"
+  ],
+  "limitations": [
+    "Beat-internal action semantics stay authored approximations when duration changes greatly",
+    "Verified with mock durations; real-voice durations pending owner TTS access"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 (1800/3600-frame binding tests + rehearsal)"
+    ],
+    "untested": [
+      "real paid-voice timelines"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/ep003/story.mjs"
+    ],
+    "tests": [
+      "core/ep003/story.test.mjs"
+    ]
+  },
+  "evidence": [
+    "ff64bed46a447cb4fbd5dfe51bd65f82f0d29d7f0089ed6ec460c7b124766131",
+    "5b435a7fbd7233ef1f298c7183acc8cc7319aec6b67b299b59daa2350f5c99e2"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

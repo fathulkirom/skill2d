@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "id": "windows-absolute-storage-path",
+  "decision": "accepted",
+  "problem": "TTS server and modular tests fail on Windows: \"TTS_STORAGE_ROOT must be an absolute path\" for valid Windows paths.",
+  "rootCause": "validateConfig used POSIX startsWith(\"/\") instead of platform path.isAbsolute().",
+  "technique": "Use node:path isAbsolute() for storageRoot and requireMount checks in tts-server/src/config.mjs.",
+  "why": "Windows executors (OpenCode EP003) could not run the shared TTS server code or its integrated tests at all.",
+  "what": "Platform-correct absolute-path validation in the TTS server config.",
+  "how": "Import isAbsolute from node:path; replace both startsWith(\"/\") checks. Containment logic (mount + sep) was already platform-correct.",
+  "whenToApply": "Any Node code validating filesystem roots that must run cross-platform.",
+  "whereApplies": "tts-server config validation; generally all path validators in shared engine code.",
+  "whatIfOmitted": "Windows production remains blocked; POSIX-only assumptions silently exclude a whole executor platform.",
+  "alternatives": [
+    "Branch on process.platform (rejected: duplicates logic, misclassifies rooted paths)",
+    "omit: keep POSIX-only server (rejected: violates executor neutrality)"
+  ],
+  "applicableContexts": [
+    "Windows executors",
+    "cross-platform Node services",
+    "CI on mixed OS"
+  ],
+  "limitations": [
+    "Test storage roots such as /tmp/... resolve drive-relative on Windows; tests were made platform-neutral instead of weakening assertions",
+    "Verified on Windows only for this change; POSIX behaviour unchanged by construction (isAbsolute(\"/\") === true)"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0"
+    ],
+    "untested": [
+      "macOS",
+      "Linux (behaviour preserved, retest recommended)"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "tts-server/src/config.mjs"
+    ],
+    "tests": [
+      "tts-server/test/unit.test.mjs",
+      "core/modular/tts-integration.test.mjs"
+    ]
+  },
+  "evidence": [
+    "7d63ba34335fd9941539546b0491af7acb2990a06b215383605eeb6337431ab5",
+    "9fa85d17e89d93363630cff96ea402bd036f7d087f1674d05cde00140ced823b"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

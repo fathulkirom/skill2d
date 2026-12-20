@@ -1,0 +1,61 @@
+{
+  "schema": 2,
+  "id": "remotion-stream-start-and-loudnorm",
+  "decision": "accepted",
+  "problem": "Final EP003 media gate rejects rendered MP4s: video start_time 0.021 s, then r_frame_rate 240/1 and 96 kHz audio after loudnorm.",
+  "rootCause": "Remotion MP4 edit-list offset survives stream copy; setts alone changes track timescale; loudnorm resamples to 192 kHz internally and pads duration.",
+  "technique": "Final mux: setts=pts=PTS-STARTPTS with -video_track_timescale 30, loudnorm → aresample=48000 → apad/atrim to exact frame duration.",
+  "why": "The shared technical gate (media-validation.mjs) requires aligned starts, exact fps/frames and 48 kHz audio on every executor.",
+  "what": "Deterministic final-encode timestamp/sample normalization for Remotion+FFmpeg pipelines.",
+  "how": "Apply bitstream setts (no re-encode) plus explicit track timescale; force 48 kHz and exact-duration pad/trim in the audio filter chain.",
+  "whenToApply": "Any Remotion-rendered scene concatenated/copied into a gated final MP4 with loudnorm mastering.",
+  "whereApplies": [
+    "core/ep003/produce.mjs final encode",
+    "any r08/r09-style validation renderer adopting loudnorm"
+  ],
+  "whatIfOmitted": "Gated delivery fails on stream starts/rates even though frames decode fine; or audio sample rate silently becomes 96 kHz.",
+  "alternatives": [
+    "Full video re-encode (rejected: large time cost, unnecessary)",
+    "Relax media-validation tolerances (rejected: weakens shared gate)"
+  ],
+  "applicableContexts": [
+    "Remotion 4.x on Windows",
+    "FFmpeg loudnorm mastering chains"
+  ],
+  "limitations": [
+    "Verified for one concatenated rehearsal scene and 12-scene design; concat of many scenes retested in full rehearsal",
+    "setts behaviour may vary across FFmpeg versions — probe before reuse"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64, FFmpeg 9.0.1 (Gyan), Chrome 159"
+    ],
+    "untested": [
+      "FFmpeg 7.x static (server)",
+      "macOS"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/ep003/produce.mjs"
+    ],
+    "tests": [
+      "core/media-validation.test.mjs"
+    ]
+  },
+  "evidence": [
+    "2711547dce4f2ab275610b42b3a35e942870169b3560a807583933aba06a1305",
+    "a46d9d51c01de3be50ebd9da0c291d3f058e6f3e5e671702ac1fd87da44e4bbb",
+    "d70af02c4489b4268242d39736732b31a907ff3194f20705f41626ac092ac522",
+    "eeb1c63c6ab13cda4e9e05869624d6294984c0a74032933331ed48ca520021d9"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

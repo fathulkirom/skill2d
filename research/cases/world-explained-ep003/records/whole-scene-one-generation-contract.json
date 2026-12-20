@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "id": "whole-scene-one-generation-contract",
+  "decision": "accepted",
+  "problem": "Deployed shared TTS server rejects EP003 scene creation: 422 SCENE_SEGMENTATION_DISABLED (sub-scene segments).",
+  "rootCause": "Engine planNarration segmented scenes into per-chunk segments; the deployed one-scene-one-generation policy permits only an omitted segment list or a single segment repeating the complete canonical text, dispatched as exactly one provider payload.",
+  "technique": "Add opt-in wholeScene planning: one segment {id:<scene>-whole, text:<full canonical scene>, pauseAfterMs:0}; default chunked planning unchanged for older/local servers. Receipt cues then key on the single whole-scene segment.",
+  "why": "Visual storyboard binds per scene to actual audio; one provider generation per scene gives cleaner prosody continuity and matches deployed server policy without forking the planner.",
+  "what": "Whole-scene segmentation contract in the modular narration planner, adopted by EP003.",
+  "how": "planNarration({wholeScene:true}) builds the single complete segment and hard-fails if a caller-supplied segment list ≠ exactly the full text. EP003 enables it; all 12 scenes synthesized as 12 single provider requests.",
+  "whenToApply": "Any executor submitting to a one-scene-one-generation server; keep chunked mode only for servers that accept segmentation.",
+  "whereApplies": [
+    "core/modular/scene-audio.mjs planNarration",
+    "core/ep003/story.mjs ep003NarrationPlan"
+  ],
+  "whatIfOmitted": "Every scene submission is rejected 422 before synthesis; productions stall at the first paid attempt.",
+  "alternatives": [
+    "Split narration into many server scenes (rejected: breaks scene-based storyboard/receipt contract and multiplies jobs)",
+    "omit: keep chunked segments (rejected by deployed server evidence)"
+  ],
+  "applicableContexts": [
+    "whole-scene TTS servers",
+    "scene-based long-form narration"
+  ],
+  "limitations": [
+    "Regeneration granularity becomes the whole scene (chunkIndexes [0])",
+    "Long scenes rely on single-payload provider limits; EP003 scenes are ~1.5–2.4k adapted chars"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 vs deployed Linux server (12/12 scenes)",
+      "local mock server"
+    ],
+    "untested": [
+      "macOS live"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/modular/scene-audio.mjs",
+      "core/ep003/story.mjs"
+    ],
+    "tests": [
+      "core/ep003/story.test.mjs",
+      "core/modular/modular.test.mjs"
+    ]
+  },
+  "evidence": [
+    "dc8398ea0fbe8c05af4e9a2e4b5304f7ed5797cf28f3e80edabdf3f8cd6ebb33",
+    "ff64bed46a447cb4fbd5dfe51bd65f82f0d29d7f0089ed6ec460c7b124766131",
+    "d70af02c4489b4268242d39736732b31a907ff3194f20705f41626ac092ac522",
+    "eeb1c63c6ab13cda4e9e05869624d6294984c0a74032933331ed48ca520021d9"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

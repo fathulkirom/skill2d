@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "id": "windows-script-aligner-spawn",
+  "decision": "accepted",
+  "problem": "Forced-alignment fixtures (and any Node-script aligner) never run on Windows: alignment stays NOT_TESTED.",
+  "rootCause": "The .mjs aligner executable was spawned directly; Windows cannot execute shebang scripts, and model basenames split only on \"/\".",
+  "technique": "Invoke .js/.mjs/.cjs aligner entrypoints via process.execPath; split model names on both separators; treat backslash paths as explicit in config checks.",
+  "why": "Alignment is required for word-level timing; Windows executors must be able to validate it.",
+  "what": "Cross-platform aligner process invocation in the TTS server.",
+  "how": "Detect script extensions in aligner.mjs runProcess call; prefix args with the script path. Use isAbsolute/separator-aware path checks.",
+  "whenToApply": "Whenever a configurable external tool may be a Node script on Windows.",
+  "whereApplies": "tts-server/src/services/aligner.mjs (generic pattern for any spawned tool)",
+  "whatIfOmitted": "Alignment silently degrades to NOT_TESTED on Windows fixtures and Node-wrapper aligners.",
+  "alternatives": [
+    "Require a compiled whisper-cli binary (rejected: fixtures/wrappers are legitimate)",
+    "omit: accept NOT_TESTED on Windows (rejected: blocks validation)"
+  ],
+  "applicableContexts": [
+    "Windows",
+    "script-based tool plugins"
+  ],
+  "limitations": [
+    "Real whisper.cpp binary path was not retested on Windows (no Windows whisper build exercised)",
+    "POSIX direct-exec behaviour unchanged"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 (fake whisper .mjs fixture)"
+    ],
+    "untested": [
+      "macOS/Linux live whisper.cpp rerun for this branch of code"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "tts-server/src/services/aligner.mjs"
+    ],
+    "tests": [
+      "core/modular/audio-engine.test.mjs",
+      "core/modular/multi-executor.test.mjs"
+    ]
+  },
+  "evidence": [
+    "f86ae1051e7e7c24a868fb22a805ec90f61a0fb78f3c747143e46ce0e0a1c798",
+    "57be4c8793f8176b999f9015a1cecc97ee4745c74c3adb8e1b4d7eb448c9f4a4"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

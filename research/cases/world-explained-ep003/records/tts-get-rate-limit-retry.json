@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "id": "tts-get-rate-limit-retry",
+  "decision": "accepted",
+  "problem": "Long EP003 rehearsal died at scene s10 receipt with HTTP 429 RATE_LIMITED after ~9 scenes of polling plus multi-request receipts.",
+  "rootCause": "Shared TTS server rate-limits per IP (default 120/min); 2 s polling and receipt bursts exceed the window, and the modular client treated 429 as fatal.",
+  "technique": "Bounded jittered backoff retry (max 8, Retry-After aware, capped 30 s) for idempotent GETs only; per-origin adaptive rate state shared by all client instances in-process; in-flight GET deduplication; parallel receipt artifact fetching; adaptive producer polling (2 s→15 s, reset on state change). POSTs are never auto-retried (paid-outcome safety).",
+  "why": "Multi-scene narration is dozens of jobs; a transient rate limit must not abort a resumable production run, and concurrent executors must not synchronize their retries into thundering herds.",
+  "what": "Rate-limit-cooperative shared TTS client: GET-only 429 retry with equal jitter, per-origin backoff state, GET dedupe, parallel receipts, adaptive polling, unified env names (WE_TTS_URL|WE_TTS_SERVER, WE_TTS_KEY|WE_TTS_API_KEY).",
+  "how": "scene-audio.mjs: module-level per-origin rate state (failures/nextAllowedAt) fed by 429s and consulted before every request; noteRateLimited applies equal jitter; successes reset state. receipt() fetches manifest/audio/analysis/exports in parallel after the job-state check. produce.mjs waitJob grows its poll interval while state is unchanged.",
+  "whenToApply": "Any executor polling job status or fetching receipts/manifests/audio from the rate-limited shared server.",
+  "whereApplies": [
+    "core/modular/scene-audio.mjs createTtsClient"
+  ],
+  "whatIfOmitted": "Long productions fail nondeterministically near the rate window; operators restart manually and risk duplicate submissions.",
+  "alternatives": [
+    "Raise server rate limits (rejected: server posture is owner-configured; client must coexist)",
+    "Retry POSTs too (rejected: duplicate-billing/outcome-unknown risk)",
+    "omit: fail fast (previous behaviour, rejected by evidence)"
+  ],
+  "applicableContexts": [
+    "shared TTS polling",
+    "receipt/manifest fetching",
+    "long multi-scene episodes"
+  ],
+  "limitations": [
+    "Retry adds latency under sustained saturation; server limits unchanged",
+    "Per-origin state coordinates executors within one process; across hosts/processes coordination is statistical (server 429 + jitter) plus server-side idempotency dedupe",
+    "Verified against fake 429 responses and a full local rehearsal; live LAN server limits may differ"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0 (unit + local mock server)"
+    ],
+    "untested": [
+      "live paid LAN server under load",
+      "multi-host concurrent executors"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/modular/scene-audio.mjs",
+      "core/ep003/produce.mjs",
+      "core/modular/cli.mjs"
+    ],
+    "tests": [
+      "core/modular/scene-audio-url.test.mjs"
+    ]
+  },
+  "evidence": [
+    "dc8398ea0fbe8c05af4e9a2e4b5304f7ed5797cf28f3e80edabdf3f8cd6ebb33",
+    "d8346ba8cd469ce2ad0d4dae2d54a081cccedca8d88381c1fca53a0b9ec14cd2"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

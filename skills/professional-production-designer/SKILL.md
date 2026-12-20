@@ -21,6 +21,9 @@ Design a fictional Indonesian neighborhood mechanic's home, workshop and adjacen
 ## Research
 SKILL2D S07 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt broad composition before detail, region-aware materials and separate focal objects. Reject copied engine, fixed painting layers, style imitation and mandatory motion cadence. Independent production-design-specific skill comparison, cultural/historical source verification for actual projects, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## R09 infrastructure set context
+See [R09 Electric Grid Visualization](../../research/asset2d/R09_ELECTRIC_GRID_VISUALIZATION.md). Distinguish the physical place from the explanatory topology laid over it. Give a substation or generation site only the architecture and equipment needed by the shot; do not paste the same generic equipment panel over unrelated rooms. When a diagram simplifies a network, signal that abstraction through graphic language and avoid making it look like a surveyed plan. Regional infrastructure details remain source-dependent.
+
 ## A05 production refinement
 Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
 

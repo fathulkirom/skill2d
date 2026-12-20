@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "id": "segment-subtitle-sentence-split",
+  "decision": "accepted",
+  "problem": "Server SRT cues are segment-length (up to ~95 s blocks), unreadable as published subtitles; naive parsing broke on timestamp groups.",
+  "rootCause": "Shared TTS exports canonical segment timings (documented), not sentence cues; EP003 parser indexed regex groups off-by-one.",
+  "technique": "Parse SRT with explicit hour/min/sec/ms groups, then split segment cues into sentence cues timed proportionally to sentence length inside the segment window.",
+  "why": "Published subtitles must be readable at speech pace on any executor without waiting for server aligner availability.",
+  "what": "Sentence-level SRT derivation from segment-level server exports.",
+  "how": "parseSrtCues() + splitCuesBySentences() in produce.mjs; clamp to duration; release.makeSrt revalidates.",
+  "whenToApply": "When server word alignment is unavailable/NOT_TESTED but segment timings are measured.",
+  "whereApplies": [
+    "core/ep003/produce.mjs subtitle stage",
+    "any consumer of tts-server /subtitles"
+  ],
+  "whatIfOmitted": "Viewers face minute-long subtitle blocks; or word-timing claims are fabricated without ASR evidence.",
+  "alternatives": [
+    "Wait for aligner words (valid when enabled; keep as upgrade path)",
+    "omit: publish segment SRT as-is (rejected: unreadable)"
+  ],
+  "applicableContexts": [
+    "segment-timed TTS exports",
+    "long-form narration"
+  ],
+  "limitations": [
+    "Sentence timings are proportional estimates inside measured segments, not acoustic alignment; label remains estimated",
+    "Abbreviations with periods can over-split"
+  ],
+  "compatibility": {
+    "testedOn": [
+      "windows win32 x64 Node v24.20.0"
+    ],
+    "untested": [
+      "aligner word-timed exports (should bypass splitting)"
+    ]
+  },
+  "reusable": {
+    "code": [
+      "core/ep003/produce.mjs"
+    ],
+    "tests": [
+      "core/ep003/produce.test.mjs"
+    ]
+  },
+  "evidence": [
+    "2711547dce4f2ab275610b42b3a35e942870169b3560a807583933aba06a1305",
+    "c92c062c9ba6e644627780f6f4bc4a26176f605809a143993666d6381db7591a"
+  ],
+  "provenance": {
+    "sourceRevision": "35fd66718efb44413d75163ab5597a8a602fced9",
+    "executor": "opencode-windows-ep003",
+    "platform": {
+      "os": "win32",
+      "arch": "x64"
+    },
+    "context": "WORLD-EXPLAINED engine development and EP003 production on Windows (OpenCode executor)"
+  }
+}

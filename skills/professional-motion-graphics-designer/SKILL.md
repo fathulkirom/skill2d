@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Create editable typography, diagrams, interfaces and symbolic assets with responsive layout, language variants and timing; validate legibility and narrative function. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## R09 causal infrastructure graphics
+See [R09 Electric Grid Visualization](../../research/asset2d/R09_ELECTRIC_GRID_VISUALIZATION.md). Keep the physical set stable while a separate flow layer changes state. For cascade, islanding and restoration, show which link or load changes and preserve the sequence; do not imply all networks share one topology or restoration order. Use story labels only when supported by the claim ledger. Review the whole-screen graphic and a reduced-size frame before scaling it down into a dashboard panel.
