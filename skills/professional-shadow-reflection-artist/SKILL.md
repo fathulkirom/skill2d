@@ -20,3 +20,11 @@ Test analytic plane intersections, reflection involution, equal incident/reflect
 An adult walks from a sunny street into a cafe, passes a wall mirror, places a glass on a wooden table and moves a metal spoon; exterior motorcycle crosses a puddle as light changes. Compare matched generic shadows/reflections and geometry-aware treatment. Assess grounding, source consistency, material recognition, temporal stability, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S12 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt light-direction consistency, contact grounding, contour-aware shading and clipped passes. Reject mandatory five bands, universal shadow recipes and 3D construction requirements. Independent shadow/reflection skill comparison, optics reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S12 source ledger, S42 projection, S39 fluid and S43 occlusion.
+- Proposed writes: receiver-clipped shadow and reflection passes.
+- Coordinate with: S16/S18/S44/S45/S47.
+- Invariant: Shared light and geometry determine both effects; avoid double-darkening and duplicate medium attenuation.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
