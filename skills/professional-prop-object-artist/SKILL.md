@@ -20,3 +20,11 @@ Render neutral views, closeups, functional articulation and character interactio
 An adult opens a laptop, presses a key, picks up a ceramic cup, pours water into a transparent glass and passes it to another adult. Include a reverse shot and changed lighting. Compare generic independent prop transforms against functional geometry and contact-aware state at matched timing. Assess recognition, material distinction, interaction, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S25 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt construction masses, cross-contours, surface-following detail and motivated shading. Reject 3D construction requirements, universal light-zone counts and fixed depth-cue quotas. Independent prop illustration skill comparison, functional reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S50 design intent, S25 grip, S32 support geometry and S10 mass assumptions.
+- Proposed writes: prop geometry, part articulation, support and ownership events.
+- Coordinate with: S23/S29/S39/S17/S41.
+- Invariant: Use one authoritative held-object transform; preserve dimensions, functional pivots and ownership.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
