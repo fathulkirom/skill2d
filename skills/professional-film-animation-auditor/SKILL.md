@@ -28,3 +28,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: All affected skills and owner.
 - Invariant: Separate structural, technical, perceptual and owner acceptance; unavailable evidence remains NOT_RUN.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Integrated quality gates (I08)
+Apply [I08 Integrated Quality Gates](../../integration/QUALITY_GATES.md) as the shared gate matrix. Coordinate relevant specialists and record applicability, artifact-specific evidence, causal repair, regression and release readiness separately from owner acceptance. Actual gate execution remains NOT_RUN until evidence is collected.
