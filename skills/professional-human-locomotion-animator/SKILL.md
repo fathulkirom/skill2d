@@ -18,3 +18,11 @@ Measure active contact drift in world units, foot penetration/clearance, root di
 Two distinct adults traverse a cafe sidewalk, accelerate, stop, turn, climb stairs and carry a bag; include a puddle avoidance step and a moving camera. Compare translated loop baseline against contact-aware authored/hybrid gait at identical route and timing. Measure drift, clearance, naturalness, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S08 and WORLD-EXPLAINED .agents/skills/professional-animation-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently extend contact scheduling, gait phase and terrain adaptation. External independent locomotion skill and biomechanics reference comparison, license verification where applicable, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S20 anatomy, S11 terrain, S29 load and S26 sole geometry.
+- Proposed writes: root trajectory, support intervals and foot contact events.
+- Coordinate with: S08/S23/S17/S39.
+- Invariant: One canonical contact schedule governs foot lock, splash and Foley; no phase reset at cuts.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
