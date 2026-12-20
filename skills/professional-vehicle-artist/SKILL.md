@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate chassis, body, wheels, cabin, steering, suspension and door mechanisms. Define anchors, states, view-specific geometry and contact tests. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R04/R06
+See [source register](../../research/asset2d/R04_R06_CLOTH_MECHANISMS.md). R06: For no-slip rolling use wheelAngle=distance/radius with consistent units and sign; handle skid as a distinct state. Separate wheel spin, steering projection, suspension travel, chassis and cabin. Define hinge pivots and limits for doors. Test start/stop, reverse, contact and wheel phase; no claim of engineering-grade simulation. Actual benchmark NOT_RUN.

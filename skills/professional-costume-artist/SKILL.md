@@ -38,3 +38,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate collar, sleeves, seams, pockets, fasteners and fabric. Worn, removed, folded, hanging, draped, wet and damaged states share identity; validate fit and motion. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R04/R06
+See [source register](../../research/asset2d/R04_R06_CLOTH_MECHANISMS.md). R04: Represent garment panels as editable paths with seam correspondence, rest lengths, pin anchors and material parameters. Distinguish fitted anchors from free hems. For stylized motion use authored fold redraw; for procedural cloth use bounded spring forces and deterministic steps. Validate worn/removed/hanging/folded states, fit across morphology, collision and seam continuity. Actual benchmark NOT_RUN.

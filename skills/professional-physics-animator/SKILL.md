@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Declare mass proxies, collision shapes, constraints and contact events; test stable resting, impact, deformation and state transitions; distinguish stylized motion from physical simulation. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R04/R06
+See [source register](../../research/asset2d/R04_R06_CLOTH_MECHANISMS.md). R04/R06: For optional 2D cloth springs use F=-k(length-restLength)-c*relativeAxialVelocity, clamp force, guard zero length and use fixed substeps; pinned nodes follow attachment transforms. For fixed-axis rigid motion use torque=r*F*sin(theta), angularAcceleration=netTorque/inertia with positive inertia; declare units and sign. Test convergence and stability, not just appearance. Actual benchmark NOT_RUN.

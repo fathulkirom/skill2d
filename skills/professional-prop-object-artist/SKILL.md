@@ -37,3 +37,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate functional parts, material, attachment points, mechanisms and ready-to-use assemblies; validate held, resting, damaged and repaired states as applicable. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R04/R06
+See [source register](../../research/asset2d/R04_R06_CLOTH_MECHANISMS.md). R06: Define rigid mechanisms with pivot, axis, range, rest state and input/output coupling. Distinguish lever arm from visual object length; validate opening, closing and held states, contact and occlusion. Use exact asset version and editable component geometry. Actual benchmark NOT_RUN.
