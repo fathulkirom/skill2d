@@ -18,6 +18,7 @@ Read project authority and approved inputs. Apply ../../playbooks/LOW_COST_PRODU
 - A memorable original line is optional when it serves the scene; never force a slogan or fabricate a quotation.
 
 ## Deliverable
+S01 owns proposed spoken text and semantic anchors; S17 provides measured delivery/alignment and S14 maps approved audio to presentation. Keep pronunciation intent distinct from actual phoneme evidence; script timing estimates must not become a competing master timeline.
 Use the project's existing canonical document. Include spoken text/dialogue, semantic beat IDs, exact text anchors, narrative purpose, emotional state, claim references when applicable, possible visual actions, transition intent and estimated timing. Distinguish estimates from measured audio timestamps.
 
 ## Review and repair
