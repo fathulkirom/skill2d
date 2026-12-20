@@ -20,3 +20,11 @@ Preserve weather state, exposure, accumulated wetness and wind direction across 
 A tropical neighborhood transitions from dry overcast to rain, gusts and clearing. A pedestrian opens an umbrella, enters a cafe, and a motorcycle passes a growing puddle. Include interior/exterior sound transition and reverse coverage. Compare generic rain overlay against shared weather state and contact-aware response at matched timing. Assess naturalness, continuity, material response, depth, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S16 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f partially inspected. Independently adapt bounded filters, clipped textures, stable seeds and color-space checks. Reject fixed effect presets and unsupported portability claims. Independent weather-specific skill comparison, meteorological reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S34 terrain, S50 climate, S41 chronology and S12 light.
+- Proposed writes: shared weather forcing, shelter, wetness and accumulation proposals.
+- Coordinate with: S27/S28/S35/S36/S39/S45/S17.
+- Invariant: Weather is world state; wetness and liquid volume are distinct, and camera changes cannot reset either.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
