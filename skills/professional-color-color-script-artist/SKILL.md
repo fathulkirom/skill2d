@@ -20,3 +20,11 @@ Create rendered color-script thumbnails and actual moving sequence. Review grays
 An adult leaves a quiet home at dawn, crosses a bright street, receives difficult news in a cafe during rain and returns home at dusk. Preserve identity, clothing and props while varying light and emotional emphasis. Compare a uniform grade, generic warm/cool treatment and motivated color script with identical narration, geometry and duration. Include a neutral scene and intentional abrupt cut as controls. Assess narrative comprehension, focal clarity, continuity, material recognition, color artifacts, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S04 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 inspected, including color temperature, material contrast and grayscale review. Independently adapt value hierarchy, motivated illumination and material-specific contrast. Reject mandatory palette counts, universal warm/cool depth rules, fixed skin hue and bans on neutral shadows. Independent color-script skill comparison, color standards reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S02 intent, S04 grammar, S12 light and S45 medium.
+- Proposed writes: color script, exposure and grade proposals.
+- Coordinate with: S14/S18/S43/S48/S49.
+- Invariant: Separate material identity, linear light transport and output transfer; preserve locked identity.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
