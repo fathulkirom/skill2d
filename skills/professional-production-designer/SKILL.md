@@ -20,3 +20,11 @@ Render connected locations in wide, medium, close and reverse coverage, with act
 Design a fictional Indonesian neighborhood mechanic's home, workshop and adjacent cafe. Show morning departure, repair work, a rainy evening return and a later time jump. Establish meaningful tools, repairs, storage, family objects, road and drainage, practical lighting and persistent landmarks. Use original code artwork and plausible researched context without importing images. Compare generic environments and integrated production design at matched narrative timing. Assess story comprehension, spatial and historical consistency, material recognition, motion coherence, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S07 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt broad composition before detail, region-aware materials and separate focal objects. Reject copied engine, fixed painting layers, style imitation and mandatory motion cadence. Independent production-design-specific skill comparison, cultural/historical source verification for actual projects, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01 story, S02 intent, S49 grammar and S41 chronology.
+- Proposed writes: integrated set design, geography and environmental storytelling proposals.
+- Coordinate with: S04/S07/S27/S31–S39/S48.
+- Invariant: S50 coordinates world function and set coherence; S04 coordinates visual grammar; specialist proposals share canonical IDs.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
