@@ -18,3 +18,11 @@ Record premise, audience outcome, emotional progression, visual identity, motif 
 Internal: WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55, .agents/skills/professional-creative-director/references/playbook.md inspected.
 External: https://github.com/MaizeCobra/motion-graphic-director-skill SKILL.md inspected in part. Useful general principles: audience intent before code, coherent design language, frame timing and transition risk. Reject mandatory rapid pacing, 22-frame idle ceiling, fixed palette size, compulsory metaphors and approval stages. License and immutable revision not yet verified; no source text, scripts or assets vendored.
 Further external comparison, detailed recipes and actual benchmarks NOT_RUN. Follow ../../benchmarks/EXTERNAL_SKILL_PROTOCOL.md.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01 beats, owner brief and S04/S49 visual options.
+- Proposed writes: creative intent, chosen treatment and continuity invariants.
+- Coordinate with: S03/S04/S09/S13.
+- Invariant: Creative direction proposes changes; it does not overwrite canon or specialist physical constraints.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
