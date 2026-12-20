@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S44/S45/S46/S16/S18.
 - Invariant: Intrinsic material color, illumination and grade are distinct; shared sources drive shadows and reflections.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Define material response independently of geometry: roughness, translucency, reflectance, fabric and skin shading. Validate key/fill/rim and consistent lighting across instances. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

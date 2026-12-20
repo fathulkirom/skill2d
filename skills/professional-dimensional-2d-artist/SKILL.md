@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S16/S18/S44/S46/S48.
 - Invariant: Depth cues derive from shared geometry and light; no compulsory cue count or arbitrary layer speeds.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Author depth cues, cross-contours, layered silhouettes and view-specific redraws; validate volumetric consistency without introducing 3D models. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

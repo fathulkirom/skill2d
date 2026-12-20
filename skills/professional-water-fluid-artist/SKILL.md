@@ -35,3 +35,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S16/S36/S46/S17/S41.
 - Invariant: Account for source and receiver volume where modeled; distinguish planar area proxy from physical volume.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate surface, volume silhouette, ripples, droplets, foam and reflections; validate fill levels, pouring, splash timing and container contact. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

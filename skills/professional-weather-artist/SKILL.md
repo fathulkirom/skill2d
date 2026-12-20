@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S27/S28/S35/S36/S39/S45/S17.
 - Invariant: Weather is world state; wetness and liquid volume are distinct, and camera changes cannot reset either.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Author reusable precipitation, wind and weather-state layers with deterministic parameters; coordinate wet surfaces, clothing and visibility. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

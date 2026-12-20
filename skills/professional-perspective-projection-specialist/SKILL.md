@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S05/S20/S43/S46/S48.
 - Invariant: One camera mapping per shot unless explicit composite; near-plane guards and world units remain consistent.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Store view-specific geometry, horizon, vanishing points and anchors; validate perspective and occlusion across assembled assets without relying on mirrored asymmetric views. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

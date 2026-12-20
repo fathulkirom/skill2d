@@ -31,3 +31,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S09/S39/S40/S17.
 - Invariant: physics timestep is independent of render FPS; authored exceptions require explicit intent and no unsupported accuracy claims.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Declare mass proxies, collision shapes, constraints and contact events; test stable resting, impact, deformation and state transitions; distinguish stylized motion from physical simulation. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

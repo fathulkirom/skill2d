@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S16/S18/S44/S45/S47.
 - Invariant: Shared light and geometry determine both effects; avoid double-darkening and duplicate medium attenuation.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Bind shadows and reflections to source geometry, contact planes and light direction; test moving occluders and wet/dry states. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
