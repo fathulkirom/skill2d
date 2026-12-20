@@ -1,0 +1,88 @@
+Remotion root directory: /Users/kirom/Documents/skill/skill2d/a05-production
+Applied configuration from /Users/kirom/Documents/skill/skill2d/a05-production/remotion.config.ts.
+Checking if src/index.ts is the entry file
+Entry point = /Users/kirom/Documents/skill/skill2d/a05-production/src/index.ts (argument passed - found in cwd)
+Ensuring browser executable
+Ensured browser is available.
+[openBrowser()] Opening browser: gl = null, executable = /Users/kirom/Documents/skill/skill2d/a05-production/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/mac-arm64/chrome-headless-shell-mac-arm64/chrome-headless-shell, enableMultiProcessOnLinux = true
+Available memory: 4982.22 MiB (macOS sysctl (free, file-backed and purgeable pages))
+Bundling 8%
+Bundling 21%
+Bundling 69%
+Bundling 75%
+Bundling 81%
+Bundling 87%
+Bundling 93%
+Bundling 100%
+Bundling done in 248ms
+Copying done in 0ms
+Getting composition
+Bundled under /var/folders/dp/39xzrrc15gsgb98bllyv8vl00000gn/T/remotion-webpack-bundle-UJEo5p
+Created directory for temporary files /var/folders/dp/39xzrrc15gsgb98bllyv8vl00000gn/T/remotion-v4.0.550-assetseii3kp0bta
+Available memory: 4673.17 MiB (macOS sysctl (free, file-backed and purgeable pages))
+[Tab 0, delayRender()] "Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 0ms
+
+💡 Get help for this issue at https://remotion.dev/docs/timeout
+
+An error occurred:
+ Error  A delayRender() "Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" was called but not cleared after 8000ms. See https://remotion.dev/docs/timeout for help. 
+
+at node_modules/remotion/dist/esm/index.mjs:1245
+1243 │     scope.remotion_cancelledErrorObject = error;
+1244 │     scope.remotion_cancelledError = getErrorStackWithMessage(error);
+1245 │   } else {
+1246 │     cancelRenderInternal(scope, Error(message), null);
+1247 │   }
+1248 │ };
+
+
+🕧 The delayRender() call is located at:
+
+at node_modules/remotion/dist/esm/index.mjs:1199
+1197 │ const handle = Math.random();
+1198 │ scope.remotion_delayRenderHandles.push(handle);
+1199 │ const called = Error().stack?.replace(/^Error/g, "") ?? "";
+1200 │ if (environment.isRendering) {
+1201 │   const timeoutToUse = Math.max(0, (options?.timeoutInMilliseconds ?? scope.remotion_puppeteerTimeout ?? defaultTimeout) - 2000);
+1202 │   const retriesLeft = (options?.retries ?? 0) - (scope.remotion_attempt - 1);
+
+at node_modules/remotion/dist/esm/index.mjs:1286
+1284 │   return Math.random();
+1285 │ }
+1286 │ return delayRenderInternal({
+1287 │   scope: window,
+1288 │   environment: getRemotionEnvironment2(),
+1289 │   label: label ?? null,
+at setBundleModeAndUpdate (node_modules/@remotion/studio/dist/esm/renderEntry.mjs:292)
+
+at node_modules/remotion/dist/esm/index.mjs:1199
+1197 │ const handle = Math.random();
+1198 │ scope.remotion_delayRenderHandles.push(handle);
+1199 │ const called = Error().stack?.replace(/^Error/g, "") ?? "";
+1200 │ if (environment.isRendering) {
+1201 │   const timeoutToUse = Math.max(0, (options?.timeoutInMilliseconds ?? scope.remotion_puppeteerTimeout ?? defaultTimeout) - 2000);
+1202 │   const retriesLeft = (options?.retries ?? 0) - (scope.remotion_attempt - 1);
+
+at node_modules/remotion/dist/esm/index.mjs:1286
+1284 │   return Math.random();
+1285 │ }
+1286 │ return delayRenderInternal({
+1287 │   scope: window,
+1288 │   environment: getRemotionEnvironment2(),
+1289 │   label: label ?? null,
+at setBundleModeAndUpdate (node_modules/@remotion/studio/dist/esm/renderEntry.mjs:292)
+
+at node_modules/remotion/dist/esm/index.mjs:1246
+1244 │     scope.remotion_cancelledError = getErrorStackWithMessage(error);
+1245 │   } else {
+1246 │     cancelRenderInternal(scope, Error(message), null);
+1247 │   }
+1248 │ };
+1249 │ scope.remotion_delayRenderTimeouts[handle] = {
+Cleaning up...
+Cleanup job "Delete /var/folders/dp/39xzrrc15gsgb98bllyv8vl00000gn/T/remotion-webpack-bundle-UJEo5p" done
+Cleanup job "Close server" done
+Cleanup job "Cleanup bundle" done
+Cleanup job "Close browser" done
+Cleanup done in 13ms
+Trying to kill browser process group -29270

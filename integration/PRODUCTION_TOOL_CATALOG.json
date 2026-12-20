@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Progressive capability discovery metadata. This is not a runtime, service, plugin manager or mandatory dependency.",
+  "updatedFromBaseline": "304b68385eda1bcf1537082976e7e7b971ec84dc",
+  "hostEvidence": {
+    "platform": "macOS on Mac mini M4",
+    "node": "22.23.0",
+    "npm": "10.9.0",
+    "ramMiB": 16384,
+    "cpuCores": 10,
+    "freeDiskAtBaselineGiB": 59,
+    "measurements": "inventory only; transient render process peak RSS ~450 MB; GPU utilization unavailable"
+  },
+  "selectionPolicy": "Read metadata for queried capability only; inspect official docs/license for the exact version before installation; use an optional dependency only after a matched audiovisual benchmark demonstrates meaningful quality or workflow benefit.",
+  "tools": [
+    {
+      "id": "remotion",
+      "version": "4.0.550",
+      "capabilities": "deterministic React timeline/compositing/render",
+      "input": "React/TS comps + frame/timing props",
+      "output": "frames/video/audio",
+      "dependencies": "React, Chromium",
+      "platformCompatibility": "Mac ARM64; Node 22 observed",
+      "license": "Proprietary Remotion License; free eligibility depends on entity/use",
+      "installationStatus": "available",
+      "installationEvidence": "installed in a05-production; render CLI blocked",
+      "resourceRequirements": "high startup/RAM; measured failing smoke peak 450 MB",
+      "invocationMethod": "Node CLI / component",
+      "knownLimitations": "Browser render hangs at root delayRender; no MP4 proof",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S03",
+        "S09",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://www.remotion.dev/docs/license/faq; local project; CLI render FAIL, Studio preview PASS",
+      "evidenceLinks": [
+        "https://www.remotion.dev/docs/license/faq"
+      ],
+      "licenseReviewStatus": "owner/entity eligibility must be confirmed before production use"
+    },
+    {
+      "id": "ffmpeg",
+      "version": "9.1",
+      "capabilities": "encode, mux, filters, audio mix, loudness, transitions",
+      "input": "frames/audio/filtergraph",
+      "output": "video/audio streams",
+      "dependencies": "native CLI codecs/filters",
+      "platformCompatibility": "Mac ARM64 observed; cross-platform builds vary",
+      "license": "LGPLv2.1+; build enables GPL components, inspect distribution obligations",
+      "installationStatus": "available",
+      "installationEvidence": "installed at /Users/kirom/b/bin/ffmpeg",
+      "resourceRequirements": "high, configurable; no benchmark render completed",
+      "invocationMethod": "CLI",
+      "knownLimitations": "exit code/stderr; probe output; pin filters/codecs",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S14",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://ffmpeg.org/legal.html; ffmpeg -version and filter inventory; no video render",
+      "evidenceLinks": [
+        "https://ffmpeg.org/legal.html"
+      ],
+      "licenseReviewStatus": "build-specific review required: host build enables GPL components"
+    },
+    {
+      "id": "ffprobe",
+      "version": "9.1",
+      "capabilities": "container/stream metadata and decoded timestamp inspection",
+      "input": "media path",
+      "output": "JSON/text stream and frame metadata",
+      "dependencies": "FFmpeg build",
+      "platformCompatibility": "Mac ARM64 observed; cross-platform builds vary",
+      "license": "same FFmpeg build licensing as above",
+      "installationStatus": "available",
+      "installationEvidence": "installed at /Users/kirom/b/bin/ffprobe",
+      "resourceRequirements": "low to moderate; not measured on artifact",
+      "invocationMethod": "CLI",
+      "knownLimitations": "nonzero exit or malformed metadata -> FAIL; cross-check decode",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S14",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://ffmpeg.org/ffprobe.html; present on host; no artifact available",
+      "evidenceLinks": [
+        "https://ffmpeg.org/ffprobe.html"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "vmaf",
+      "version": "9.1-build",
+      "capabilities": "matched-encode perceptual fidelity metric",
+      "input": "reference/distorted matched video",
+      "output": "VMAF score/log",
+      "dependencies": "FFmpeg libvmaf filter/model",
+      "platformCompatibility": "Mac ARM64 observed; models vary",
+      "license": "BSD-2-Clause plus patent grant (verify exact version/model separately)",
+      "installationStatus": "available",
+      "installationEvidence": "FFmpeg libvmaf and vmaf present",
+      "resourceRequirements": "moderate/high decode cost; not measured",
+      "invocationMethod": "CLI / FFmpeg filter",
+      "knownLimitations": "only compare aligned same-content encodes; not aesthetic score",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/Netflix/vmaf; FFmpeg build/filter inventory; benchmark NOT_RUN",
+      "evidenceLinks": [
+        "https://github.com/Netflix/vmaf"
+      ],
+      "licenseReviewStatus": "version/model license review required; fidelity metric only"
+    },
+    {
+      "id": "gsap",
+      "version": "unknown",
+      "capabilities": "timelines/easing/DOM/SVG motion",
+      "input": "targets + timelines",
+      "output": "animated DOM/SVG values",
+      "dependencies": "browser or Node package",
+      "platformCompatibility": "cross-platform JS",
+      "license": "GSAP Standard License, free use subject to terms; not OSI",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "low/moderate browser runtime, package size unmeasured",
+      "invocationMethod": "optional npm package",
+      "knownLimitations": "frame seeking must be deterministic; avoid realtime clock dependence",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S08",
+        "S09",
+        "S13",
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://gsap.com/standard-license; https://github.com/greensock/GSAP; no matched render",
+      "evidenceLinks": [
+        "https://gsap.com/standard-license",
+        "https://github.com/greensock/GSAP"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "motion-canvas",
+      "version": "unknown",
+      "capabilities": "vector animation and authored timeline/editor",
+      "input": "TS scene generators",
+      "output": "frame sequences + audio",
+      "dependencies": "Node/editor/FFmpeg",
+      "platformCompatibility": "cross-platform, local Node",
+      "license": "MIT project (check embedded dependencies)",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; duplicates Remotion timeline/render",
+      "resourceRequirements": "editor and rendering overhead unmeasured",
+      "invocationMethod": "standalone framework",
+      "knownLimitations": "would add second production framework contrary to Remotion foundation",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S03",
+        "S09",
+        "S13",
+        "S14",
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://motioncanvas.io/docs/; no matched render",
+      "evidenceLinks": [
+        "https://motioncanvas.io/docs/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "pixijs",
+      "version": "unknown",
+      "capabilities": "GPU-accelerated 2D scene rendering",
+      "input": "display objects/textures",
+      "output": "WebGL/WebGPU canvas frames",
+      "dependencies": "browser/WebGL/WebGPU",
+      "platformCompatibility": "cross-platform browser; GPU-dependent",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "GPU/context/resource cost unmeasured",
+      "invocationMethod": "optional JS library",
+      "knownLimitations": "WebGPU maturity/device differences; adds renderer; not proven",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S13",
+        "S16",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://pixijs.com/faq; https://pixijs.com/guides/components/renderers; no matched render",
+      "evidenceLinks": [
+        "https://pixijs.com/faq",
+        "https://pixijs.com/guides/components/renderers"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "paperjs",
+      "version": "unknown",
+      "capabilities": "vector path geometry and scene graph",
+      "input": "paths/segments/styles",
+      "output": "Canvas vector frame",
+      "dependencies": "browser/Canvas",
+      "platformCompatibility": "cross-platform browser",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; overlaps native SVG",
+      "resourceRequirements": "low/moderate, unmeasured",
+      "invocationMethod": "optional JS package",
+      "knownLimitations": "does not solve anatomy/acting; SVG already available",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S06",
+        "S08",
+        "S11",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://paperjs.org/about/; https://paperjs.org/license/; no matched render",
+      "evidenceLinks": [
+        "https://paperjs.org/about/",
+        "https://paperjs.org/license/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "roughjs",
+      "version": "unknown",
+      "capabilities": "hand-drawn SVG/Canvas rendering style",
+      "input": "shapes/paths",
+      "output": "SVG/canvas",
+      "dependencies": "browser/Node",
+      "platformCompatibility": "cross-platform JS",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; style-specific only",
+      "resourceRequirements": "small package claimed upstream; not measured locally",
+      "invocationMethod": "optional JS package",
+      "knownLimitations": "only beneficial when rough aesthetic is motivated",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S04",
+        "S05",
+        "S15",
+        "S49"
+      ],
+      "evidenceAndBenchmark": "https://github.com/rough-stuff/rough; no matched render",
+      "evidenceLinks": [
+        "https://github.com/rough-stuff/rough"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "svgjs",
+      "version": "unknown",
+      "capabilities": "SVG authoring and animation helpers",
+      "input": "SVG nodes",
+      "output": "SVG DOM",
+      "dependencies": "browser",
+      "platformCompatibility": "cross-platform browser",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; native SVG already used",
+      "resourceRequirements": "low, unmeasured",
+      "invocationMethod": "optional JS package",
+      "knownLimitations": "animation needs deterministic frame seeking adapter",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S08",
+        "S13",
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://svgjs.dev/; https://svgjs.dev/docs/3.2/animating/; no matched render",
+      "evidenceLinks": [
+        "https://svgjs.dev/",
+        "https://svgjs.dev/docs/3.2/animating/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "d3",
+      "version": "7.9.2",
+      "capabilities": "data scales, layouts, charts and maps",
+      "input": "structured data",
+      "output": "SVG/Canvas/DOM visualizations",
+      "dependencies": "JS runtime",
+      "platformCompatibility": "cross-platform",
+      "license": "ISC",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "moderate optional modules; no measurement",
+      "invocationMethod": "optional npm modules",
+      "knownLimitations": "visualization domain only; not character/cinematic renderer",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S15",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://d3js.org/; official page lists ISC; no matched render",
+      "evidenceLinks": [
+        "https://d3js.org/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "lottie-web",
+      "version": "unknown",
+      "capabilities": "playback of authored Bodymovin vector animation",
+      "input": "Bodymovin JSON",
+      "output": "SVG/canvas animation",
+      "dependencies": "browser; authoring typically After Effects/plugin",
+      "platformCompatibility": "cross-platform browser",
+      "license": "MIT player; content/authoring tool licenses separate",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "moderate; unmeasured",
+      "invocationMethod": "optional npm package",
+      "knownLimitations": "no web audio support and external authoring dependency",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://lottie.airbnb.tech/; https://github.com/airbnb/lottie-web/blob/master/LICENSE.md; no matched render",
+      "evidenceLinks": [
+        "https://lottie.airbnb.tech/",
+        "https://github.com/airbnb/lottie-web/blob/master/LICENSE.md"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "matter-js",
+      "version": "unknown",
+      "capabilities": "2D rigid body simulation",
+      "input": "bodies/forces/constraints",
+      "output": "poses/collisions",
+      "dependencies": "JS runtime",
+      "platformCompatibility": "cross-platform",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "moderate; unmeasured",
+      "invocationMethod": "optional npm package",
+      "knownLimitations": "simulation is not art direction; deterministic fixed-step needed",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S10",
+        "S24",
+        "S29",
+        "S36",
+        "S37",
+        "S39"
+      ],
+      "evidenceAndBenchmark": "https://github.com/liabru/matter-js; no matched render",
+      "evidenceLinks": [
+        "https://github.com/liabru/matter-js"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "gl-transitions",
+      "version": "unknown",
+      "capabilities": "GPU shader transition effects",
+      "input": "textures/progress/GLSL",
+      "output": "transition frame",
+      "dependencies": "WebGL/GLSL",
+      "platformCompatibility": "cross-platform GPU",
+      "license": "per-transition license varies; review each author file",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "GPU cost unmeasured",
+      "invocationMethod": "optional shader package",
+      "knownLimitations": "license-by-transition; adds WebGL path",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S14",
+        "S15",
+        "S16",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://gl-transitions.com/; https://github.com/gl-transitions/gl-transitions; no matched render",
+      "evidenceLinks": [
+        "https://gl-transitions.com/",
+        "https://github.com/gl-transitions/gl-transitions"
+      ],
+      "licenseReviewStatus": "review license for each selected transition shader"
+    },
+    {
+      "id": "glsl-noise",
+      "version": "unknown",
+      "capabilities": "procedural shader noise",
+      "input": "coordinates/time/seed",
+      "output": "shader values",
+      "dependencies": "GLSL/WebGL",
+      "platformCompatibility": "GPU-dependent",
+      "license": "MIT source identified",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "GPU cost unmeasured",
+      "invocationMethod": "optional shader source",
+      "knownLimitations": "seed/time determinism and shader parity needed",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S12",
+        "S16",
+        "S38",
+        "S39",
+        "S40",
+        "S45",
+        "S49"
+      ],
+      "evidenceAndBenchmark": "https://github.com/ashima/webgl-noise; no matched render",
+      "evidenceLinks": [
+        "https://github.com/ashima/webgl-noise"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "gl-matrix",
+      "version": "3.4.4",
+      "capabilities": "vector/matrix math",
+      "input": "vectors/matrices",
+      "output": "transforms",
+      "dependencies": "JS runtime",
+      "platformCompatibility": "cross-platform",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "tiny/low expected, unmeasured",
+      "invocationMethod": "optional npm package",
+      "knownLimitations": "native affine transforms suffice until profiling shows need",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S11",
+        "S13",
+        "S42",
+        "S43"
+      ],
+      "evidenceAndBenchmark": "https://github.com/toji/gl-matrix; no matched render",
+      "evidenceLinks": [
+        "https://github.com/toji/gl-matrix"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "sharp",
+      "version": "unknown",
+      "capabilities": "fast raster resize/convert/composite",
+      "input": "images/buffers",
+      "output": "raster images",
+      "dependencies": "Node-API + native binaries",
+      "platformCompatibility": "prebuilt support varies by OS/arch",
+      "license": "Apache-2.0",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "native dependency and memory; unmeasured",
+      "invocationMethod": "optional Node package",
+      "knownLimitations": "assets are code authored; does not improve vector acting",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S12",
+        "S16",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://sharp.pixelplumbing.com/; no matched render",
+      "evidenceLinks": [
+        "https://sharp.pixelplumbing.com/"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "skia-canvas",
+      "version": "4.0.2",
+      "capabilities": "headless Canvas rasterization",
+      "input": "Canvas drawing calls",
+      "output": "PNG/JPEG/PDF frames",
+      "dependencies": "Node native binaries",
+      "platformCompatibility": "Mac/Linux/Windows builds; verify ARM binary",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; overlaps Remotion browser SVG/Canvas",
+      "resourceRequirements": "native startup/RAM unmeasured",
+      "invocationMethod": "optional Node package",
+      "knownLimitations": "native install risk; no measured win over browser renderer",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S05",
+        "S12",
+        "S16",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://github.com/samizdatco/skia-canvas; https://skia-canvas.org/getting-started; no matched render",
+      "evidenceLinks": [
+        "https://github.com/samizdatco/skia-canvas",
+        "https://skia-canvas.org/getting-started"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "opentype.js",
+      "version": "unknown",
+      "capabilities": "font parsing and glyph path generation",
+      "input": "font files/text",
+      "output": "glyph paths/metrics",
+      "dependencies": "JS runtime",
+      "platformCompatibility": "cross-platform",
+      "license": "MIT library; font license is separate",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "low/moderate, unmeasured",
+      "invocationMethod": "optional npm package",
+      "knownLimitations": "use when custom glyph path animation required; font rights must be checked",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://github.com/opentypejs/opentype.js; no matched render",
+      "evidenceLinks": [
+        "https://github.com/opentypejs/opentype.js"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "harfbuzz",
+      "version": "unknown",
+      "capabilities": "Unicode shaping and glyph positioning",
+      "input": "Unicode text + font",
+      "output": "shaped glyph runs",
+      "dependencies": "native C / bindings",
+      "platformCompatibility": "macOS/CoreText alternative; cross-platform",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "native setup/model not applicable",
+      "invocationMethod": "native library/CLI if available",
+      "knownLimitations": "browser already shapes standard text; add only for typography edge case",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S15",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://harfbuzz.github.io/; no matched render",
+      "evidenceLinks": [
+        "https://harfbuzz.github.io/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "sox",
+      "version": "unknown",
+      "capabilities": "audio convert/process/measure CLI",
+      "input": "audio files",
+      "output": "audio files/stats",
+      "dependencies": "native CLI",
+      "platformCompatibility": "cross-platform",
+      "license": "SoX app GPL-2.0+; libsox LGPL-2.1+",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; FFmpeg audio filters overlap",
+      "resourceRequirements": "low/moderate, unmeasured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "avoid dual audio path absent measured benefit",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S17",
+        "S14",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://sourceforge.net/projects/sox/; license must be verified against chosen release; no matched render",
+      "evidenceLinks": [
+        "https://sourceforge.net/projects/sox/"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "rubberband",
+      "version": "unknown",
+      "capabilities": "high-quality pitch/time stretch",
+      "input": "audio + stretch ratio",
+      "output": "audio",
+      "dependencies": "native library/CLI",
+      "platformCompatibility": "cross-platform builds",
+      "license": "GPL-2.0+ by default; commercial license may cost",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; paid license path excluded",
+      "resourceRequirements": "moderate/high CPU unmeasured",
+      "invocationMethod": "CLI/library",
+      "knownLimitations": "GPL/commercial terms; no need without speech/music stretch benchmark",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S17",
+        "S14",
+        "S18"
+      ],
+      "evidenceAndBenchmark": "https://breakfastquay.com/rubberband/license.html; no matched render",
+      "evidenceLinks": [
+        "https://breakfastquay.com/rubberband/license.html"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "librosa",
+      "version": "1.0.1",
+      "capabilities": "Python audio analysis/features",
+      "input": "audio arrays/files",
+      "output": "features/onsets/beats",
+      "dependencies": "Python/NumPy stack",
+      "platformCompatibility": "cross-platform",
+      "license": "ISC",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "large dependency stack/startup; unmeasured",
+      "invocationMethod": "optional Python library",
+      "knownLimitations": "not needed for deterministic FFmpeg timestamp/loudness checks",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://librosa.org/doc/latest/index.html; no matched render",
+      "evidenceLinks": [
+        "https://librosa.org/doc/latest/index.html"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "pyloudnorm",
+      "version": "unknown",
+      "capabilities": "BS.1770-4 loudness metering",
+      "input": "audio samples",
+      "output": "integrated loudness/true peak",
+      "dependencies": "Python/NumPy",
+      "platformCompatibility": "cross-platform",
+      "license": "MIT",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; FFmpeg loudnorm exists",
+      "resourceRequirements": "low/moderate, unmeasured",
+      "invocationMethod": "optional Python library",
+      "knownLimitations": "duplicative of available FFmpeg filter",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/csteinmetz1/pyloudnorm; no matched render",
+      "evidenceLinks": [
+        "https://github.com/csteinmetz1/pyloudnorm"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "whisper.cpp",
+      "version": "unknown",
+      "capabilities": "local speech transcription",
+      "input": "audio",
+      "output": "transcript/timestamps",
+      "dependencies": "native C++; optional model weights",
+      "platformCompatibility": "Apple Silicon CPU/Metal; model-specific",
+      "license": "MIT code; model weights have separate licenses",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "model download/storage/CPU not measured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "only if speech recognition adds value; none required for visual benchmark",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S01",
+        "S14",
+        "S17",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/ggml-org/whisper.cpp; no matched render",
+      "evidenceLinks": [
+        "https://github.com/ggml-org/whisper.cpp"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "montreal-forced-aligner",
+      "version": "3.4",
+      "capabilities": "transcript-to-speech forced alignment",
+      "input": "audio + transcript + acoustic/dictionary models",
+      "output": "word/phone timestamps",
+      "dependencies": "Python/Kaldi/models",
+      "platformCompatibility": "cross-platform setup varies",
+      "license": "MIT project; model licenses separately",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "heavy package/models; unmeasured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "not required without dialogue benchmark audio/transcript set",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S01",
+        "S14",
+        "S17",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://montreal-forced-aligner.readthedocs.io/en/latest/; no matched render",
+      "evidenceLinks": [
+        "https://montreal-forced-aligner.readthedocs.io/en/latest/"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    },
+    {
+      "id": "playwright",
+      "version": "unknown",
+      "capabilities": "browser app automation and assertions",
+      "input": "URLs/actions/selectors",
+      "output": "browser state/screenshots",
+      "dependencies": "browser binaries",
+      "platformCompatibility": "cross-platform",
+      "license": "Apache-2.0",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; CUA/Remotion Studio preview is available",
+      "resourceRequirements": "browser storage/RAM unmeasured",
+      "invocationMethod": "optional test framework",
+      "knownLimitations": "not proof of artistic quality; install not justified for current work",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://playwright.dev/; no matched render",
+      "evidenceLinks": [
+        "https://playwright.dev/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "opencv",
+      "version": "4.10+",
+      "capabilities": "image processing and optical flow",
+      "input": "frames",
+      "output": "vision metrics/flow",
+      "dependencies": "native C++ or Python bindings",
+      "platformCompatibility": "cross-platform native build",
+      "license": "Apache-2.0 since 4.5; older versions BSD-3-Clause",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "heavy native binaries/CPU/RAM unmeasured",
+      "invocationMethod": "CLI/native library",
+      "knownLimitations": "automatic flow can flag discontinuities, not naturalness; no video to analyze",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S08",
+        "S13",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://opencv.org/license/; no matched render",
+      "evidenceLinks": [
+        "https://opencv.org/license/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "pyscenedetect",
+      "version": "0.7.4",
+      "capabilities": "shot boundary detection",
+      "input": "video frames",
+      "output": "scene cut timestamps",
+      "dependencies": "Python + OpenCV + FFmpeg",
+      "platformCompatibility": "cross-platform",
+      "license": "BSD-3-Clause",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "Python/OpenCV dependency cost unmeasured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "project clips require no cuts detector during current failed render",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S14",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://www.scenedetect.com/download/; no matched render",
+      "evidenceLinks": [
+        "https://www.scenedetect.com/download/"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "ssimulacra2",
+      "version": "unknown",
+      "capabilities": "perceptual image fidelity score",
+      "input": "aligned reference/test images",
+      "output": "score",
+      "dependencies": "Rust/native CLI",
+      "platformCompatibility": "cross-platform builds",
+      "license": "BSD-3-Clause",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "per-frame compute unmeasured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "codec fidelity only; not aesthetics and needs reference",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/cloudinary/ssimulacra2; no matched render",
+      "evidenceLinks": [
+        "https://github.com/cloudinary/ssimulacra2"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "mediainfo",
+      "version": "unknown",
+      "capabilities": "container metadata inspection",
+      "input": "media file",
+      "output": "text/JSON metadata",
+      "dependencies": "native CLI",
+      "platformCompatibility": "cross-platform",
+      "license": "BSD-2-Clause project",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed; ffprobe available",
+      "resourceRequirements": "low, unmeasured",
+      "invocationMethod": "CLI",
+      "knownLimitations": "duplicative of available ffprobe",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S14",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/MediaArea/MediaInfo; no matched render",
+      "evidenceLinks": [
+        "https://github.com/MediaArea/MediaInfo"
+      ],
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+    },
+    {
+      "id": "paddleocr",
+      "version": "unknown",
+      "capabilities": "text recognition and layout OCR",
+      "input": "image/video frame",
+      "output": "recognized text/boxes",
+      "dependencies": "Python/C++ + models",
+      "platformCompatibility": "platform/model varies",
+      "license": "Apache-2.0 code; model artifacts need separate review",
+      "installationStatus": "not-installed",
+      "installationEvidence": "not installed",
+      "resourceRequirements": "large model/runtime and CPU cost unmeasured",
+      "invocationMethod": "CLI/library",
+      "knownLimitations": "potential text QA only; current no rendered frame and human review essential",
+      "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
+      "compatibleSkills": [
+        "S15",
+        "S18",
+        "S19"
+      ],
+      "evidenceAndBenchmark": "https://github.com/PaddlePaddle/PaddleOCR; no matched render",
+      "evidenceLinks": [
+        "https://github.com/PaddlePaddle/PaddleOCR"
+      ],
+      "licenseReviewStatus": "review exact release and separately licensed content/models/fonts/build components"
+    }
+  ]
+}
