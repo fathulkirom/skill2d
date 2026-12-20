@@ -3,7 +3,7 @@ name: professional-code-illustrator
 description: Design, draw and critique original cinematic 2D artwork entirely through code using SVG or Canvas. Use for scene artwork, objects, visual development and animation-ready assets.
 ---
 
-# Professional Code Illustrator — P01 draft 0.1
+# Professional Code Illustrator — S05 draft 0.2
 
 ## Objective
 Produce intentional, readable, dimensional artwork rather than generic geometric clip art. All visible artwork must be code-generated; no generated sprites, raster stock artwork, or 3D models.
@@ -46,4 +46,16 @@ The workflow above is independently written from general illustration and animat
 - https://github.com/Hostlife22/art-motion/blob/main/SKILL.md — inspected blob 1a92c90c5b548b0ce0f6787de7431c884044f882. License unverified. Relevant: deterministic procedural art and style exploration. Exclude generated character frames, mandatory motion quotas and engine copying.
 
 ## Status
-Initial authored draft only. Deeper references, upstream license verification, runnable examples and rendered benchmarks pending.
+Expanded authored draft; Deeper references, upstream license verification, runnable examples and rendered benchmarks pending.
+
+## Advanced construction
+Construct from silhouette and landmarks to cross-contours, then secondary forms and surface details. For cubic Bezier B(t)=(1-t)^3 P0+3(1-t)^2 t P1+3(1-t)t^2 P2+t^3 P3, control tangent directions at joins; align handles for smooth joins, break tangents deliberately at corners. Avoid excessive points and uncontrolled self-intersections. Use negative spaces and overlapping forms to verify anatomy and object identity.
+Build reusable local-coordinate components with explicit anchors, pivots, masks and pose variants. Use contour redraw or compatible path interpolation for foreshortening and turning; do not merely squash a front view. For morphs match contour topology, winding and landmarks, and inspect intermediate silhouettes. For limbs use overlapping geometry and pose-dependent contours to conceal seams without hiding anatomy.
+## Materials and procedural detail
+Separate base color, form shading, cast shadow, contact shadow, highlights and reflected light as appropriate. For wood follow grain along the surface; fabric follows folds and tension; metal uses controlled sharp value changes; glass uses selective edge reflections and transmitted background; water uses coherent reflection and surface distortion. These are stylized cues, not a universal physical shader.
+Generate textures from stable object-space coordinates and seeded variation. Vary spacing, scale and orientation with surface structure. Keep texture attached during motion and avoid per-frame random reseeding. Choose detail frequency for final pixel size; check aliasing and moire. Use masks to bound texture and gradients to model form, not indiscriminately decorate.
+## Composition and depth
+Group large, medium and small forms with intentional negative space and focal contrast. Test grayscale and reduced-size silhouettes. Depth follows world scale, projection, overlap, atmosphere and light; near/far colors depend on actual conditions, not mandatory blue distance. Provide overscan and hidden geometry for camera reveals. Use meaningful semantic layer names and stable unique SVG definition IDs per instance.
+## Original practice and review
+Draw a ceramic cup with handle opening, rim ellipse, interior liquid, table contact and directional light. Then draw a clothed human reaching for it, preserving hand grip, occlusion and pose-dependent contours. Extend to a rainy street with a bicycle and shop window. Compare different visual treatments at wide and close scales. Render stills and motion with existing tools, diagnose defects, revise until acceptance or report blockers. No new dependencies or fixed revision counts.
+Additional external reference inspected: okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8. Adapt hierarchy, silhouette and depth concepts independently; reject fixed palette or composition rules. License verification and rendered comparison remain pending.
