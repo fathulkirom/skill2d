@@ -20,3 +20,11 @@ Canonical sequence/shot plan with semantic anchors, blocking, action states, cov
 ## Sources
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-director/references/playbook.md inspected.
 External win4r/video-director video-director/SKILL.md blob 219b721bae96eb697f72fad04e65cc932a03952a partially inspected. Adapt general timing-authority, proof and scoped repair concepts independently. Reject fixed repair counts, still-only acceptance, short-video defaults and 3D or external visual assets. License file exists but contents not yet verified. No upstream code or text vendored. Further research and actual comparative benchmark NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01/S02 intent, S41 world state and S17 measured timing.
+- Proposed writes: blocking, coverage, action events and shot intent.
+- Coordinate with: S08/S09/S13/S14.
+- Invariant: World action and editorial coverage remain distinct; S09 resolves motion implementation.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
