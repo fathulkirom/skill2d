@@ -19,7 +19,7 @@ Produce intentional, readable, dimensional artwork rather than generic geometric
 8. For animated artwork, inspect representative poses and actual playback; test layer seams, clipping, camera motion and silhouette changes. Record unresolved defects and evidence.
 
 ## Technical practices
-- SVG: valid viewBox, unique IDs per instance, resolved mask/filter references, intentional paint order and bounded filters. Avoid embedded raster images.
+- SVG: valid viewBox, unique IDs per instance, resolved mask/filter references, intentional paint order and bounded filters. Do not embed imported raster artwork. Original code-generated raster surfaces or cached procedural textures are permitted when provenance and reproducibility are preserved; they are not external visual assets.
 - Canvas: save/restore transform state, deterministic seeded procedural detail, explicit local/world coordinates, time-based rather than cumulative animation state.
 - Choose gradients by surface orientation, not as universal decoration. Use crisp highlights for glossy materials and broader value transitions for matte surfaces.
 - For organic contours, vary curvature and spacing deliberately. Avoid random noise that flickers or obscures the focal subject.
