@@ -1,0 +1,22 @@
+---
+name: professional-architecture-artist
+description: Design original cinematic architectural environments with coherent scale, construction, material and view continuity using full-code 2D.
+---
+# S31 Professional Architecture Artist — draft 0.1
+Extend S04, S05, S07, S11–S13. Original SVG/Canvas/TypeScript, existing Remotion/FFmpeg; no 3D models, external visual assets, new engine or artificial token/revision ceilings. Economical models first.
+## Architectural intent
+Determine building function, era, geography, climate, occupancy, economic context and narrative role. Research actual typology where factual accuracy matters; distinguish invented designs from verified historical features. Establish footprint, floor levels, circulation, openings, roof drainage, wall thickness and human-scale reference dimensions. These are visual plausibility checks, not engineering or building-code certification.
+## Construction and scale
+Design coherent foundation/ground interface, walls, columns, beams, floors, roof, eaves, stairs, doors, windows, glazing, frames, sills, thresholds and service details as relevant. Align openings and floor heights across elevations. Avoid floating doors, unsupported visible masses, impossible stair access and decorative structural elements without purpose. Calibrate doors, steps and railings against individual character scale. Preserve functional variation rather than repetitive identical facades.
+## Planar perspective and geometry
+Maintain a canonical 2D floor plan and elevation drawings with named anchors. For each shot choose horizon, vanishing directions and projection; use planar projective transforms for suitable facade surfaces, or redraw view-specific geometry. A homography maps homogeneous planar points p to H*p; divide by the third coordinate only when safely nonzero. Do not apply one homography across noncoplanar walls, recesses or roof planes. Use separate polygons and depth/occlusion for jambs, balconies, roof overhangs and reveals. Preserve straight lines and coherent vanishing directions where perspective requires them. No 3D meshes or renderer required.
+## Material and detail
+Build brick courses, timber grain, concrete joints, tiles, plaster, metal and glass in surface-local coordinates. Map patterns with perspective, clip to openings and avoid screen-space sliding or temporal aliasing. Use stable seeded variation, material-specific wear and weathering, appropriate detail at shot scale. Coordinate sunlight, cast shadows, interior window light, reflections and wetness with world state. Keep architecture subordinate to narrative focus where appropriate.
+## Cinematic continuity
+Track building ID, layout revision, opening state, signage, lighting, weather and damage. Exterior and interior views must agree on window/door positions and access. Camera moves use coherent reprojection or authored redraw, overscan and occlusion, not uniform layer translation. Preserve landmarks across reverse shots and day/night transitions. Test character entry, stair movement and door swing against plan.
+## Verification
+Render original wide, medium, close and reverse views as relevant. Check ground anchors, floor levels, perspective lines, relative dimensions, opening alignment, material mapping, shadow direction, clipping and camera continuity. Review actual normal-speed audiovisual footage and consecutive frames at reveals. Set scale-aware tolerances before testing; distinguish artistic plausibility from structural engineering. Repair root causes and retest. Mark unavailable evidence NOT_RUN.
+## Original benchmark
+Design a two-storey neighborhood cafe with adjoining shop, awning, recessed entrance, stairs and upper windows. Show exterior approach, entry, reverse angle and dry morning/rainy evening. Compare generic flat facade against coherent plan/elevation-based 2D construction with matched timing and camera. Assess spatial readability, material quality, continuity, render time and cost. NOT_RUN.
+## Research
+SKILL2D S07 and okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8 inspected. Independently adapt visual hierarchy, semantic depth and surface-local detail. Reject fixed palette, mandatory off-center composition and universal atmospheric color rules. Independent architecture illustration skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
