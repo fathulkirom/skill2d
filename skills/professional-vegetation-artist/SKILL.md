@@ -20,3 +20,11 @@ Render close botanical details, medium plant silhouettes and wide landscape cove
 Create a tropical roadside with palm, bamboo, broadleaf tree, shrubs and grasses in calm conditions, gusts and rain. Include a walking character brushing past foliage and a camera tracking reveal. Compare generic repeated vegetation and synchronized sway against species-aware geometry and coherent wind response at matched timing. Assess recognition, naturalness, attachment, depth, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S34 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f partially inspected. Independently adapt stable moving-part IDs, local pivots and differentiated overlapping motion. Reject fixed timing quotas, CSS-only workflow and copied implementation. Independent botanical and procedural vegetation skill comparison, species reference verification, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S34 ecology, S38 wind and wetness, S12 light.
+- Proposed writes: plant geometry, rooted anchors and vegetation response.
+- Coordinate with: S40/S44/S46/S17.
+- Invariant: Root attachment and branch identity persist; wind forcing is shared with cloth and hair.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
