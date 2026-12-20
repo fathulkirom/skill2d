@@ -18,3 +18,11 @@ Create original code-generated front/profile/three-quarter sheets and standing, 
 Two distinct clothed adults with different builds enter a cafe, sit and reach for cups. Compare disconnected capsule baseline against pose-dependent contours using identical timing, camera and palette. Inspect shoulder/armpit, elbows, knees, hands, weight and identity at normal speed. Record model, time, cost and actual evidence. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected. Independently adapt landmark preservation, asymmetric contour rhythm and pose sheets. Reject upstream 3D skeleton, ray marching, fixed ratios and gender stereotypes. License file verification and additional independent anatomy reference comparison pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S06/S30 identity, S08 pose, S23 constraints and S29 support.
+- Proposed writes: anatomical landmarks, pose-dependent contours and deformation constraints.
+- Coordinate with: S21/S25/S26/S27/S08.
+- Invariant: Preserve individual physical dimensions independently of projected lengths; coordinate joint contours with actual support and occlusion.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
