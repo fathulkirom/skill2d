@@ -16,3 +16,11 @@ Run type checks, unit tests for timing/projection and deterministic random-acces
 Implement a code-drawn cafe street with articulated human, bicycle, rain, coherent camera tracking, occlusion, typography and sample-aligned Foley. Render short proof and compare random-access frames, continuity and resource usage. Compare baseline and optimized implementations without changing artistic intent. NOT_RUN.
 ## Research
 Official remotion-dev/skills version 4.0.550: skills/remotion-best-practices/SKILL.md blob a2cc76c821effcb1e2d92e595eb6ded191502b27 and skills/remotion-render/SKILL.md blob ae9df7f834a62cc867335cd333d07f7affa5c964 inspected. Independently adapt version-aware documentation routing, explicit composition selection, bundled browser, preview and render authorization. Detailed markup and multimedia references, license verification and comparative benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03/S09 shot plans, S11/S42 projection, S14 EDL and S17 audio.
+- Proposed writes: deterministic code, render fingerprints and technical evidence.
+- Coordinate with: S05/S13/S16/S19.
+- Invariant: Implementation cannot silently alter approved intent; use I02 absolute time mapping and invalidate dependent cache.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
