@@ -18,3 +18,11 @@ Test analytic FK/IK roundtrip on reachable targets, unreachable inner/outer targ
 Clothed adult reaches for cup, grips it, lifts it, turns, sets it down and sits. Compare FK-only authored pose, constrained IK and hybrid corrective contours with identical camera and timing. Measure residual, contour defects, naturalness, render time and cost. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S20 inspected. Independently derive planar FK/IK and contact constraints; reject fixed sample counts, CSS-only workflow and 3D skeleton. Independent external rigging skill comparison and license verification pending; no upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S20 landmarks, S08 poses, S29 support and S37 anchors.
+- Proposed writes: planar joint transforms, constraint residuals and corrective contours.
+- Coordinate with: S24/S25/S26/S27.
+- Invariant: Resolve targets in rig/world coordinates, not camera space; report unreachable constraints.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
