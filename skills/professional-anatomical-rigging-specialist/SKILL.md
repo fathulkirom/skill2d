@@ -37,3 +37,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Use versioned landmarks, pivots, constraints and deformation contracts; test component compatibility and pose-specific redraw. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R01
+See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Separate rigid endpoint transforms from deformable segments. Given endpoint p and tangent t, attach hand via translate(p) rotate(atan2(t.y,t.x)) with its local wrist pivot; do not inherit limb mesh distortion. Use drawing swaps for incompatible topology. Sources R01-05/06/07. Actual benchmark NOT_RUN.

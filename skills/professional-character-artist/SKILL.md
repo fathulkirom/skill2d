@@ -40,3 +40,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Build independent facial and body components, assemblies and ready-to-use characters. Require static artistic approval before rigging; preserve identity across views. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R01
+See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Create story-driven silhouette alternatives, expression and pose sheets before committing component topology. Approve identity across views before rigging. Sources R01-03/05. Actual benchmark NOT_RUN.

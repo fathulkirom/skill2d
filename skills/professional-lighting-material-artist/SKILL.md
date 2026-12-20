@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Define material response independently of geometry: roughness, translucency, reflectance, fabric and skin shading. Validate key/fill/rim and consistent lighting across instances. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R01
+See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Decompose appearance into base color, texture, form shadow, cast shadow and highlights; keep masks editable and test under different light directions. Adapt 3D studio principles to 2D only. Source R01-04. Actual benchmark NOT_RUN.

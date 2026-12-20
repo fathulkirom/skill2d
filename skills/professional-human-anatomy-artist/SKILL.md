@@ -38,3 +38,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate skeletal, muscular, tendon, fat, soft tissue and skin geometry. Model individualized sex, age, chest, pelvis, groin, body composition, pregnancy, postpartum and lactation with age-appropriate nonsexual anatomy. Validate landmarks, seams and pose-dependent contours. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R01
+See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Separate bone landmarks from muscle contour and soft-tissue envelopes. Store individual morphology parameters independently; recompute support and contour under pose, not global scaling. Pregnancy and lactation states require individual variation and nonsexual anatomical reference. Sources R01-01/02. Actual benchmark NOT_RUN.

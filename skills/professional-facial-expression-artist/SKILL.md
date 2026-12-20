@@ -38,3 +38,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate eyes, lids, iris, brows, cheeks, nose, lips, jaw, teeth and tongue; test expressions and visemes without identity drift. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R01
+See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Maintain independent facial drawing substitutions indexed by view and expression. Interpolate only compatible paths; redraw occluded features and preserve eye/jaw landmarks. Sources R01-05/06. Actual benchmark NOT_RUN.
