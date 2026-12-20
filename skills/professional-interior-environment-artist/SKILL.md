@@ -20,3 +20,11 @@ Render wide, medium, close and reverse coverage from the same plan. Check human 
 A cafe interior with entrance, counter, tables, chairs, window and practical lamps; two adults enter, sit, exchange a cup and leave. Show reverse coverage and morning-to-rainy-evening variants. Compare independently drawn room shots against shared plan and state-aware interiors at matched timing. Assess spatial comprehension, contact, atmosphere, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S31 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt large-area composition, separate small-object detail and directional surface texture. Reject copied engine, fixed style recipes, mandatory skeleton and motion quotas. Independent interior illustration skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S31 building geometry, S50 occupants, S30 character scale.
+- Proposed writes: interior layout, furniture and interaction anchors, practical light locations.
+- Coordinate with: S23/S29/S37/S12/S17.
+- Invariant: Seat, handle and doorway contacts use shared world anchors; interior light and sound respond to opening state.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
