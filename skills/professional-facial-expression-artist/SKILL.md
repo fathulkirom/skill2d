@@ -35,3 +35,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S20/S28/S13.
 - Invariant: Gaze follows shared target; speech timing cannot overwrite locked audio; expression is not an emotion classifier.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate eyes, lids, iris, brows, cheeks, nose, lips, jaw, teeth and tongue; test expressions and visemes without identity drift. Actual integrated benchmark NOT_RUN.

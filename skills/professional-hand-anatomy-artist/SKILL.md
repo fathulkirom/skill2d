@@ -31,3 +31,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S29/S17/S41.
 - Invariant: One shared prop transform and ownership transition; occluded digits need not be visible.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate palm, digits, nails and joints; test opposition, grip contact, foreshortening and release. Actual integrated benchmark NOT_RUN.

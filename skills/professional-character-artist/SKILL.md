@@ -37,3 +37,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S21/S23/S27.
 - Invariant: Preserve intrinsic identity and distinguish projected limb length from physical length.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Build independent facial and body components, assemblies and ready-to-use characters. Require static artistic approval before rigging; preserve identity across views. Actual integrated benchmark NOT_RUN.

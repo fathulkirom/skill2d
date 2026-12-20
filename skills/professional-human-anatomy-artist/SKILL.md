@@ -35,3 +35,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S21/S25/S26/S27/S08.
 - Invariant: Preserve individual physical dimensions independently of projected lengths; coordinate joint contours with actual support and occlusion.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate skeletal, muscular, tendon, fat, soft tissue and skin geometry. Model individualized sex, age, chest, pelvis, groin, body composition, pregnancy, postpartum and lactation with age-appropriate nonsexual anatomy. Validate landmarks, seams and pose-dependent contours. Actual integrated benchmark NOT_RUN.

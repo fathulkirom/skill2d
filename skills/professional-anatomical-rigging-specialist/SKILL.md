@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S24/S25/S26/S27.
 - Invariant: Resolve targets in rig/world coordinates, not camera space; report unreachable constraints.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Use versioned landmarks, pivots, constraints and deformation contracts; test component compatibility and pose-specific redraw. Actual integrated benchmark NOT_RUN.

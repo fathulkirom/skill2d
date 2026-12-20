@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S12/S27/S41.
 - Invariant: Roots follow head-local anchors; contact and wetness persist across continuous shots.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate hairline, scalp, locks and facial hair; test occlusion and secondary motion. Actual integrated benchmark NOT_RUN.
