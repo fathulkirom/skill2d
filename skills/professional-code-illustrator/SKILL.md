@@ -74,3 +74,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S06/S08/S12/S18.
 - Invariant: Illustration does not change canonical scale or contact; clarify that procedural rasterization is allowed, imported raster artwork is not.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R08: Define SVG viewBox, positive dimensions, local coordinate convention and preserveAspectRatio explicitly. Compose parent/local affine transforms; namespace IDs and references per instance. Test non-square viewport, nested transforms, anchor round-trip and zero-size rejection. Actual benchmark NOT_RUN.

@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate roots, trunk, branches, leaves, flowers and fruit; author growth, seasonal and wind variants with stable identity. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R07: Model species-specific root architecture, stem nodes/internodes, branch attachments, petiole and blade geometry. Separate simple/compound leaves and alternate/opposite/spiral phyllotaxy. Growth extends tips and thickens woody stems separately; preserve attachment anchors and seeded variation. Test silhouettes and wind at multiple LODs. Actual benchmark NOT_RUN.

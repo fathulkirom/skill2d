@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Assemble room shell, fixtures and furniture using compatible dimensions, anchors and navigation clearance; validate contact and occlusion. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R05: Use room-local coordinates, explicit floor datum, wall openings and furniture footprints. Compose local transforms into scene coordinates; check door swing clearance, reachable interaction anchors, character scale and occlusion. Distinguish furniture master from room instance. Actual benchmark NOT_RUN.

@@ -32,3 +32,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S13/S43/S46/S48.
 - Invariant: World dimensions remain independent of screen projection; local occlusion can override global layer order.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R05/R08: Define a spatial graph with containment, adjacency, portals and traversable paths. Store local-to-parent affine transforms; compute world transform by parent matrix multiplication, reject cycles and singular transforms when inverse mapping is required. Validate room-to-room continuity and camera-specific projection. Actual benchmark NOT_RUN.

@@ -37,3 +37,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate terrain, rocks, vegetation, water and sky; preserve horizon, scale, depth and weather compatibility. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R07: Select vegetation by habitat and species traits; distinguish fibrous/taproot and aerial-root silhouettes when visible. Assemble terrain, plant instances and water with shared scale and ecological plausibility; avoid uniform tree repetition. Actual benchmark NOT_RUN.

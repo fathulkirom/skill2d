@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate foundations, structural members, walls, floors, roofs, openings and utilities; validate scale, connections and assembled silhouettes. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R05/R07/R08
+See [source register and proof plan](../../research/asset2d/R05_R07_R08_SPATIAL_BOTANY_GEOMETRY.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). R05: Model site/building/storey/space containment independently from reusable element definitions. Give each instance one owning spatial container and reference it elsewhere without duplication. Model opening as a host-wall cutout and door as a filling assembly with frame, leaf, handle and hinge/slide constraints. Validate elevation, opening fit and floor continuity. Adapt IFC semantics only, not BIM or 3D implementation. Actual benchmark NOT_RUN.
