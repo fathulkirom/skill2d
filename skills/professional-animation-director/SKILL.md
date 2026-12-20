@@ -17,3 +17,11 @@ Watch normal-speed playback with sound and silent playback where useful. Inspect
 A person exits a cafe into rain, opens an umbrella, waits for a passing bicycle and crosses the street. Coordinate grip, canopy opening, foot contact, bicycle trajectory, rain occlusion, puddle response, camera and sound. Compare uninterrupted coverage and motivated cuts. Add an optional subjective slow-motion beat with explicit clock mapping. Evaluate actual footage and record evidence under external benchmark protocol. NOT_RUN.
 ## Research
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-animation-director/references/playbook.md inspected. External Hostlife22/art-motion references/12-narrated-films-and-feedback.md blob 7e5563f672b3fb9fb2b1770d23ff5016d9f1860d inspected. Independently adapt cue timing, scoped repair, feedback and freeze principles. Reject mandatory multi-agent review, fixed repair counts, copied engine and generated assets. External license unverified; no upstream text/code/assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03 coverage, S08 action proposals, S10 physics and S17 audio.
+- Proposed writes: coordinated choreography and presentation mapping.
+- Coordinate with: S13/S14/S16/S18/S19.
+- Invariant: Coordinate rather than replace specialist state; preserve world time versus editorial time.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
