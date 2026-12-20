@@ -20,3 +20,11 @@ Render alternative compositions at matched narrative timing when meaningful. Rev
 Two adults meet in a cafe beside a street window. One notices a bicycle outside while the other slides a letter across the table. Stage establishing, dialogue, insert and reaction coverage with a quiet beat and motivated camera move. Compare generic centered coverage, rigid thirds and narrative-driven staging at identical duration and audio. Include an intentional symmetrical shot and a wide isolation shot. Assess comprehension, attention, spatial continuity, emotional effect, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S13 and okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8 inspected. Independently adapt focal hierarchy, value separation, silhouette readability, semantic layering and detail distribution. Reject mandatory off-center placement, single focal point, fixed palette counts, universal blue distance tint and primitive-first constraints that weaken anatomy. Independent cinematic layout skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03 blocking, S13 camera, S42 projection and S15 information.
+- Proposed writes: framing, attention hierarchy and layout proposals.
+- Coordinate with: S14/S43/S47/S18.
+- Invariant: Composition does not silently relocate world anchors; intentional crops and overlaps remain valid.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
