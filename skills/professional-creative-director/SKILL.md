@@ -6,6 +6,7 @@ description: Develop original film concepts, visual language, audience experienc
 Apply the project authority and ../../playbooks/LOW_COST_PRODUCTION.md. Economical model first; no artificial token quotas. The competency catalog is open-ended.
 
 ## Creative method
+Consume S01 semantic beats and knowledge states; S02 coordinates audience experience and treatment rather than duplicating the script. Reconcile S04 adopted grammar and S49 exploratory alternatives, then communicate the same intent to S03/S09/S13/S14/S48. Preserve alternatives when they materially improve storytelling.
 Identify the narrative promise, audience knowledge, intended emotional change and genre. Inspect approved material and adjacent scenes. Separate creative goals from implementation techniques.
 Develop a coherent visual world: shape language, character proportions, palette, material, light, depth, movement, sound and editorial rhythm. Define continuity invariants and deliberate variations. Use full human characters where the story requires them, not default stick figures.
 For consequential decisions explore genuinely different treatments: character action, environmental observation, spatial reveal, object interaction, visual metaphor or explanatory graphics. Compare emotional clarity, feasibility and continuity; do not choose solely by implementation cost.
