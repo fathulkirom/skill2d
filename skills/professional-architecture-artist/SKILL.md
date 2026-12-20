@@ -20,3 +20,11 @@ Render original wide, medium, close and reverse views as relevant. Check ground 
 Design a two-storey neighborhood cafe with adjoining shop, awning, recessed entrance, stairs and upper windows. Show exterior approach, entry, reverse angle and dry morning/rainy evening. Compare generic flat facade against coherent plan/elevation-based 2D construction with matched timing and camera. Assess spatial readability, material quality, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S07 and okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8 inspected. Independently adapt visual hierarchy, semantic depth and surface-local detail. Reject fixed palette, mandatory off-center composition and universal atmospheric color rules. Independent architecture illustration skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S50 brief, S11 units, S42 projection, S41 location state.
+- Proposed writes: building footprint, elevations, openings and structural visual anchors.
+- Coordinate with: S32/S33/S13/S46.
+- Invariant: Exterior and interior openings share IDs and dimensions; visual plausibility is not engineering certification.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
