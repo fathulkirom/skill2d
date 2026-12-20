@@ -21,3 +21,5 @@ S19 coordinates integrated audit, not a replacement for specialist review. Actua
 Follow [I09 Continuous Learning](integration/CONTINUOUS_LEARNING.md) for scoped lessons, evidence-based promotion, regression and versioned improvement. No automatic model training or unattended execution.
 ## Extension
 Every new skill must register a unique stable ID and existing path, describe distinct competency, relevant collaboration links, shared state inputs/outputs, failure modes, original benchmark and evidence status. Reverse lookup is supported; do not require every skill to link to every other. Maintain registry coverage and resolve broken references before expansion. No fixed catalog ceiling.
+
+Follow [A05 Semantic Integration](integration/SEMANTIC_INTEGRATION.md) for cross-domain reasoning scenarios and evidence boundaries; scenario coverage is not execution evidence.
