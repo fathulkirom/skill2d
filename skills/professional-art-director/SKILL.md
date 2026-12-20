@@ -19,3 +19,11 @@ Design a neighborhood cafe in rain and morning light, with two distinct adult ch
 Canonical art direction brief, model/set sheets as needed, palette and light rules, semantic layer map, scale anchors, state variants and visual proof. No fixed number of documents or assets.
 ## Research
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-art-director/references/playbook.md inspected. External okalldal/svg-skill rich-svg-illustration/SKILL.md blob 533aa23e7aa524028e5f4dfebb31eb7d9497af43 inspected. Independently apply semantic artwork, focal hierarchy and render-inspect-repair concepts. Do not adopt mandatory dependencies, fixed artifact bundles or revision counts. External license unverified; no upstream text/code/assets vendored. Further research and actual comparative benchmarks NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S02 intent, S49 style studies, S50 set proposals.
+- Proposed writes: approved-design proposals, semantic landmarks and visual grammar.
+- Coordinate with: S05/S06/S07/S12/S47.
+- Invariant: Separate intrinsic design from pose, light and grade; no competing identity record.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
