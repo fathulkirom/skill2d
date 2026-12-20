@@ -18,3 +18,11 @@ Render head turns, walking, stopping, wind, rain and hand interaction as relevan
 Two adults with short textured hair and a long tied hairstyle walk outside, turn into wind, stop and enter a cafe; one adjusts hair by hand. Compare rigid hair silhouette against motivated lock-level secondary motion with identical camera and timing. Assess identity, attachment, naturalness, clipping, render time and cost. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S27 inspected. Independently adapt overlapping action and anchored material motion. Reject fixed lag/amplitude quotas and mandatory CSS workflow. Independent hair illustration/animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S30 hairstyle, S21 head pose, S10 acceleration and S38 wind.
+- Proposed writes: hair contours, attachment and secondary motion state.
+- Coordinate with: S08/S12/S27/S41.
+- Invariant: Roots follow head-local anchors; contact and wetness persist across continuous shots.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
