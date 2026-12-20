@@ -18,3 +18,11 @@ Record shot purpose, camera pose/target, projection, FOV, timing, continuous ran
 Track a walking adult along a cafe street, settle as they stop, reveal a window through foreground occlusion, then cut to a reaction and rack focus between meaningful depths. Compare static coverage, optical zoom and projected dolly. Evaluate actual motion smoothness, framing, continuity and storytelling with sound; record assumptions, model, time and cost. NOT_RUN.
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-cinematographer/references/playbook.md inspected. Hostlife22/art-motion references/11-long-scroll-films.md blob 79e837863d980fb3105e146c913959c5fffbb0ad inspected. Independently adapt continuous world timing, subject tracking and seam inspection. Reject mandatory forward-only camera, fixed screen anchors, generated sprites, copied engine and fixed music tempo. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S03 shot intent, S11/S42 geometry, S09 motion and S17 cues.
+- Proposed writes: camera trajectory, framing, focus and projection parameters.
+- Coordinate with: S14/S43/S48/S18.
+- Invariant: Camera changes do not mutate world events; continuous moves preserve intended velocity and projection.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
