@@ -18,3 +18,11 @@ Render standing, sitting, reaching, walking and wind/rain variants as relevant. 
 Two adults wearing distinct fitted cotton shirt and loose jacket walk, sit, reach and exit into wind and rain. Compare rigid colored limb overlays against pose-dependent garment panels and material-aware motion with matched camera and timing. Record naturalness, clipping, pattern drift, render time and cost. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected and SKILL2D S20 inspected. Independently adapt cross-contour pattern deformation, volume and pose-specific construction. Reject fixed proportions, 3D construction requirements and copied implementation. Independent costume and cloth-animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S30 wardrobe identity, S20 anatomy, S23 pose and S38 weather.
+- Proposed writes: garment panels, deformation, fabric response and wardrobe state proposals.
+- Coordinate with: S08/S12/S28/S44/S41.
+- Invariant: Preserve garment identity and attachment; wetness comes from shared world state, not arbitrary shot reset.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
