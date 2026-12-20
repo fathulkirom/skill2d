@@ -20,3 +20,11 @@ Render actual footage, compare effects-on/off, review normal speed with audio an
 A rainy street at dusk: bicycle crosses puddle, pedestrian passes behind foreground awning, window light reflects on wet pavement and wind moves leaves. Include contact-triggered spray, depth occlusion, atmosphere and moving camera. Compare simple authored and procedural effects, inspect actual footage and measure render cost, time and quality. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f inspected; internal WORLD-EXPLAINED motion-vfx playbook at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected during S15. Independently adapt filter bounds, alpha clipping, seeded texture and renderer-specific testing. Reject fixed effect presets and unsupported portability claims. External license verification and comparative skill benchmark pending; no upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S10/S39/S38 physical events, S12 light, S13 camera and S14 timeline.
+- Proposed writes: effect passes, emission and decay cues, compositing masks.
+- Coordinate with: S17/S18/S46/S19.
+- Invariant: Effects consume shared event IDs; do not independently move contact or hide defects with blur.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
