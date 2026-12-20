@@ -20,3 +20,11 @@ Use existing frame evaluation, unique SVG IDs, stable seeds, bounded filters and
 Create a rainy cafe interior overlooking a street, with foreground window frame, two adults at a table, transparent glass, passing motorcycle and distant buildings. Show static establishing, lateral track, dolly, motivated rack focus and reverse coverage. Compare flat composition, parallax-only and integrated dimensional 2D using identical story and duration. Assess spatial comprehension, volume, occlusion, optical continuity, naturalness, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S42 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt coordinated depth cues, form shading and contact grounding. Reject fixed cue counts, fixed shading zones, 3D construction requirements and simplistic lens inference. Independent dimensional 2D skill comparison, optical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S42 projection, S12 light, S45 atmosphere, S13 focus and S41 state.
+- Proposed writes: semantic layer graph, local occlusion and depth-aware compositing proposals.
+- Coordinate with: S16/S18/S44/S46/S48.
+- Invariant: Depth cues derive from shared geometry and light; no compulsory cue count or arbitrary layer speeds.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
