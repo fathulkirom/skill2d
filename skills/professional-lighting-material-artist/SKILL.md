@@ -18,3 +18,11 @@ Synchronize moving light, shadow, reflection and weather with world state, chara
 Draw a cafe window, wooden table, fabric sleeve, ceramic cup, clear water glass and metal spoon in morning sun and rainy evening practical lighting. Move a hand and camera; verify contact shadows, reflection, transmission, wet surfaces and stable textures. Compare treatments using actual rendered footage and external benchmark protocol. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f and previously inspected references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561. Independently adapt mask discipline, filter bounds, deterministic texture, renderer-specific verification and coherent light direction. Exclude fixed color palettes, fixed filter presets and 3D implementations. Upstream mentions upbrew-tech/svg-creator-skill; direct source and license verification pending. No upstream code/text/assets vendored. Actual comparative benchmark NOT_RUN.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S04 material identity, S11 geometry, S38 weather and S47 color script.
+- Proposed writes: motivated light and material-response proposals.
+- Coordinate with: S44/S45/S46/S16/S18.
+- Invariant: Intrinsic material color, illumination and grade are distinct; shared sources drive shadows and reflections.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
