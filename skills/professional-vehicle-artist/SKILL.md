@@ -20,3 +20,11 @@ Render neutral views, turns, acceleration, braking, rough-road motion and charac
 Create an original motorcycle with rider, bicycle and small car traveling along an Indonesian-inspired street; include a turn, stop, uneven surface and puddle. Compare generic translated vehicle silhouettes against view-aware geometry and contact-aware mechanics with matched timing and camera. Assess recognition, perceived mass, contact, naturalness, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S10 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt separate object geometry and surface-direction detail, extend existing physical motion principles. Reject copied engine, fixed style recipes and mandatory motion quotas. Independent vehicle illustration/animation skill comparison, engineering reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S33 route, S10 mechanics, S29 rider contacts, S38 surface state.
+- Proposed writes: vehicle geometry, trajectories, wheel and articulation state.
+- Coordinate with: S23/S39/S46/S17/S41.
+- Invariant: Wheel travel, steering and rider contact share world trajectory; spray and sound derive from actual events.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
