@@ -20,3 +20,11 @@ Render original material swatches, closeups, wide shots, moving camera, deformin
 A cafe table with wood grain, woven sleeve, skin, brushed metal spoon, glazed ceramic cup, clear glass and concrete floor transitions from morning to rain. Include hand contact, cloth deformation, camera push-in and reverse view. Assess material recognition, temporal stability, depth, render time and cost against flat and generic noise baselines. NOT_RUN.
 ## Research
 SKILL2D S12 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f inspected in part. Independently adapt deterministic noise, directional frequencies, clipping, scale-aware detail and renderer-specific checks. Reject fixed material recipes, universal noise parameters and unverified portability. Upstream cites upbrew-tech/svg-creator-skill; direct source and license verification, independent procedural texture skill comparison and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S12 material identity, S27/S31–S39 surface geometry and S42 projection.
+- Proposed writes: surface-local texture parameters, seeds and sampling strategy.
+- Coordinate with: S05/S18/S43/S47.
+- Invariant: Texture follows material coordinates and deformation; wetness and illumination remain distinct from intrinsic color.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
