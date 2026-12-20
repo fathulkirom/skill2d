@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S09/S17/S27/S46.
 - Invariant: One authoritative contact constraint per interaction; resolve coupled hand/prop tracks before rendering.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Select compatible rig or authored redraw by style and action; preserve identity, contact, arcs and secondary motion; test actual footage. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

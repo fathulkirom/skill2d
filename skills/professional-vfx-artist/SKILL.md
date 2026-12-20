@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S17/S18/S46/S19.
 - Invariant: Effects consume shared event IDs; do not independently move contact or hide defects with blur.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate reusable effect components, masks, emitters and timing; bind to source events and test compositing, occlusion and readability. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

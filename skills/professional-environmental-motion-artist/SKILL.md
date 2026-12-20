@@ -35,3 +35,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S12/S16/S17/S18/S41.
 - Invariant: shared forcing and event IDs govern coupled effects; collaboration cycles are not unsolved causal loops.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Bind reusable environmental motion to wind, material, anchors and state; test temporal continuity and interactions. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

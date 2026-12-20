@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S08/S23/S25/S24.
 - Invariant: Independent actor intent shares contact and ownership events; stillness is valid.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Create reusable gesture assets with semantic intent, hand shapes, gaze, support and timing; adapt to character identity and shot. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

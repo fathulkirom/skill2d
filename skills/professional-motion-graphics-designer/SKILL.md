@@ -31,3 +31,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S48/S17/S18/S19.
 - Invariant: Preserve factual qualifiers, actual reading time and action visibility; no mandatory overlay quotas.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Create editable typography, diagrams, interfaces and symbolic assets with responsive layout, language variants and timing; validate legibility and narrative function. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

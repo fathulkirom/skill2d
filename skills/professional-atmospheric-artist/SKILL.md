@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S16/S43/S46/S47/S17.
 - Invariant: Use shared medium and light state; avoid double attenuation between passes and distinguish subjective atmosphere.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Author layered fog, haze, dust and atmospheric perspective with depth and lighting bindings; test visibility and temporal coherence. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
