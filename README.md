@@ -44,3 +44,17 @@ Work incrementally. Verify upstream repository, exact source revision, license a
 
 ## Status
 Foundation charter and initial Code Illustrator draft exist. Unified roadmap established; individual film skill adaptation, deeper source audits and rendered benchmarks are pending. No production engine or external dependencies introduced. Do not modify other repositories as part of this project.
+
+## Primary priority: cost-efficient professional film production
+Economical coding models are the primary design target across all 19 competencies, not a fallback tier. Premium models are optional, never required or automatically selected. Preserve the same artistic and audiovisual acceptance criteria regardless of model price.
+
+- Keep core skill instructions concise; load only relevant references, recipes and examples.
+- Decompose complex shots into bounded tasks with explicit inputs, outputs and acceptance checks.
+- Prefer proven, editable code techniques and deterministic calculations over repeated speculative generation.
+- Use lightweight previews, objective automated checks and targeted repairs before expensive final renders. Human or capable visual review remains necessary for artistic acceptance.
+- Preserve approved work and reuse applicable knowledge without forcing repetitive visual templates.
+- Record reusable lessons, failure causes and correction methods; avoid redundant context and duplicated instructions.
+- No new engine, mandatory service, paid API, automatic model switching or image/video generator.
+- Benchmark economical models first using matched tasks, same model/settings, before/after skill guidance, measured input/output tokens, API cost where available, elapsed time, rework and actual audiovisual quality. Report unavailable measurements as NOT_RUN. No assumed savings or quality claims.
+
+This is a design policy, not evidence of achieved cost savings. Benchmark execution and detailed per-skill optimization remain pending.
