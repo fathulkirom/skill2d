@@ -20,3 +20,11 @@ Track landscape ID, plan revision, terrain anchors, water level, weather, time, 
 Create an original tropical hill landscape with ridge, valley, river, footpath, scattered homes and forest edge. Show a walker approaching a viewpoint, tracking along a slope and revealing the valley in morning and misty rain. Compare generic layered mountains against geographically coherent terrain and motivated atmosphere with matched timing. Assess spatial comprehension, ecological plausibility, depth, naturalness, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S07 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt region-aware directional texture, large-mass composition and separate focal details. Reject copied engine, mandatory style recipes and motion quotas. Independent landscape illustration skill comparison, geography/ecology reference verification, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S50 geography, S11 units, S38 climate and S41 state.
+- Proposed writes: terrain profiles, drainage, ecological zones and landmarks.
+- Coordinate with: S33/S35/S39/S45.
+- Invariant: Water routes and ground contacts follow shared terrain; distinguish fictional geography from verified facts.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
