@@ -5,7 +5,7 @@ description: Integrate original cinematic world design, cultural and historical 
 # S50 Professional Production Designer — draft 0.1
 Extend S02–S07, S27, S30–S38, S41–S49. Use original SVG/Canvas/TypeScript and existing Remotion/FFmpeg. No new engine, 3D models, generated images, external visual assets or artificial token/revision ceilings. Economical models first.
 ## World brief and authority
-Read approved story, geography, era, genre, character histories, social context and narrative events. Separate documented facts, fictional choices, owner locks and unknowns. Research relevant architecture, technologies, occupations, local climate, customs and material availability where factual accuracy matters; record sources and uncertainty. Avoid inferring income, morality or identity from stereotyped possessions. Design specific inhabitants rather than generic social categories. Coordinate S04 art direction and S49 visual grammar; do not create competing authority.
+Read approved story, geography, era, genre, character histories, social context and narrative events. Separate documented facts, fictional choices, owner locks and unknowns. Research relevant architecture, technologies, occupations, local climate, customs and material availability where factual accuracy matters; record sources and uncertainty. Avoid inferring income, morality or identity from stereotyped possessions. Design specific inhabitants rather than generic social categories. Coordinate S04 adopted visual grammar and S49 exploratory visual development; do not create competing authority. Follow the shared I06 responsibility and conflict contract.
 ## Environmental storytelling
 For each meaningful location determine function, occupants, history, maintenance, daily routines, recent events and story purpose. Translate these into plausible spatial arrangement, wear, repairs, stored objects, signage, lighting and sound opportunities. Distinguish essential story clues, supporting details and background texture. Make clues readable at intended framing and reveal time without forcing explanatory text. A quiet empty room may be the correct design. Do not add clutter for its own sake.
 ## Integrated set design
@@ -23,7 +23,7 @@ SKILL2D S07 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac5
 
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
-- Reads: S01 story, S02 intent, S49 grammar and S41 chronology.
+- Reads: S01 story, S02 intent, S04 adopted grammar, S49 visual options and S41 chronology.
 - Proposed writes: integrated set design, geography and environmental storytelling proposals.
 - Coordinate with: S04/S07/S27/S31–S39/S48.
 - Invariant: S50 coordinates world function and set coherence; S04 coordinates visual grammar; specialist proposals share canonical IDs.
