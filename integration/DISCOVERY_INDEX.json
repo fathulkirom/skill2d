@@ -1,0 +1,592 @@
+{
+  "version": 1,
+  "semantics": "Nonexclusive search hints; not a classifier or mandatory selection. Read actual skill before use.",
+  "skills": [
+    {
+      "id": "S01",
+      "path": "skills/professional-screenwriter/SKILL.md",
+      "searchTerms": [
+        "story",
+        "narrative",
+        "script",
+        "dialogue",
+        "narration",
+        "cerita",
+        "naskah"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S02",
+      "path": "skills/professional-creative-director/SKILL.md",
+      "searchTerms": [
+        "creative",
+        "direction",
+        "genre",
+        "audience",
+        "intent",
+        "konsep"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S03",
+      "path": "skills/professional-film-director/SKILL.md",
+      "searchTerms": [
+        "film",
+        "direction",
+        "blocking",
+        "staging",
+        "action",
+        "adegan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S04",
+      "path": "skills/professional-art-director/SKILL.md",
+      "searchTerms": [
+        "art",
+        "direction",
+        "style",
+        "design",
+        "visual",
+        "grammar"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S05",
+      "path": "skills/professional-code-illustrator/SKILL.md",
+      "searchTerms": [
+        "svg",
+        "canvas",
+        "illustration",
+        "contours",
+        "gambar"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S06",
+      "path": "skills/professional-character-artist/SKILL.md",
+      "searchTerms": [
+        "character",
+        "design",
+        "silhouette",
+        "character",
+        "tokoh"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S07",
+      "path": "skills/professional-environment-artist/SKILL.md",
+      "searchTerms": [
+        "environment",
+        "scenery",
+        "location",
+        "lingkungan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S08",
+      "path": "skills/professional-character-animator/SKILL.md",
+      "searchTerms": [
+        "character",
+        "motion",
+        "animation",
+        "pose",
+        "gerak"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S09",
+      "path": "skills/professional-animation-director/SKILL.md",
+      "searchTerms": [
+        "animation",
+        "direction",
+        "choreography",
+        "coordination"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S10",
+      "path": "skills/professional-physics-animator/SKILL.md",
+      "searchTerms": [
+        "physics",
+        "gravity",
+        "collision",
+        "momentum",
+        "fisika"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S11",
+      "path": "skills/professional-spatial-designer/SKILL.md",
+      "searchTerms": [
+        "space",
+        "depth",
+        "scale",
+        "geometry",
+        "ruang"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S12",
+      "path": "skills/professional-lighting-material-artist/SKILL.md",
+      "searchTerms": [
+        "lighting",
+        "material",
+        "illumination",
+        "cahaya"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S13",
+      "path": "skills/professional-cinematographer/SKILL.md",
+      "searchTerms": [
+        "camera",
+        "lens",
+        "cinematography",
+        "framing",
+        "kamera"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S14",
+      "path": "skills/professional-film-editor/SKILL.md",
+      "searchTerms": [
+        "editing",
+        "cuts",
+        "timeline",
+        "montage",
+        "penyuntingan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S15",
+      "path": "skills/professional-motion-graphics-designer/SKILL.md",
+      "searchTerms": [
+        "motion",
+        "graphics",
+        "typography",
+        "data",
+        "text",
+        "tipografi"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S16",
+      "path": "skills/professional-vfx-artist/SKILL.md",
+      "searchTerms": [
+        "vfx",
+        "particles",
+        "compositing",
+        "effects",
+        "efek"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S17",
+      "path": "skills/professional-sound-designer/SKILL.md",
+      "searchTerms": [
+        "sound",
+        "audio",
+        "foley",
+        "mix",
+        "suara"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S18",
+      "path": "skills/professional-remotion-developer/SKILL.md",
+      "searchTerms": [
+        "remotion",
+        "typescript",
+        "ffmpeg",
+        "rendering",
+        "code"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S19",
+      "path": "skills/professional-film-animation-auditor/SKILL.md",
+      "searchTerms": [
+        "audit",
+        "defects",
+        "quality",
+        "evidence",
+        "review"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S20",
+      "path": "skills/professional-human-anatomy-artist/SKILL.md",
+      "searchTerms": [
+        "human",
+        "anatomy",
+        "joints",
+        "proportions",
+        "anatomi"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S21",
+      "path": "skills/professional-facial-expression-artist/SKILL.md",
+      "searchTerms": [
+        "face",
+        "expression",
+        "gaze",
+        "lip",
+        "sync",
+        "wajah"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S22",
+      "path": "skills/professional-human-gesture-artist/SKILL.md",
+      "searchTerms": [
+        "gesture",
+        "acting",
+        "body",
+        "language",
+        "gestur"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S23",
+      "path": "skills/professional-anatomical-rigging-specialist/SKILL.md",
+      "searchTerms": [
+        "rigging",
+        "ik",
+        "fk",
+        "constraints",
+        "sendi"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S24",
+      "path": "skills/professional-human-locomotion-animator/SKILL.md",
+      "searchTerms": [
+        "locomotion",
+        "walking",
+        "running",
+        "gait",
+        "berjalan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S25",
+      "path": "skills/professional-hand-anatomy-artist/SKILL.md",
+      "searchTerms": [
+        "hand",
+        "fingers",
+        "grip",
+        "tangan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S26",
+      "path": "skills/professional-foot-anatomy-artist/SKILL.md",
+      "searchTerms": [
+        "foot",
+        "heel",
+        "toe",
+        "contact",
+        "kaki"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S27",
+      "path": "skills/professional-costume-artist/SKILL.md",
+      "searchTerms": [
+        "costume",
+        "clothing",
+        "fabric",
+        "pakaian"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S28",
+      "path": "skills/professional-hair-animation-artist/SKILL.md",
+      "searchTerms": [
+        "hair",
+        "wind",
+        "secondary",
+        "motion",
+        "rambut"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S29",
+      "path": "skills/professional-body-mechanics-specialist/SKILL.md",
+      "searchTerms": [
+        "body",
+        "mechanics",
+        "balance",
+        "load",
+        "weight"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S30",
+      "path": "skills/professional-character-identity-specialist/SKILL.md",
+      "searchTerms": [
+        "character",
+        "identity",
+        "continuity",
+        "recognition"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S31",
+      "path": "skills/professional-architecture-artist/SKILL.md",
+      "searchTerms": [
+        "architecture",
+        "building",
+        "doors",
+        "windows",
+        "bangunan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S32",
+      "path": "skills/professional-interior-environment-artist/SKILL.md",
+      "searchTerms": [
+        "interior",
+        "furniture",
+        "room",
+        "ruangan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S33",
+      "path": "skills/professional-urban-environment-artist/SKILL.md",
+      "searchTerms": [
+        "urban",
+        "street",
+        "traffic",
+        "kota"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S34",
+      "path": "skills/professional-landscape-artist/SKILL.md",
+      "searchTerms": [
+        "landscape",
+        "terrain",
+        "geography",
+        "alam"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S35",
+      "path": "skills/professional-vegetation-artist/SKILL.md",
+      "searchTerms": [
+        "vegetation",
+        "plants",
+        "trees",
+        "tumbuhan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S36",
+      "path": "skills/professional-vehicle-artist/SKILL.md",
+      "searchTerms": [
+        "vehicle",
+        "wheel",
+        "steering",
+        "kendaraan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S37",
+      "path": "skills/professional-prop-object-artist/SKILL.md",
+      "searchTerms": [
+        "prop",
+        "object",
+        "grip",
+        "hinge",
+        "benda"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S38",
+      "path": "skills/professional-weather-artist/SKILL.md",
+      "searchTerms": [
+        "weather",
+        "rain",
+        "wind",
+        "wetness",
+        "hujan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S39",
+      "path": "skills/professional-water-fluid-artist/SKILL.md",
+      "searchTerms": [
+        "water",
+        "fluid",
+        "splash",
+        "puddle",
+        "air"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S40",
+      "path": "skills/professional-environmental-motion-artist/SKILL.md",
+      "searchTerms": [
+        "ambient",
+        "motion",
+        "environmental",
+        "causality"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S41",
+      "path": "skills/professional-world-continuity-specialist/SKILL.md",
+      "searchTerms": [
+        "world",
+        "continuity",
+        "chronology",
+        "state"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S42",
+      "path": "skills/professional-perspective-projection-specialist/SKILL.md",
+      "searchTerms": [
+        "perspective",
+        "projection",
+        "vanishing",
+        "point"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S43",
+      "path": "skills/professional-dimensional-2d-artist/SKILL.md",
+      "searchTerms": [
+        "dimensional",
+        "depth",
+        "parallax",
+        "occlusion"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S44",
+      "path": "skills/professional-procedural-texture-artist/SKILL.md",
+      "searchTerms": [
+        "procedural",
+        "texture",
+        "grain",
+        "noise"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S45",
+      "path": "skills/professional-atmospheric-artist/SKILL.md",
+      "searchTerms": [
+        "atmosphere",
+        "haze",
+        "fog",
+        "smoke",
+        "kabut"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S46",
+      "path": "skills/professional-shadow-reflection-artist/SKILL.md",
+      "searchTerms": [
+        "shadow",
+        "reflection",
+        "mirror",
+        "bayangan"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S47",
+      "path": "skills/professional-color-color-script-artist/SKILL.md",
+      "searchTerms": [
+        "color",
+        "grade",
+        "palette",
+        "warna"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S48",
+      "path": "skills/professional-composition-layout-artist/SKILL.md",
+      "searchTerms": [
+        "composition",
+        "layout",
+        "hierarchy"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S49",
+      "path": "skills/professional-visual-development-artist/SKILL.md",
+      "searchTerms": [
+        "visual",
+        "development",
+        "concept",
+        "style"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "S50",
+      "path": "skills/professional-production-designer/SKILL.md",
+      "searchTerms": [
+        "production",
+        "design",
+        "set",
+        "world",
+        "geography"
+      ],
+      "status": "draft"
+    }
+  ]
+}
