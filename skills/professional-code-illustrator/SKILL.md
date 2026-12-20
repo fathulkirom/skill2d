@@ -59,3 +59,11 @@ Group large, medium and small forms with intentional negative space and focal co
 ## Original practice and review
 Draw a ceramic cup with handle opening, rim ellipse, interior liquid, table contact and directional light. Then draw a clothed human reaching for it, preserving hand grip, occlusion and pose-dependent contours. Extend to a rainy street with a bicycle and shop window. Compare different visual treatments at wide and close scales. Render stills and motion with existing tools, diagnose defects, revise until acceptance or report blockers. No new dependencies or fixed revision counts.
 Additional external reference inspected: okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8. Adapt hierarchy, silhouette and depth concepts independently; reject fixed palette or composition rules. License verification and rendered comparison remain pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S04 design, S42 projection and S48 staging.
+- Proposed writes: editable contours, local pivots, masks and material artwork.
+- Coordinate with: S06/S08/S12/S18.
+- Invariant: Illustration does not change canonical scale or contact; clarify that procedural rasterization is allowed, imported raster artwork is not.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
