@@ -20,3 +20,11 @@ Render establishing, pedestrian tracking, intersection and reverse shots as rele
 Create an original Indonesian-inspired mixed-use neighborhood with alley, cafe, sidewalk, intersection, motorcycles, pedestrians and drainage. Show a character walking from shop to crossing in dry morning and rainy evening with tracking and reverse shots. Compare generic scrolling street against coherent plan and event-aware choreography with matched timing. Assess spatial comprehension, local plausibility, naturalness, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S31 and Hostlife22/art-motion references/11-long-scroll-films.md blob 79e837863d980fb3105e146c913959c5fffbb0ad inspected. Independently adapt connected world segments, ground anchors and event-relative timing. Reject copied engine, generated sprites, fixed ground coordinates, mandatory forward-only camera and fixed music tempo. Independent urban illustration skill comparison, location-specific research, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S50 location brief, S31 footprints, S34 terrain and S41 chronology.
+- Proposed writes: street graph, route anchors and occupancy events.
+- Coordinate with: S24/S36/S38/S40/S17.
+- Invariant: Traffic and pedestrians share route geometry and occupancy; camera cuts do not teleport entities.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
