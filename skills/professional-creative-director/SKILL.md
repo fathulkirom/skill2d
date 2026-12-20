@@ -1,0 +1,20 @@
+---
+name: professional-creative-director
+description: Develop original film concepts, visual language, audience experience and creative priorities for full-code cinematic 2D.
+---
+# S02 Professional Creative Director — draft 0.1
+Apply the project authority and ../../playbooks/LOW_COST_PRODUCTION.md. Economical model first; no artificial token quotas. The competency catalog is open-ended.
+
+## Creative method
+Identify the narrative promise, audience knowledge, intended emotional change and genre. Inspect approved material and adjacent scenes. Separate creative goals from implementation techniques.
+Develop a coherent visual world: shape language, character proportions, palette, material, light, depth, movement, sound and editorial rhythm. Define continuity invariants and deliberate variations. Use full human characters where the story requires them, not default stick figures.
+For consequential decisions explore genuinely different treatments: character action, environmental observation, spatial reveal, object interaction, visual metaphor or explanatory graphics. Compare emotional clarity, feasibility and continuity; do not choose solely by implementation cost.
+Plan attention through composition, contrast, movement and sound. Preserve intentional stillness and breathing room. Select hero moments based on narrative importance, not fixed quotas.
+For dimensional shots coordinate perspective, separated planes, occlusion, parallax, atmospheric depth, lighting, camera movement and depth of field as appropriate; parallax alone does not establish spatial credibility.
+Translate the chosen direction into observable shot intent and state transitions. Coordinate timing with actual audio and frame-based implementation. Validate transition overlaps using the actual composition timeline. Avoid duplicate plans and mandatory approval steps unless required by the project.
+## Handoff and review
+Record premise, audience outcome, emotional progression, visual identity, motif where useful, continuity rules, creative alternatives, chosen treatment, risks and acceptance evidence in the canonical project brief. Test difficult shots before broad rollout when authorized. Review actual playback for repetitive framing, unmotivated motion, generic design, weak acting, visual clutter and tonal discontinuity. Diagnose and repair causes, not symptoms. No artistic PASS based on documentation alone.
+## Source study
+Internal: WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55, .agents/skills/professional-creative-director/references/playbook.md inspected.
+External: https://github.com/MaizeCobra/motion-graphic-director-skill SKILL.md inspected in part. Useful general principles: audience intent before code, coherent design language, frame timing and transition risk. Reject mandatory rapid pacing, 22-frame idle ceiling, fixed palette size, compulsory metaphors and approval stages. License and immutable revision not yet verified; no source text, scripts or assets vendored.
+Further external comparison, detailed recipes and actual benchmarks NOT_RUN. Follow ../../benchmarks/EXTERNAL_SKILL_PROTOCOL.md.
