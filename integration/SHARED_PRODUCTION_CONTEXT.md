@@ -18,6 +18,17 @@ Each meaningful record has stable ID, scope (project/sequence/scene/shot/entity/
 Use explicit units, coordinate axes, handedness, origin and transform direction. Record local-to-world and world-to-screen mappings; depth metadata is not a 3D model. Define angle units and color space. Use stable seeds and deterministic sampling where relevant.
 ## Time contract
 World chronology, shot-local time, editorial presentation time and audio sample time are distinct. Store rational fps p/q, sample rate R and half-open frame intervals [start,end). Frame boundary n maps to n*q/p seconds and sample round(n*q*R/p) using one documented rounding rule. Map adjacent intervals from absolute boundaries to avoid accumulated drift. Actual approved audio alignment is authority for spoken timing; editorial remapping is explicit and must not alter locked audio. Contacts, sound cues and visual effects share event IDs and mapped time. No universal frame rate or sample rate imposed. A frame is a sampling interval, not the precision limit of world events or audio. Preserve subframe event times as rational seconds or exact sample positions where appropriate; explicitly map to visible frame intervals and record quantization error. Milliseconds are a reporting unit, not a second independent clock. Declare timeline origin, offsets, local/global mapping and rounding ties; handle negative preroll explicitly. Verify decoded presentation timestamps and audio priming/padding against intended alignment.
+## Cross-domain invariants (A03)
+- Distinguish design, physical instance, semantic feature and renderer-instance IDs. Preserve intrinsic identity independently of mutable state and presentation. Stable procedural seeds follow material/entity features, not frames or camera views.
+- Use one canonical geography and compatible coordinate conventions; exterior/interior openings, terrain, routes and rooted anchors resolve shared records.
+- Reconcile anatomy, support, grip and object transforms jointly. Record unreachable targets and residuals rather than silently stretching anatomy or overriding locked contacts.
+- Distinguish regional weather forcing, local exposure, surface wetness and liquid volume. Apply each physical event once; multiple consumers may derive consequences without duplicating state changes.
+- Separate intrinsic material, light transport, atmospheric path segments and output grading. Avoid duplicate attenuation, reflection contributions and global exposure transforms.
+- Preserve actor-specific knowledge, stimulus and intent; coordinate facial/body performance and audience information order without forcing synchronized reactions.
+- Use one explicit mapping among world, shot, presentation and audio time, including subframe events, transition ownership and decoded sync.
+- Original code-generated rasterization and procedural caches are allowed; imported visual artwork, image/video generators and 3D models remain excluded.
+These invariants constrain consistency, not artistic style or mandatory implementation. Intentional stylization follows I06. All future competencies inherit them; actual integrated audiovisual validation remains NOT_RUN.
+
 ## Change protocol
 1. Identify baseline revision, affected IDs, before/after values, reason, evidence and lock status.
 2. Trace relevant readers and causal dependencies; distinguish required consequences from optional artistic cues.
