@@ -20,3 +20,11 @@ Compare light and heavy objects of identical appearance with controlled framing.
 An adult lifts two visually identical boxes with different assumed masses, carries one, pushes a resistant cart, then shares a load with another adult. Compare generic pose interpolation against motivated contact-aware whole-body mechanics with matched task and camera. Evaluate perceived weight, balance, contact, naturalness, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S10 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently extend support, force and load-transfer reasoning; reject fixed proportions, 3D construction and neck-position proxy as universal balance test. Independent biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S10 physical assumptions, S20 anatomy, S24 support and S37 load.
+- Proposed writes: whole-body balance, load transfer and constraint proposals.
+- Coordinate with: S08/S23/S25/S26/S17.
+- Invariant: Distinguish static support checks from dynamic motion; shared mass and contact assumptions govern effort.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
