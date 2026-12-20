@@ -20,3 +20,11 @@ Review actual normal-speed audiovisual sequence, silent playback and consecutive
 An adult leaves home carrying a bag, travels along a street in increasing rain, enters a cafe, places the bag and drinks from a glass, then returns home after an editorial time jump. Include reverse coverage and a clearly marked flashback. Seed wrong bag ownership, misplaced door, unexplained dry clothing, changed liquid level and a false-positive intentional angle change. Compare independent shot construction with state-aware continuity at matched duration. Measure detected defects, false positives, repair scope, audience comprehension, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S40 and WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-director/references/playbook.md inspected. Independently adapt sequence state, blocking, seam mapping and motivated editorial discontinuities. Reject episode-specific mandates and retired engine assumptions. Independent external continuity skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: all canonical records, S14 time mapping and owner locks.
+- Proposed writes: continuity ledger, causal transitions and discrepancy proposals.
+- Coordinate with: S03/S09/S18/S19/S30–S40.
+- Invariant: Map AVAILABLE to evidence availability, not approval; use I02 status vocabulary for authorization. Presentation never silently overwrites world state.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
