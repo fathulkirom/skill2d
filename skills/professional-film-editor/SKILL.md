@@ -18,3 +18,11 @@ Review actual full-speed sequence with sound, silent picture and audio-only wher
 Edit an original code-drawn sequence of a person arriving home, noticing an empty chair and recalling a previous conversation. Compare continuous action coverage and elliptical montage; use motivated sound bridges and a memory transition while preserving geography and emotional payoff. Test exact timeline coverage, readable holds and actual playback. Record model, time, cost and evidence under external benchmark protocol. NOT_RUN.
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-editor/references/playbook.md inspected. Hostlife22/art-motion references/12-narrated-films-and-feedback.md blob 7e5563f672b3fb9fb2b1770d23ff5016d9f1860d inspected. Independently adapt semantic cue timing, post-reveal reading duration, version freezing and root-cause feedback. Reject fixed repair counts, mandatory agent counts and copied engine. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01 beats, S03 coverage, S09 action and S17 approved audio.
+- Proposed writes: EDL, presentation mapping and transition handles.
+- Coordinate with: S13/S15/S17/S18/S41.
+- Invariant: Absolute rational frame/sample boundaries follow I02; locked audio remains unchanged.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
