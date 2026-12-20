@@ -18,3 +18,11 @@ Store neutral landmarks and compatible expression deltas in local units; for com
 Two distinct adults converse in a cafe. One notices an unexpected message, shifts gaze, suppresses a smile, speaks a short Indonesian line and turns toward the other. Compare generic mouth/eyebrow animation against motivated facial performance with identical audio and framing. Assess identity, readability, naturalness and sync. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected in part. Independently adapt head-local landmarks, view-dependent visibility and coordinated motion. Reject 3D skeleton/ray marching, fixed facial ratios, compulsory smile and logo-motion timing quotas. Additional independent facial acting references, license verification and comparative benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S30 identity, S03/S22 acting intent, S17 measured speech.
+- Proposed writes: head-local expression, gaze and viseme tracks.
+- Coordinate with: S08/S20/S28/S13.
+- Invariant: Gaze follows shared target; speech timing cannot overwrite locked audio; expression is not an emotion classifier.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
