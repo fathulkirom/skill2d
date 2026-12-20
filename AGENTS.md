@@ -16,5 +16,7 @@ A change to canonical state triggers review of affected geometry, animation, con
 ## Acceptance
 Follow [I08 Integrated Quality Gates](integration/QUALITY_GATES.md) for applicability, actual audiovisual evidence, repair and release readiness.
 S19 coordinates integrated audit, not a replacement for specialist review. Actual audiovisual evidence, deterministic technical checks, causal repairs and regression are required for production acceptance. PASS/FAIL/NOT_RUN/N/A with reasons; draft knowledge is not proof of capability. No automatic aesthetic or AI-authorship verdict. Record reusable lessons with source and evidence, without blindly generalizing episode-specific decisions.
+## Continuous learning
+Follow [I09 Continuous Learning](integration/CONTINUOUS_LEARNING.md) for scoped lessons, evidence-based promotion, regression and versioned improvement. No automatic model training or unattended execution.
 ## Extension
 Every new skill must register a unique stable ID and existing path, describe distinct competency, relevant collaboration links, shared state inputs/outputs, failure modes, original benchmark and evidence status. Reverse lookup is supported; do not require every skill to link to every other. Maintain registry coverage and resolve broken references before expansion. No fixed catalog ceiling.
