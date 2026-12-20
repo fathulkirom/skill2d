@@ -20,3 +20,11 @@ Test known projected landmarks, vanishing-line residuals, scale ratios, homograp
 Create a cafe adjoining a street with calibrated doors, tiled floor, two adults, table and motorcycle. Compare one-point and oblique views, lateral tracking, dolly versus zoom, and a reaching hand in closeup. Compare independent screen-space placement against calibrated planar projection at matched timing. Assess geometric residuals, naturalness, depth, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S11 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt construction guides, cross-contours, surface-following patterns and coherent vanishing directions. Reject fixed depth-cue quotas, universal anatomical ratios and simplistic lens inference. Independent projection-specific skill comparison, mathematical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S11 world anchors, S13 camera, S31–S37 geometry.
+- Proposed writes: projection parameters, projected landmarks and residual evidence.
+- Coordinate with: S05/S20/S43/S46/S48.
+- Invariant: One camera mapping per shot unless explicit composite; near-plane guards and world units remain consistent.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
