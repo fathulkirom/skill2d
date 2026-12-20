@@ -40,3 +40,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 
 ## Asset2D V2 interoperability
 Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Resolve morphology-specific support, center of mass, contact and load transfer; test motion across builds, age and mobility constraints without stereotypes. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). Distinguish plantigrade, digitigrade and unguligrade support. Use species-specific contact anchors and segment lengths; elevated heel is not a reversed knee. Test stance, swing, load transfer and gait transitions; do not extrapolate mammalian gait to birds or aquatic species. Actual benchmark NOT_RUN.

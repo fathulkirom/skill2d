@@ -32,3 +32,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S05/S06/S07/S12/S47.
 - Invariant: Separate intrinsic design from pose, light and grade; no competing identity record.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). Specify character/world style contract including contour rhythm, line weights, palette, texture and lighting. Review lineup, turnaround and close/wide shots; reject generic visual sameness. Coordinate Asset2D compatibility and approve style-specific exceptions. Actual benchmark NOT_RUN.

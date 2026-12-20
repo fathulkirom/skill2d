@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S21/S22/S24/S27/S28/S49/S19.
 - Invariant: Separate intrinsic identity, mutable state and presentation; changes to locked identity require approval.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). Create an identity record with silhouette, landmark ratios, asymmetry, palette, costume and movement signatures. Compare aligned views and action poses; preserve distinctive features rather than copying one front drawing. Scale sheet detail by shot role. Actual benchmark NOT_RUN.

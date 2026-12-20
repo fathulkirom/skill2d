@@ -36,3 +36,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S05/S06/S07/S47/S48/S50.
 - Invariant: S49 explores options, S04 coordinates adopted grammar under owner authority; no competing canonical design.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). Explore distinct original silhouettes and style alternatives against story brief; compare grayscale, color and intended shot sizes. Approve visual direction before asset topology; separate geometry, linework, material and compositing decisions. Actual benchmark NOT_RUN.

@@ -40,3 +40,6 @@ Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Use versioned landma
 
 ## Research-driven refinement R01
 See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Separate rigid endpoint transforms from deformable segments. Given endpoint p and tangent t, attach hand via translate(p) rotate(atan2(t.y,t.x)) with its local wrist pivot; do not inherit limb mesh distortion. Use drawing swaps for incompatible topology. Sources R01-05/06/07. Actual benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). Define species-specific parent graph, joint axes, limits and contact anchors; quadrupeds require separate fore/hind limb chains and scapular motion. Validate endpoint contact and view-specific redraw; do not force human rig reuse. Actual benchmark NOT_RUN.

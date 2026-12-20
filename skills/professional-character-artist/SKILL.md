@@ -43,3 +43,6 @@ Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Build independent fa
 
 ## Research-driven refinement R01
 See [source register and benchmark](../../research/asset2d/R01_ANATOMY_AND_RIGGING.md). Create story-driven silhouette alternatives, expression and pose sheets before committing component topology. Approve identity across views before rigging. Sources R01-03/05. Actual benchmark NOT_RUN.
+
+## Research-driven refinement R02–R03
+See [research and proof plan](../../research/asset2d/R02_R03_COMPARATIVE_ANATOMY_CHARACTER_DESIGN.md) and [Asset2D contract](../../integration/ASSET2D_V2.md). For nonhuman characters define species-specific axial skeleton, limb topology, support surfaces, joint limits, coat/feather/scale layers and independent appendages. For fantasy creatures define plausible support and propulsion rather than reusing human anatomy. Create silhouette alternatives, lineup, turnaround, action and expression sheets before final component topology. Actual benchmark NOT_RUN.
