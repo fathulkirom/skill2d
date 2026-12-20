@@ -20,3 +20,11 @@ Render original concept alternatives and representative motion proofs. Inspect a
 Develop two genuinely distinct original visual treatments for a neighborhood cafe story with two adults, a motorcycle, rain, a letter and a quiet emotional reveal. Render matched establishing, closeup, handoff and tracking shots in each treatment. Compare against generic vector baseline with identical narrative and duration. Assess recognition, story specificity, motion coherence, artistic quality, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S04 and okalldal/svg-skill rich-svg-illustration/SKILL.md blob 533aa23e7aa524028e5f4dfebb31eb7d9497af43 inspected. Independently adapt semantic artwork, distinct concept exploration and actual render-inspect-repair. Reject fixed concept counts, fixed revision limits, mandatory dependencies and fixed artifact bundles. Independent visual-development-specific skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S02 creative brief, S04 art direction, S50 world brief and S30 identity.
+- Proposed writes: original visual treatments and visual grammar proposals.
+- Coordinate with: S05/S06/S07/S47/S48/S50.
+- Invariant: S49 explores options, S04 coordinates adopted grammar under owner authority; no competing canonical design.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
