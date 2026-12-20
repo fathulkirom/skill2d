@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S23/S29/S37/S12/S17.
 - Invariant: Seat, handle and doorway contacts use shared world anchors; interior light and sound respond to opening state.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Assemble room shell, fixtures and furniture using compatible dimensions, anchors and navigation clearance; validate contact and occlusion. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

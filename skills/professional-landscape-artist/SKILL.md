@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S33/S35/S39/S45.
 - Invariant: Water routes and ground contacts follow shared terrain; distinguish fictional geography from verified facts.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate terrain, rocks, vegetation, water and sky; preserve horizon, scale, depth and weather compatibility. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

@@ -34,3 +34,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S23/S29/S39/S17/S41.
 - Invariant: Use one authoritative held-object transform; preserve dimensions, functional pivots and ownership.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate functional parts, material, attachment points, mechanisms and ready-to-use assemblies; validate held, resting, damaged and repaired states as applicable. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S32/S33/S13/S46.
 - Invariant: Exterior and interior openings share IDs and dimensions; visual plausibility is not engineering certification.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate foundations, structural members, walls, floors, roofs, openings and utilities; validate scale, connections and assembled silhouettes. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S23/S39/S46/S17/S41.
 - Invariant: Wheel travel, steering and rider contact share world trajectory; spray and sound derive from actual events.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate chassis, body, wheels, cabin, steering, suspension and door mechanisms. Define anchors, states, view-specific geometry and contact tests. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

@@ -32,3 +32,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S11/S13/S38/S40.
 - Invariant: Camera reveals derive from shared geography; weather state is shared rather than independently randomized.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Assemble reusable foreground, midground and background assets with depth, occlusion, lighting and environmental states; preserve independent source. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.

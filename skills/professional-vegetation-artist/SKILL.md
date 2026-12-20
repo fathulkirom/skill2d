@@ -33,3 +33,6 @@ Follow [root authority](../../AGENTS.md) and [shared production context](../../i
 - Coordinate with: S40/S44/S46/S17.
 - Invariant: Root attachment and branch identity persist; wind forcing is shared with cloth and hair.
 - On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
+
+## Asset2D V2 interoperability
+Follow [Asset2D contract](../../integration/ASSET2D_V2.md). Separate roots, trunk, branches, leaves, flowers and fruit; author growth, seasonal and wind variants with stable identity. Record exact dependencies, source, states and actual visual evidence; integrated benchmark NOT_RUN.
