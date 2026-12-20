@@ -19,6 +19,11 @@ Track a walking adult along a cafe street, settle as they stop, reveal a window 
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-cinematographer/references/playbook.md inspected. Hostlife22/art-motion references/11-long-scroll-films.md blob 79e837863d980fb3105e146c913959c5fffbb0ad inspected. Independently adapt continuous world timing, subject tracking and seam inspection. Reject mandatory forward-only camera, fixed screen anchors, generated sprites, copied engine and fixed music tempo. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Design camera motion as a motivated path with a clear start state, destination, focus, and editorial landing. Separate camera translation from zoom and crop, preserve screen direction through coverage, and check motion at normal playback speed as well as in frame samples.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 shot intent, S11/S42 geometry, S09 motion and S17 cues.

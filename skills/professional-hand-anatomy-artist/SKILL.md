@@ -19,6 +19,11 @@ A clothed adult writes a note, picks up a handled cup, types a short message and
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S23 inspected. Independently adapt knuckle landmarks, finger articulation and contact constraints. Reject upstream 3D skeleton, ray marching and fixed anatomical ratios. Independent hand anatomy and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Model the palm, thumb opposition, finger curl, and object occlusion around explicit grip anchors. Compare the released, first-contact, loaded, and transfer poses at the same camera scale; hand silhouette and prop motion must agree through the complete interval.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 anatomy, S23 rig, S37 object geometry and S22 intent.

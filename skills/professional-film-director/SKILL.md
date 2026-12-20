@@ -22,6 +22,11 @@ Canonical sequence/shot plan with semantic anchors, blocking, action states, cov
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-director/references/playbook.md inspected.
 External win4r/video-director video-director/SKILL.md blob 219b721bae96eb697f72fad04e65cc932a03952a partially inspected. Adapt general timing-authority, proof and scoped repair concepts independently. Reject fixed repair counts, still-only acceptance, short-video defaults and 3D or external visual assets. License file exists but contents not yet verified. No upstream code or text vendored. Further research and actual comparative benchmark NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Stage a beat through playable objectives and resistance: who wants what now, what do they do, and what makes the tactic change? Block entrances, exits, prop transfers, and eyelines in shared space before coverage, then preserve an intentional pause when it carries the turn.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S01/S02 intent, S41 world state and S17 measured timing.

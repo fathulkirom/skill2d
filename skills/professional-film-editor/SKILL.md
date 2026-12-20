@@ -21,6 +21,11 @@ Edit an original code-drawn sequence of a person arriving home, noticing an empt
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-editor/references/playbook.md inspected. Hostlife22/art-motion references/12-narrated-films-and-feedback.md blob 7e5563f672b3fb9fb2b1770d23ff5016d9f1860d inspected. Independently adapt semantic cue timing, post-reveal reading duration, version freezing and root-cause feedback. Reject fixed repair counts, mandatory agent counts and copied engine. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Cut on a change in action, attention, sound, or space, and provide enough pre- and post-roll for the audience to register it. Test transitions at native speed and in context; a technically smooth blend can still obscure cause, timing, or a character's choice.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S01 beats, S03 coverage, S09 action and S17 approved audio.

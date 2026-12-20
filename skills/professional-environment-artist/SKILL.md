@@ -20,6 +20,11 @@ Create a connected neighborhood street and cafe interior, showing dry morning an
 ## Source study
 Hostlife22/art-motion SKILL.md blob 1a92c90c5b548b0ce0f6787de7431c884044f882 and references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 inspected in part. Independently adapt region-aware texture, separate small objects, compositing and deterministic detail principles. Exclude copied engine, generated character assets, style imitation requirements and motion quotas. License unverified; no source code/text/assets vendored. Further external comparison and actual benchmark pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Design the environment around what characters can reach, see, hear, and move through. Connect landmarks, routes, weather exposure, and practical lights in one layout; spend detail on story-bearing regions and leave low-information areas composed rather than procedurally crowded.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 location brief, S41 state and S42 projection.

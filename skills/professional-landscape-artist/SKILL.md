@@ -22,6 +22,11 @@ Create an original tropical hill landscape with ridge, valley, river, footpath, 
 ## Research
 SKILL2D S07 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt region-aware directional texture, large-mass composition and separate focal details. Reject copied engine, mandatory style recipes and motion quotas. Independent landscape illustration skill comparison, geography/ecology reference verification, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Choose landform and water topology before distributing foliage, weather, or small texture. Validate drainage against the terrain and reveal the same ridge, channel, or path across camera changes; atmospheric depth should support geographic reading rather than erase it.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 geography, S11 units, S38 climate and S41 state.

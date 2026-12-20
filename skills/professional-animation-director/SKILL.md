@@ -20,6 +20,11 @@ A person exits a cafe into rain, opens an umbrella, waits for a passing bicycle 
 ## Research
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-animation-director/references/playbook.md inspected. External Hostlife22/art-motion references/12-narrated-films-and-feedback.md blob 7e5563f672b3fb9fb2b1770d23ff5016d9f1860d inspected. Independently adapt cue timing, scoped repair, feedback and freeze principles. Reject mandatory multi-agent review, fixed repair counts, copied engine and generated assets. External license unverified; no upstream text/code/assets vendored. Comparative benchmark pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Shape movement with contrasting phrase lengths, held poses, interruptions, and unequal preparation or recovery according to intent. Reuse no gesture merely to fill time; compare the action muted with dialogue to confirm that the performance reads without a title or sound cue.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 coverage, S08 action proposals, S10 physics and S17 audio.

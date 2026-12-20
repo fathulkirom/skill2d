@@ -22,6 +22,11 @@ An adult opens a laptop, presses a key, picks up a ceramic cup, pours water into
 ## Research
 SKILL2D S25 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt construction masses, cross-contours, surface-following detail and motivated shading. Reject 3D construction requirements, universal light-zone counts and fixed depth-cue quotas. Independent prop illustration skill comparison, functional reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Define a prop's physical instance, contact anchors, ownership, contents, and state transitions independently from its reusable design. At handoffs, solve the hand and object from one shared transform and show the load transfer before the original holder releases.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 design intent, S25 grip, S32 support geometry and S10 mass assumptions.

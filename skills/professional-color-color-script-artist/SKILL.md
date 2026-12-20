@@ -21,6 +21,11 @@ An adult leaves a quiet home at dawn, crosses a bright street, receives difficul
 ## Research
 SKILL2D S04 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 inspected, including color temperature, material contrast and grayscale review. Independently adapt value hierarchy, motivated illumination and material-specific contrast. Reject mandatory palette counts, universal warm/cool depth rules, fixed skin hue and bans on neutral shadows. Independent color-script skill comparison, color standards reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Plan a small set of value and color changes around emotional and narrative beats, then check the sequence in grayscale and under text overlays. Maintain material identity across the script; a motivated palette shift must not silently alter object state or lighting direction.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S02 intent, S04 grammar, S12 light and S45 medium.

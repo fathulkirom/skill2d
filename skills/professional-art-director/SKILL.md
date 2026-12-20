@@ -20,6 +20,11 @@ Canonical art direction brief, model/set sheets as needed, palette and light rul
 ## Research
 Internal WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-art-director/references/playbook.md inspected. External okalldal/svg-skill rich-svg-illustration/SKILL.md blob 533aa23e7aa524028e5f4dfebb31eb7d9497af43 inspected. Independently apply semantic artwork, focal hierarchy and render-inspect-repair concepts. Do not adopt mandatory dependencies, fixed artifact bundles or revision counts. External license unverified; no upstream text/code/assets vendored. Further research and actual comparative benchmarks NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Approve a small set of linked visual rules for silhouette, edge character, value grouping, material marks, and motion accents, with deliberate exceptions tied to story. Review the grammar on moving footage and at thumbnail scale; color changes alone do not constitute a distinct treatment.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S02 intent, S49 style studies, S50 set proposals.

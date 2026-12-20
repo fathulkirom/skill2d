@@ -20,6 +20,16 @@ Design two distinct adults with different builds and clothing, show each standin
 ## Research
 External arlinamid/draw-better-svg SKILL.md blob ff0aa350836870728c2cd538a0fa8df445ceab40 and references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected (latter partially). Independently adapt landmark-based construction and joint/view checks; explicitly exclude implicit 3D skeleton, ray marching, bundled code, fixed anatomical ratios and mandatory review server. MIT metadata observed; license file verification pending. No external source text or assets vendored. Actual benchmark NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Give each character a small set of stable recognition landmarks and a range of pose-specific contour changes. Compare front, three-quarter, profile, and emotional extremes at matched scale; preserve identity while allowing asymmetry and expression to respond to action.
+
+## Style-specific design construction
+Start from story, temperament, material life and movement needs. Use anatomy as a structural reference for human characters, then deliberately stylize proportions and contours under the selected style; for non-human characters derive anatomy, locomotion and expression from species/function rather than forcing a human skeleton. Design silhouette with masses and negative spaces, not a chain of primitives. Establish value grouping, color relationships, line weight/quality, surface rendering, costume logic and recognizable asymmetry. Keep front, side, three-quarter, back, expression, hand/foot and action sheets mutually consistent while allowing drawn-view corrections where projection changes the contour.
+
+For anime, graphic, naturalistic and hand-drawn looks, independently decide head-to-body proportion, eye simplification, line economy, facial planes, hair clump rhythm, costume folds, shading model and motion exaggeration. A rig-friendly design may need separated layers and deformation-safe overlaps; a hand-drawn design may need pose-specific redraws and contour simplification. Neither production method defines the artistic default.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04/S30 identity and S20 anatomy, S08 pose requirements.

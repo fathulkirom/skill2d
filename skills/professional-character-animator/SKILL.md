@@ -21,6 +21,11 @@ A person walks toward a table, stops, reaches for a cup, lifts it, drinks, sets 
 ## Research
 arlinamid/draw-better-svg references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected. Independently adapt joint attachment, animation principles, risk-window inspection and motion-ready structure. Reject logo timing presets, fixed lag/amplitude quotas, mandatory CSS workflow and 3D methods. MIT metadata previously observed; license file not verified. No upstream code or assets vendored. Further external comparison and actual benchmarks pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+For each action, make a pose sheet from the actual narrative beats and mark support, gaze, contact, and velocity at the joins. Use pose-specific redraw when path interpolation damages anatomy; inspect the whole action at speed before polishing individual frames.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 action intent, S06 identity, S23 constraints and S10 physical state.

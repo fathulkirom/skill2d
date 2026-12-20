@@ -19,6 +19,14 @@ Two adults at a cafe: one asks a difficult question, the other pauses, shifts we
 ## Research
 WORLD-EXPLAINED .agents/skills/professional-animation-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected. Independently adapt motivation, silhouette, contact and overlapping action. Reject fixed lag, amplitude, loop and pose quotas. Additional independent gesture research, license verification and comparative benchmark pending; no upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Separate gesture preparation, decisive action, contact or emphasis, and recovery, while allowing overlap when the intention continues. Keep each actor's gaze and reaction timing independent; stillness, withdrawal, or a failed gesture may be the clearest choice.
+
+## Gesture and pose-sheet review
+Read the action first as a single line of force and balanced masses, then construct anatomy and clothing. Separate primary gesture from secondary detail; use asymmetry, compression, extension and counterpose to express intent. Compare a pose in silhouette at thumbnail scale, with facial features removed, and in the final rendering. A pose sheet should contain narrative extremes and transitions, not repeated neutral stances. Maintain believable support and leave negative space around hands, face and held objects.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 objective, S21 gaze, S29 support and S17 cues.

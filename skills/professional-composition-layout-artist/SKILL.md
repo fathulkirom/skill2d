@@ -22,6 +22,11 @@ Two adults meet in a cafe beside a street window. One notices a bicycle outside 
 ## Research
 SKILL2D S13 and okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8 inspected. Independently adapt focal hierarchy, value separation, silhouette readability, semantic layering and detail distribution. Reject mandatory off-center placement, single focal point, fixed palette counts, universal blue distance tint and primitive-first constraints that weaken anatomy. Independent cinematic layout skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Choose a primary focal path and protect negative space around faces, hands, props, and essential text. Overlay the measured typography bounds on actual pose and camera frames; solve collisions by changing staging, timing, or copy before shrinking type below its reading scale.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 blocking, S13 camera, S42 projection and S15 information.

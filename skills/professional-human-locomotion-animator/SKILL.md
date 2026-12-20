@@ -19,6 +19,11 @@ Two distinct adults traverse a cafe sidewalk, accelerate, stop, turn, climb stai
 ## Research
 SKILL2D S08 and WORLD-EXPLAINED .agents/skills/professional-animation-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently extend contact scheduling, gait phase and terrain adaptation. External independent locomotion skill and biomechanics reference comparison, license verification where applicable, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Schedule stance intervals against world travel, lock the planted sole in world coordinates, and allow heel-to-toe roll only when the action supports it. Test starts, stops, turns, and the cut seam separately; a visually plausible loop can still slide under changing root speed.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 anatomy, S11 terrain, S29 load and S26 sole geometry.

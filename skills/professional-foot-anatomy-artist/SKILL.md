@@ -20,6 +20,11 @@ An adult in flexible shoes walks across a sidewalk, climbs a step, pivots and st
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S24 inspected. Independently adapt ankle landmarks, heel/instep construction and terrain contact. Reject upstream 3D skeleton, ray marching and fixed ratios. Independent foot anatomy/biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Define sole outline, heel, toe, and support normal for the character and shoe before solving gait. Inspect planted frames and toe-off in world space; a shadow may support contact but cannot conceal penetration or screen-space drift.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 foot anatomy, S24 gait, S11 terrain and S27 footwear.

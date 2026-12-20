@@ -19,6 +19,14 @@ Two adults with short textured hair and a long tied hairstyle walk outside, turn
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S27 inspected. Independently adapt overlapping action and anchored material motion. Reject fixed lag/amplitude quotas and mandatory CSS workflow. Independent hair illustration/animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Group hair into designed clumps first, then assign lag by attachment, mass, length, and wind exposure. Preserve the hairline and silhouette during head turns; inspect root continuity and delayed settling without imposing one fixed oscillation on every strand.
+
+## Hair masses and animation readability
+Design hair as a scalp-attached hierarchy of primary silhouette masses and secondary clumps, with a limited set of directional accents. Make the silhouette recognizable at distance and maintain a clear hairline through profile and foreshortened views. Animate roots, mass lag and settling according to length/material and action; use art-directed poses when simulation or simple lag would obscure the intended contour. Check intersections, scalp detachment, clipping, repeated identical arcs and style-specific line/shading continuity.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 hairstyle, S21 head pose, S10 acceleration and S38 wind.

@@ -21,6 +21,11 @@ Design a two-storey neighborhood cafe with adjoining shop, awning, recessed entr
 ## Research
 SKILL2D S07 and okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8 inspected. Independently adapt visual hierarchy, semantic depth and surface-local detail. Reject fixed palette, mandatory off-center composition and universal atmospheric color rules. Independent architecture illustration skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Anchor openings, floor elevations, wall thickness, circulation, and exterior correspondence in shared coordinates. Review both directions through a doorway and the same landmark from reverse coverage; architectural plausibility requires usable circulation, not decorative perspective lines alone.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 brief, S11 units, S42 projection, S41 location state.

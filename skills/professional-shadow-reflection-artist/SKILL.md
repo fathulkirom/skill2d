@@ -22,6 +22,11 @@ An adult walks from a sunny street into a cafe, passes a wall mirror, places a g
 ## Research
 SKILL2D S12 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt light-direction consistency, contact grounding, contour-aware shading and clipped passes. Reject mandatory five bands, universal shadow recipes and 3D construction requirements. Independent shadow/reflection skill comparison, optics reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Project cast shadows onto identified receivers and keep contact occlusion attached to the true support point. Derive reflection from the same geometry and source state, clip both to their surfaces, and test a changed light or object pose rather than trusting one still.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S12 source ledger, S42 projection, S39 fluid and S43 occlusion.

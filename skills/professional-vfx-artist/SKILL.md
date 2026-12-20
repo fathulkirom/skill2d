@@ -22,6 +22,11 @@ A rainy street at dusk: bicycle crosses puddle, pedestrian passes behind foregro
 ## Research
 arlinamid/draw-better-svg references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f inspected; internal WORLD-EXPLAINED motion-vfx playbook at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected during S15. Independently adapt filter bounds, alpha clipping, seeded texture and renderer-specific testing. Reject fixed effect presets and unsupported portability claims. External license verification and comparative skill benchmark pending; no upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Attach every effect to an emitter, receiving surface, camera depth, and event interval. Review an effects-off pass beside the composite; if the story action becomes harder to read or the impact is not visibly caused, reduce or re-time the effect.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S10/S39/S38 physical events, S12 light, S13 camera and S14 timeline.

@@ -21,6 +21,11 @@ Draw a cafe window, wooden table, fabric sleeve, ceramic cup, clear water glass 
 ## Research
 arlinamid/draw-better-svg references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f and previously inspected references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561. Independently adapt mask discipline, filter bounds, deterministic texture, renderer-specific verification and coherent light direction. Exclude fixed color palettes, fixed filter presets and 3D implementations. Upstream mentions upbrew-tech/svg-creator-skill; direct source and license verification pending. No upstream code/text/assets vendored. Actual comparative benchmark NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Make one light-source ledger drive key illumination, cast direction, contact grounding, reflection, and grade decisions. Toggle effects against a neutral pass and inspect faces, props, and the same surface across cuts; do not use a global wash to cover inconsistent local light.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04 material identity, S11 geometry, S38 weather and S47 color script.

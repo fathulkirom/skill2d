@@ -19,6 +19,11 @@ Implement a code-drawn cafe street with articulated human, bicycle, rain, cohere
 ## Research
 Official remotion-dev/skills version 4.0.550: skills/remotion-best-practices/SKILL.md blob a2cc76c821effcb1e2d92e595eb6ded191502b27 and skills/remotion-render/SKILL.md blob ae9df7f834a62cc867335cd333d07f7affa5c964 inspected. Independently adapt version-aware documentation routing, explicit composition selection, bundled browser, preview and render authorization. Detailed markup and multimedia references, license verification and comparative benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Treat a composition as a pure function of frame, props, and versioned assets. Render representative frames out of order, repeat the same range, and compare encoded output after any cache optimization; a warm render is valid only when its dependency fingerprint matches.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03/S09 shot plans, S11/S42 projection, S14 EDL and S17 audio.

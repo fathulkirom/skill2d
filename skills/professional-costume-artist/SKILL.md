@@ -20,6 +20,14 @@ Two adults wearing distinct fitted cotton shirt and loose jacket walk, sit, reac
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected and SKILL2D S20 inspected. Independently adapt cross-contour pattern deformation, volume and pose-specific construction. Reject fixed proportions, 3D construction requirements and copied implementation. Independent costume and cloth-animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Track garment volume and attachment separately from the body pose, with folds appearing at compression, tension, and gravity-driven drape. Wetness, wind, and motion should alter specific fabric regions and then persist according to scene history rather than changing the costume globally.
+
+## Costume as character and motion design
+Design clothing from role, climate, material access, culture and story history. Show construction logic, closures, wear, layering, seam placement and characteristic silhouette; use folds to show gravity, compression, tension and motion rather than decoration. Test the costume in turnaround, bent/reaching/sitting poses, wind or rain when relevant, and hand/prop contact. Keep costume variants distinct by construction and value grouping, not color alone. Coordinate fabric behavior with the chosen frame-by-frame, cutout, vector or hybrid technique.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 wardrobe identity, S20 anatomy, S23 pose and S38 weather.

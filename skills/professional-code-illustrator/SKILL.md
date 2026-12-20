@@ -62,6 +62,11 @@ Group large, medium and small forms with intentional negative space and focal co
 Draw a ceramic cup with handle opening, rim ellipse, interior liquid, table contact and directional light. Then draw a clothed human reaching for it, preserving hand grip, occlusion and pose-dependent contours. Extend to a rainy street with a bicycle and shop window. Compare different visual treatments at wide and close scales. Render stills and motion with existing tools, diagnose defects, revise until acceptance or report blockers. No new dependencies or fixed revision counts.
 Additional external reference inspected: okalldal/svg-skill rich-svg-illustration/references/svg_composition_principles.md blob f1be7fa5470edd5d78de0812311bee5bda65c4a8. Adapt hierarchy, silhouette and depth concepts independently; reject fixed palette or composition rules. License verification and rendered comparison remain pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Build a prop or figure from silhouette, large value masses, and overlap before surface detail. Keep editable semantic paths and named pivots; inspect the shape in silhouette, small-scale framing, and its actual animated pose so detail cannot disguise a weak contour.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04 design, S42 projection and S48 staging.

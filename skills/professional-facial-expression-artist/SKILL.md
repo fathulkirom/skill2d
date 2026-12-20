@@ -20,6 +20,14 @@ Two distinct adults converse in a cafe. One notices an unexpected message, shift
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected in part. Independently adapt head-local landmarks, view-dependent visibility and coordinated motion. Reject 3D skeleton/ray marching, fixed facial ratios, compulsory smile and logo-motion timing quotas. Additional independent facial acting references, license verification and comparative benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Tie eye, brow, lid, cheek, and mouth changes to the stimulus and the character's chosen response, allowing different onset and recovery times. Compare consecutive close frames for shape changes and hold a neutral listening pose as a control against constant expression.
+
+## Expression construction across styles
+Build expressions from acting intent and facial anatomy: brow, lids, gaze, cheeks, muzzle/nose region, jaw and mouth coordinate as a coherent action. Make a neutral baseline and distinct emotional extremes, then test transitions and three-quarter/profile projection. For simplified or anime designs, control graphic eye/mouth symbols without losing the character's facial identity; for rendered styles, preserve planes and light response. Avoid one-size eyebrow/mouth presets and expression changes that merely swap symbols while head and body stay emotionally inert.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 identity, S03/S22 acting intent, S17 measured speech.

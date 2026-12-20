@@ -21,6 +21,11 @@ A tropical forest at dawn opens onto a cafe interior: layered mist, sun through 
 ## Research
 SKILL2D S43 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f partially inspected. Independently adapt bounded masks, layered gradients, motivated rays and renderer-specific color checks. Reject fixed opacity, fixed ray counts, universal fog recipes and unsupported portability. Independent atmospheric skill comparison, optical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Track light transport through the medium by path segment and apply attenuation once. Establish foreground, midground, and far contrast from actual scene distance and illumination; a uniform haze layer should not flatten silhouettes or duplicate shadow softness.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S38 weather, S12 source ledger, S42 distances and S40 emission events.

@@ -20,6 +20,14 @@ Two distinct clothed adults with different builds enter a cafe, sit and reach fo
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected. Independently adapt landmark preservation, asymmetric contour rhythm and pose sheets. Reject upstream 3D skeleton, ray marching, fixed ratios and gender stereotypes. License file verification and additional independent anatomy reference comparison pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Construct the pose silhouette around ribcage, pelvis, joint landmarks, and support before adding internal anatomy. Test transitions where limbs cross or foreshorten; repair topology and occlusion at the pose source rather than stretching a single neutral drawing.
+
+## Projection and style control
+Separate anatomy landmarks from their 2D projection. Build rib cage, pelvis, shoulder girdle, limbs, hands, feet and facial planes as overlapping volumes; use cross-contours, occlusion and perspective convergence to track rotation. Foreshortening changes projected length and overlap, not the physical bone. Create pose-specific silhouette corrections at extreme views instead of mechanically preserving a front-view outline. Adapt visible anatomical detail to style, scale, lighting and audience: a simplified design must remain coherent rather than anatomically noisy.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S06/S30 identity, S08 pose, S23 constraints and S29 support.

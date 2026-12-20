@@ -21,6 +21,11 @@ Create an original Indonesian-inspired mixed-use neighborhood with alley, cafe, 
 ## Research
 SKILL2D S31 and Hostlife22/art-motion references/11-long-scroll-films.md blob 79e837863d980fb3105e146c913959c5fffbb0ad inspected. Independently adapt connected world segments, ground anchors and event-relative timing. Reject copied engine, generated sprites, fixed ground coordinates, mandatory forward-only camera and fixed music tempo. Independent urban illustration skill comparison, location-specific research, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Connect streets, sidewalks, alleys, crossings, drainage, and vehicle routes as one navigable local plan. Check traffic and pedestrian clearance at the shot's real depth and view; include culturally specific detail only when grounded in the intended place.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 location brief, S31 footprints, S34 terrain and S41 chronology.

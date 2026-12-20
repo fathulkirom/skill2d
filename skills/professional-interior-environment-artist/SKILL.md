@@ -21,6 +21,11 @@ A cafe interior with entrance, counter, tables, chairs, window and practical lam
 ## Research
 SKILL2D S31 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt large-area composition, separate small-object detail and directional surface texture. Reject copied engine, fixed style recipes, mandatory skeleton and motion quotas. Independent interior illustration skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Block functional furniture and prop anchors before set dressing, then verify reach, seating, door clearance, and reverse coverage with the actual character scale. Build signs of use from the inhabitants' routines and history; generic clutter should not compete with a focal action.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S31 building geometry, S50 occupants, S30 character scale.

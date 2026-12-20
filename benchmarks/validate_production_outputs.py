@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Technical regression checks for local T01-T10 Remotion artifacts."""
 import json
+import argparse
 import subprocess
 import sys
 from pathlib import Path
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--suffix", default="final", help="artifact suffix, e.g. final or enhanced-v2")
+parser.add_argument("--output", default="production-regression.json")
+args = parser.parse_args()
 
 root = Path(__file__).resolve().parents[1]
 out = root / "a05-production" / "out"
@@ -16,7 +22,7 @@ expected = {
 report = []
 failed = False
 for comp, (frames, audio_expected) in expected.items():
-    path = out / f"{comp}-final.mp4"
+    path = out / f"{comp}-{args.suffix}.mp4"
     item = {"id": comp, "path": str(path), "exists": path.is_file()}
     if not item["exists"]:
         failed = True
@@ -35,7 +41,7 @@ for comp, (frames, audio_expected) in expected.items():
                  "decode_exit": decode.returncode, "status": "PASS" if ok else "FAIL"})
     report.append(item)
     failed |= not ok
-summary = root / "benchmarks" / "logs" / "production-regression.json"
+summary = root / "benchmarks" / "logs" / args.output
 summary.parent.mkdir(parents=True, exist_ok=True)
 summary.write_text(json.dumps(report, indent=2) + "\n")
 print(json.dumps(report, indent=2))

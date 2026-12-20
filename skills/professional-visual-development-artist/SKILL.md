@@ -21,6 +21,14 @@ Develop two genuinely distinct original visual treatments for a neighborhood caf
 ## Research
 SKILL2D S04 and okalldal/svg-skill rich-svg-illustration/SKILL.md blob 533aa23e7aa524028e5f4dfebb31eb7d9497af43 inspected. Independently adapt semantic artwork, distinct concept exploration and actual render-inspect-repair. Reject fixed concept counts, fixed revision limits, mandatory dependencies and fixed artifact bundles. Independent visual-development-specific skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Compare treatments by changing shape grammar, edge, detail, palette, material, and motion together rather than recoloring one drawing. Carry finalists into the same moving shot and emotion beat; reject interchangeable visuals when the story-specific identity disappears.
+
+## Character visual-development iteration
+Explore at least three genuinely different visual hypotheses when the brief leaves style open: vary proportion, contour rhythm, mass distribution, feature placement, costume construction, palette and rendering treatment rather than recoloring one template. Compare silhouette, focal hierarchy, emotional legibility, cultural/context fit, recognizability at distance, and whether the design supports required poses. Build a style-specific model pack only after a static design passes. Do not average incompatible directions into a generic compromise.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S02 creative brief, S04 art direction, S50 world brief and S30 identity.

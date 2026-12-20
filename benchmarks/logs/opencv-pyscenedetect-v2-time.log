@@ -1,0 +1,22 @@
+/Users/kirom/Documents/skill/skill2d/benchmarks/video_motion_audit.py:70: DeprecationWarning: get_frames() is deprecated, use the `frame_num` property instead.
+  {"start_frame": int(start.get_frames()), "end_frame": int(end.get_frames())}
+real 29.01
+user 46.88
+sys 2.15
+           313851904  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               24813  page reclaims
+                 523  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  15  voluntary context switches
+              272951  involuntary context switches
+        835845245545  instructions retired
+        183547945935  cycles elapsed
+           286098392  peak memory footprint

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Progressive-disclosure tool expertise, separate from the 50 Professional Skill IDs and registry.",
+  "professionalSkillCount": 50,
+  "toolSkills": [
+    {
+      "toolId": "remotion",
+      "path": "tool-skills/remotion/SKILL.md",
+      "loadWhen": [
+        "composition",
+        "frame rendering",
+        "React timeline",
+        "root readiness",
+        "Remotion render"
+      ],
+      "collaboration": [
+        "S03",
+        "S08",
+        "S09",
+        "S13",
+        "S14",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidence": "benchmarks/REMOTION_RECOVERY.md"
+    },
+    {
+      "toolId": "ffmpeg",
+      "path": "tool-skills/ffmpeg/SKILL.md",
+      "loadWhen": [
+        "encode",
+        "mux",
+        "filtergraph",
+        "decode validation",
+        "PTS",
+        "loudness",
+        "delivery"
+      ],
+      "collaboration": [
+        "S14",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "evidence": "benchmarks/PRODUCTION_LICENSES.md"
+    },
+    {
+      "toolId": "matter-js",
+      "path": "tool-skills/matter-js/SKILL.md",
+      "loadWhen": [
+        "rigid-body collision",
+        "coupled prop motion",
+        "physics candidate"
+      ],
+      "collaboration": [
+        "S10",
+        "S23",
+        "S25",
+        "S29",
+        "S37"
+      ],
+      "evidence": "benchmarks/TOOLS_ACTUAL_BENCHMARK.md"
+    },
+    {
+      "toolId": "d3",
+      "path": "tool-skills/d3-scale/SKILL.md",
+      "loadWhen": [
+        "data scale",
+        "educational diagram",
+        "chart axis",
+        "quantitative mapping"
+      ],
+      "collaboration": [
+        "S01",
+        "S15",
+        "S19",
+        "S48"
+      ],
+      "evidence": "benchmarks/TOOLS_ACTUAL_BENCHMARK.md"
+    },
+    {
+      "toolId": "opencv",
+      "path": "tool-skills/opencv/SKILL.md",
+      "loadWhen": [
+        "optical flow",
+        "motion diagnostics",
+        "temporal frame QA",
+        "visual regression"
+      ],
+      "collaboration": [
+        "S08",
+        "S13",
+        "S18",
+        "S19",
+        "S41"
+      ],
+      "evidence": "benchmarks/logs/opencv-pyscenedetect-comparison.json"
+    },
+    {
+      "toolId": "pyscenedetect",
+      "path": "tool-skills/pyscenedetect/SKILL.md",
+      "loadWhen": [
+        "shot detection",
+        "cut list QA",
+        "scene boundary audit"
+      ],
+      "collaboration": [
+        "S14",
+        "S18",
+        "S19",
+        "S41"
+      ],
+      "evidence": "benchmarks/logs/opencv-pyscenedetect-comparison.json"
+    }
+  ]
+}

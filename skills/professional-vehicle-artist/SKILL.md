@@ -21,6 +21,11 @@ Create an original motorcycle with rider, bicycle and small car traveling along 
 ## Research
 SKILL2D S10 and Hostlife22/art-motion references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 partially inspected. Independently adapt separate object geometry and surface-direction detail, extend existing physical motion principles. Reject copied engine, fixed style recipes and mandatory motion quotas. Independent vehicle illustration/animation skill comparison, engineering reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Build a vehicle around wheelbase, axle positions, contact, and a recognizable view-specific silhouette before trim. Derive wheel rotation, rider posture, spray, shadow, and sound from the same route and speed; separate camera tracking from vehicle motion.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S33 route, S10 mechanics, S29 rider contacts, S38 surface state.

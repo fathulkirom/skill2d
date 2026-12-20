@@ -19,6 +19,14 @@ Clothed adult reaches for cup, grips it, lifts it, turns, sets it down and sits.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S20 inspected. Independently derive planar FK/IK and contact constraints; reject fixed sample counts, CSS-only workflow and 3D skeleton. Independent external rigging skill comparison and license verification pending; no upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Use one authoritative joint and contact solution for the visible action, then derive secondary contours from that solution. Record unreachable constraints and solve the staging, grip, or camera before accepting limb stretch or a hand that floats beside a prop.
+
+## Rig topology by design and style
+Choose pivots, cut lines, mesh regions and redraw zones only after approved turnarounds and deformation tests. Rigging must preserve volume, contour rhythm, costume overlap, facial planes and identity through compression, stretch, profile, foreshortening and contact. Separate independent deformation controls from semantic pose intent. Define where a cutout rig is sufficient, where mesh deformation earns its complexity, and where a hand-drawn replacement is superior. Evaluate neutral, extreme, contact and silhouette poses; inspect seams, pinching, texture sliding and hidden gaps.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 landmarks, S08 poses, S29 support and S37 anchors.

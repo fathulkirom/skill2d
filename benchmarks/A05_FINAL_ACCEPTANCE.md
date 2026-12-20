@@ -50,4 +50,12 @@ One matched timing/RSS run per baseline and candidate: T04 baseline 3.06 s / 744
 4. Complete matched tool trials for candidates with specific unmet needs (at minimum GSAP, PixiJS, OpenCV, Playwright, PySceneDetect) before making broader integration claims.
 5. Obtain human playback/audio review for naturalness and narrative acceptance.
 
+## Character design priority checkpoint (2026-12-20)
+
+Character design and animation quality is the highest-priority A05 workstream. The 50 existing Professional Skills now route construction by visual direction and production method; additional applied character-design material exists in the existing relevant skills, and the Remotion Tool Skill covers SVG, cutout, frame-indexed drawing and hybrid choices without a universal default. S51 remains absent.
+
+Four code-authored visual directions were rendered as D01. Direct frame inspection rejected D01 v1 and v2 because they shared too much shape/face/costume construction. D01 v3 adds a separate bookbinder design for Naya with an occupation-specific apron/tool language, asymmetric hair/pencil, and longer raincoat. It is a useful redesign iteration, but the static model-pack gate still fails: face acting, hand construction, view projection, anatomy and silhouette variation need further work. It has not replaced any T01–T10 character or been accepted as professional. The local comparison and rubric are in [`CHARACTER_DESIGN_AUDIT.md`](CHARACTER_DESIGN_AUDIT.md).
+
+Current state of this focused checkpoint: skill routing and tool-choice guidance **PASS structurally**; actual four-look D01 render/FFprobe/full decode **PASS technically**; character static design quality **FAIL/PARTIAL**, animation/generalization/isolated-model transfer **NOT_RUN**. Overall A05 remains incomplete.
+
 No main merge. S51 remains out of scope and uncreated.

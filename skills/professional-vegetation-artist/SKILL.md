@@ -21,6 +21,11 @@ Create a tropical roadside with palm, bamboo, broadleaf tree, shrubs and grasses
 ## Research
 SKILL2D S34 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f partially inspected. Independently adapt stable moving-part IDs, local pivots and differentiated overlapping motion. Reject fixed timing quotas, CSS-only workflow and copied implementation. Independent botanical and procedural vegetation skill comparison, species reference verification, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Differentiate plant species through branching habit, leaf mass, root placement, and exposure response before adding procedural variation. Use persistent plant identities across views and let wind propagate from trunk to branch to leaf; synchronous whole-canopy sway reads as a loop.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S34 ecology, S38 wind and wetness, S12 light.

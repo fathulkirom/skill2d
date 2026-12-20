@@ -19,6 +19,11 @@ A bicycle brakes near a puddle while a person sets a partially filled cup on a t
 ## Research
 External liabru/matter-js README and src/constraint/Constraint.js blob b4c86b3d83fe170cc0289983ddb88cdda5673c52 inspected in part for distance constraints, stiffness, damping, inverse mass and timestep stability. This is an implementation reference, not an external agent skill benchmark. Independently authored principles; no code, assets or engine imported. License verification and comparative external skill research pending. Actual benchmark NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Choose the least complex motion model that preserves the visible cause: authored path for directed staging, analytic trajectory for simple flight, or simulation only for coupled contacts. Freeze event order and seeds, then compare contact and energy behavior at smaller timesteps before claiming physical fidelity.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 action, S11 units, S37 material/contact geometry.

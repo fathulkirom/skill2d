@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Immutable SHA-256 inventory of the 50 Professional Skill bodies at the start of this enhancement pass.",
+  "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+  "count": 50,
+  "skills": [
+    {
+      "id": "S01",
+      "path": "skills/professional-screenwriter/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "d613d2774ec574428aace34966237edc9a94573f46a1c198db16b561129d917c"
+    },
+    {
+      "id": "S02",
+      "path": "skills/professional-creative-director/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "d8ba3bb278a06f13e844887cc10c6fe26408720d128ac6876a768eb09d7c97fa"
+    },
+    {
+      "id": "S03",
+      "path": "skills/professional-film-director/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "4fbfc53f9ec2f9b5c237d343e31ba349032ff294b65907845efc7361f68bb1a1"
+    },
+    {
+      "id": "S04",
+      "path": "skills/professional-art-director/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "f846fd46f39907b41356a8a1040685c8836617f396dbd26459577ddf4476da91"
+    },
+    {
+      "id": "S05",
+      "path": "skills/professional-code-illustrator/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "522dca600914d3426d78668e8795a99a6ca541681ba0418a89402480418e1823"
+    },
+    {
+      "id": "S06",
+      "path": "skills/professional-character-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "6ba98a2cb16b6f7a60da26ff660b03adbbba7e0aaf885485ef2e7a4e30abd972"
+    },
+    {
+      "id": "S07",
+      "path": "skills/professional-environment-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "020527d70841c9bbb75f8187628c806d2078f424bf90168d92007fa0e217226c"
+    },
+    {
+      "id": "S08",
+      "path": "skills/professional-character-animator/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "b83dbc5de2b755fffc2e34c7de3d35126a98662c8d4cec7f4bb96a6be2773cc9"
+    },
+    {
+      "id": "S09",
+      "path": "skills/professional-animation-director/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "5080373f77310a9fb5dc7c713bf3b70e4b901bbd9a244fd33a274f9b0d4c705a"
+    },
+    {
+      "id": "S10",
+      "path": "skills/professional-physics-animator/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "2cb482e1f622d4829407cf11c21b68966daae0eb324f015ea4f43f661d2466b8"
+    },
+    {
+      "id": "S11",
+      "path": "skills/professional-spatial-designer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "7fc5e0cc6bd4c3e622939962bbc7668704bb68120fb965cd212717d91958b3cf"
+    },
+    {
+      "id": "S12",
+      "path": "skills/professional-lighting-material-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "b1506dd95073ab8db0fbfaa954ee448578329360579a45cae6b4aa9c6c1d01d8"
+    },
+    {
+      "id": "S13",
+      "path": "skills/professional-cinematographer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "877f0143d2563cfa121529bef2cf43461a2bc316810a47489171a6f363cb03f5"
+    },
+    {
+      "id": "S14",
+      "path": "skills/professional-film-editor/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "81949345b2347c677aa3d9170035f710f93b4c850d198ed3bfc3c84d61ffd0bb"
+    },
+    {
+      "id": "S15",
+      "path": "skills/professional-motion-graphics-designer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "2d3bb516ceaeb877a0f085f5a91a86e01159d06dfe33103ffb5adbc4714cf863"
+    },
+    {
+      "id": "S16",
+      "path": "skills/professional-vfx-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "a42c70bebf674af122e47335fe0d4da205a0f104c6cf65c8e55027bd0905ff74"
+    },
+    {
+      "id": "S17",
+      "path": "skills/professional-sound-designer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "be9a245a4fe580c0e81bace8fb01cfa5c6b1af6e3766fac845b27bd2f75c2478"
+    },
+    {
+      "id": "S18",
+      "path": "skills/professional-remotion-developer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "16e273e7c69cb037cf8ee84a871f42e013abfa5c623cdda7f95e043bbb84553c"
+    },
+    {
+      "id": "S19",
+      "path": "skills/professional-film-animation-auditor/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "508ed0b28da29904946d2ed97e5e685f82c16f8f4b3f39ea0029ea1c4ebc46fb"
+    },
+    {
+      "id": "S20",
+      "path": "skills/professional-human-anatomy-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "ce3c2c20a0c54f5cde4708561356eb1c18a92711720458fb3026433e20adad33"
+    },
+    {
+      "id": "S21",
+      "path": "skills/professional-facial-expression-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "4e5e9f38736f96fba7a392eb4e061df25b116c81202aa94ec48bacb39a30c6b8"
+    },
+    {
+      "id": "S22",
+      "path": "skills/professional-human-gesture-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "1c403bd778b8bf5d8a69db428dda89ba952973814767c51c742522a1892bd6b4"
+    },
+    {
+      "id": "S23",
+      "path": "skills/professional-anatomical-rigging-specialist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "d418ce11b00b3f76e9f4cd7785406039ba2b094e432aa2966880a82a375a89ef"
+    },
+    {
+      "id": "S24",
+      "path": "skills/professional-human-locomotion-animator/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "2f47ed80db58759dcdffa410e972187a3ff60566f5b25730ff8e9f5611b3dcf2"
+    },
+    {
+      "id": "S25",
+      "path": "skills/professional-hand-anatomy-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "0e9fba8eff060dd6ddf38e611436b996f173eadc8ee511f49b92b91ee94fd575"
+    },
+    {
+      "id": "S26",
+      "path": "skills/professional-foot-anatomy-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "b517c1d5b4e6cb7b4e73bcdbac2532384c7c660c9dbd5fd32c076a53151568d9"
+    },
+    {
+      "id": "S27",
+      "path": "skills/professional-costume-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "6549b800d21f3c49df84a6ed7bdeaf350030d454b851a78938804a08ac6a1dea"
+    },
+    {
+      "id": "S28",
+      "path": "skills/professional-hair-animation-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "e32595af7d778c301f615d7bd783bc56b25ce2e7c8d18df7bc49db54eac12220"
+    },
+    {
+      "id": "S29",
+      "path": "skills/professional-body-mechanics-specialist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "f832caae97801941f50aa360da51dcb0dcb3ef0703132d4a1687afa1b7f69c7b"
+    },
+    {
+      "id": "S30",
+      "path": "skills/professional-character-identity-specialist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "4f1b81ec1112ddbf0d9a6bdbcf985060c0f6102c5f16839c587c319678327e44"
+    },
+    {
+      "id": "S31",
+      "path": "skills/professional-architecture-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "d7e34872ef9b615ec1b5327a4f6ced00e432c9d9ed19eb9f90e9ed8b14f45c0d"
+    },
+    {
+      "id": "S32",
+      "path": "skills/professional-interior-environment-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "1dcf330611a32f04bc64088c8c81fba0f6f6c4759acbc443c501338b3d216575"
+    },
+    {
+      "id": "S33",
+      "path": "skills/professional-urban-environment-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "976a36c4d16b9b8d476d4a77c5a7f4b0c68f20fe4cabbf464de8b84559389dd7"
+    },
+    {
+      "id": "S34",
+      "path": "skills/professional-landscape-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "fb7688a0637a5e42250eb85f82994b3c8a4ca20b40896bf28bc7aae1ae31a577"
+    },
+    {
+      "id": "S35",
+      "path": "skills/professional-vegetation-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "46b0b92a9fc10ba324b0c2bbc40501e81dbc6eca9e876b67293bd41589b44adc"
+    },
+    {
+      "id": "S36",
+      "path": "skills/professional-vehicle-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "1abfee6491d3fb8745e35b9091062dcc232120e758b43128afeb59f1882884fd"
+    },
+    {
+      "id": "S37",
+      "path": "skills/professional-prop-object-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "fd4ad53d1becb480aecee4690f32717240d5553f1644f396b166e10c85662f24"
+    },
+    {
+      "id": "S38",
+      "path": "skills/professional-weather-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "12f404e8a9fbb74e05720d536ca19e9840139e986bd5823da06119d9985f0d31"
+    },
+    {
+      "id": "S39",
+      "path": "skills/professional-water-fluid-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "f64e1e41b43bef83ef6eec2b0931c328e4986f5de5b45d63b23a558e644dbd7e"
+    },
+    {
+      "id": "S40",
+      "path": "skills/professional-environmental-motion-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "70f2477936a73764f76393cc3c33d6c8ebce5e9e717626da52c640dd616d1929"
+    },
+    {
+      "id": "S41",
+      "path": "skills/professional-world-continuity-specialist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "e082a9e691fcc9e39be1525d2748f8c5e54e9803278ac844937a25b3a4da7578"
+    },
+    {
+      "id": "S42",
+      "path": "skills/professional-perspective-projection-specialist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "720d7a4228915a3cfe511d0b5a269d11f3dd479943a0eccd7d9b63015b952574"
+    },
+    {
+      "id": "S43",
+      "path": "skills/professional-dimensional-2d-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "e9edb01150125c24fcbe7f6d361e84e2d8dc0b07845fb2ae8d47dd1e25fbf627"
+    },
+    {
+      "id": "S44",
+      "path": "skills/professional-procedural-texture-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "2a6c897d82206ada86f32f0467901150dc941f936a026b91c5f29c0277a4cea5"
+    },
+    {
+      "id": "S45",
+      "path": "skills/professional-atmospheric-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "3420468a14ae395c7d9243888abc5f676f84063661588e05920a7722526a7783"
+    },
+    {
+      "id": "S46",
+      "path": "skills/professional-shadow-reflection-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "7ee9eb08f924d6cb918bb170522c28f27a97ebcfcf8be4838b513a2cca46065d"
+    },
+    {
+      "id": "S47",
+      "path": "skills/professional-color-color-script-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "d66caad0e5ab5ed4223dfe4caa6bab164e703ff6bff020c78e51acd289a62ec5"
+    },
+    {
+      "id": "S48",
+      "path": "skills/professional-composition-layout-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "09056d494efb823f3a4576d2c2e9453ed9f261619d2661733827cebea1714b7b"
+    },
+    {
+      "id": "S49",
+      "path": "skills/professional-visual-development-artist/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "0512f900ac01d431645dfa07b6d681015f39766ea12bde717037c6513453fad1"
+    },
+    {
+      "id": "S50",
+      "path": "skills/professional-production-designer/SKILL.md",
+      "baselineCommit": "471b64894fbac7ca1df5c2e333cfc66da6b2929c",
+      "sha256": "51c7ff5f4cee1c93929c4bc16975767d6a81729e4d12ca649347db2bc6634a9f"
+    }
+  ]
+}

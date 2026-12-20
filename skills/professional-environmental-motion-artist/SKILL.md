@@ -23,6 +23,11 @@ A cafe and adjoining street transition from calm to a gust and rain: fan rotates
 ## Research
 SKILL2D S09 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f partially inspected. Independently adapt stable moving-part IDs, deliberate pivots, overlapping action and loop seam checks. Reject logo-specific timing presets, mandatory shared periods, fixed motion budgets and CSS-only workflow. Independent environmental-motion skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Give environmental motion a source, spatial field, local response, and settling behavior, with stable identity over time. Compare moving and held frames to ensure that wind, steam, curtains, or foliage add information rather than create a perpetual decorative loop.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S09 choreography, S31–S39 environment states, S14 timing.

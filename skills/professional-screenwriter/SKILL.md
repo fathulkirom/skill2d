@@ -40,6 +40,11 @@ Original exercise: a father sets two cups on a table each morning; after his dau
 Candidate: https://github.com/jtydhr88/screenwriting-skills ; sw-dialogue (blob c2c01466f83b7136a741d22dcdbebb43788618f9), sw-story-structure and sw-scene-craft were accessed; full companion reference audit and immutable revision capture pending. MIT applies to upstream original work, not third-party quotations (see upstream LICENSE and NOTICE). No upstream text, examples or assets vendored. Adapt general craft principles independently. Do not force fixed act ratios, mandatory conflict, or scene counts.
 Benchmark under ../../benchmarks/EXTERNAL_SKILL_PROTOCOL.md. Actual comparative runs NOT_RUN.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+When a beat is hard to picture, make the character's physical choice carry the information: protect, conceal, abandon, offer, or refuse a specific object. Put action completion and audience inference ahead of caption explanation; if a beat has no changed choice or consequence, revise its dramatic function before adding shot decoration.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: approved canon, audience and factual evidence.

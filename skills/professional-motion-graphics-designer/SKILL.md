@@ -19,6 +19,11 @@ Explain how compound growth differs from linear growth using explicitly hypothet
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-motion-vfx-designer/references/playbook.md inspected. MaizeCobra/motion-graphic-director-skill SKILL.md blob 05d8f66e532b9a26c2901fa7c9acbcbd54627cb5 inspected in part. Independently adapt editorial intent, frame arithmetic, transition risk and spring validation. Reject fixed 22-frame idle ceiling, mandatory fast pacing, fixed palette, mandatory metaphors and approval stages. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Set a protected text-safe region from actual character and prop blocking, then measure glyph bounds and reading duration in the rendered language. Reveal only information that adds comprehension; remove a label when action already communicates the idea.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S01 claim ledger, S02 intent, S47 palette and S14 timeline.

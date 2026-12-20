@@ -23,6 +23,11 @@ A cafe table with wood grain, woven sleeve, skin, brushed metal spoon, glazed ce
 ## Research
 SKILL2D S12 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f inspected in part. Independently adapt deterministic noise, directional frequencies, clipping, scale-aware detail and renderer-specific checks. Reject fixed material recipes, universal noise parameters and unverified portability. Upstream cites upbrew-tech/svg-creator-skill; direct source and license verification, independent procedural texture skill comparison and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Map texture in stable object or surface coordinates and choose detail from projected pixel footprint. Compare static, moving-camera, and deformed samples for moire and crawl; preserve persistent marks per instance instead of copying a shared seed pattern everywhere.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S12 material identity, S27/S31–S39 surface geometry and S42 projection.

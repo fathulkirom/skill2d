@@ -21,6 +21,14 @@ Three distinct adults appear across cafe, street and home, with changing lightin
 ## Research
 SKILL2D S06 and WORLD-EXPLAINED .agents/skills/professional-art-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently integrate model sheets, calibrated scale and state continuity; exclude episode-specific numerical assumptions and mandatory asset banks. Independent external character identity skill comparison, license verification where applicable and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Separate design identity from pose, lighting, wardrobe state, and camera projection in the canonical record. Compare persistent landmarks and color/material cues across expressions and reverse angles; a deliberate change must be authored as a state or design revision.
+
+## Identity invariants across style changes
+Record stable recognition cues separately from optional rendering cues: skull/jaw relationship, feature spacing, hairline/masses, habitual posture, costume structure, palette/value signature and distinctive asymmetry. Test recognition across view, scale, emotion, lighting, costume state and medium. Style adaptation may alter line, shading, proportions or texture, but must preserve the chosen identity invariants or deliberately document a redesign. Use shared canonical landmarks with view-specific offsets; do not force identical 2D coordinates onto every angle.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04 approved design, S06/S20 landmarks, S41 chronology and S27/S28 mutable appearance.

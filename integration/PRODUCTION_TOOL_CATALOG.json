@@ -9,7 +9,7 @@
     "ramMiB": 16384,
     "cpuCores": 10,
     "freeDiskAtBaselineGiB": 59,
-    "measurements": "Mac mini M4; successful matched 8-second renders peak RSS ~741\u2013744 MB, wall time ~2.9\u20133.1 sec. Memory values are process maximum RSS; GPU utilization unavailable."
+    "measurements": "Mac mini M4; successful matched 8-second renders peak RSS ~741–744 MB, wall time ~2.9–3.1 sec. Memory values are process maximum RSS; GPU utilization unavailable."
   },
   "selectionPolicy": "Read metadata for queried capability only; inspect official docs/license for the exact version before installation; use an optional dependency only after a matched audiovisual benchmark demonstrates meaningful quality or workflow benefit.",
   "tools": [
@@ -24,7 +24,7 @@
       "license": "Proprietary Remotion License; free eligibility depends on entity/use",
       "installationStatus": "available",
       "installationEvidence": "Remotion 4.0.550; isolated JS/TSX static, animated, multiple composition, SVG asset and WAV audio renders passed; full project composition copied into isolated MRE passed; T01 rendered six consecutive times, including three repeats after the final source correction; 10 benchmark outputs decode and FFprobe validation passed. Initial root readiness hang did not recur, exact trigger remains undetermined.",
-      "resourceRequirements": "successful full renders peak RSS ~741\u2013744 MB for 8-second benchmark; M4; render wall time 2.9\u20133.1 sec on matched 8-second trials; GPU utilization unavailable.",
+      "resourceRequirements": "successful full renders peak RSS ~741–744 MB for 8-second benchmark; M4; render wall time 2.9–3.1 sec on matched 8-second trials; GPU utilization unavailable.",
       "invocationMethod": "Node CLI / component",
       "knownLimitations": "Initial root delayRender readiness timeout is not reproduced but exact root cause is not identified; benchmark visual quality remains below professional acceptance.",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
@@ -43,7 +43,9 @@
       "evidenceLinks": [
         "https://www.remotion.dev/docs/license/faq"
       ],
-      "licenseReviewStatus": "owner/entity eligibility must be confirmed before production use"
+      "licenseReviewStatus": "owner/entity eligibility must be confirmed before production use",
+      "toolSkillPath": "tool-skills/remotion/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "ffmpeg",
@@ -71,7 +73,9 @@
       "evidenceLinks": [
         "https://ffmpeg.org/legal.html"
       ],
-      "licenseReviewStatus": "build-specific review required: host build enables GPL components"
+      "licenseReviewStatus": "build-specific review required: host build enables GPL components",
+      "toolSkillPath": "tool-skills/ffmpeg/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "ffprobe",
@@ -133,7 +137,7 @@
       "output": "animated DOM/SVG values",
       "dependencies": "browser or Node package",
       "platformCompatibility": "cross-platform JS",
-      "license": "GSAP Standard License, free use subject to terms; not OSI",
+      "license": "GSAP Standard License; no charge for use including commercial according to current official project statement; license is not OSI-approved.",
       "installationStatus": "not-installed",
       "installationEvidence": "not installed",
       "resourceRequirements": "low/moderate browser runtime, package size unmeasured",
@@ -147,8 +151,9 @@
         "S15",
         "S18"
       ],
-      "evidenceAndBenchmark": "https://gsap.com/standard-license; https://github.com/greensock/GSAP; no matched render",
+      "evidenceAndBenchmark": "Official GSAP docs, install and standard license checked 2026-12-20; not installed or used in matched render. Existing frame-derived pure motion covers current use.",
       "evidenceLinks": [
+        "https://gsap.com/docs/",
         "https://gsap.com/standard-license",
         "https://github.com/greensock/GSAP"
       ],
@@ -185,7 +190,7 @@
     },
     {
       "id": "pixijs",
-      "version": "unknown",
+      "version": "8.23.0 (official versions page, current observed)",
       "capabilities": "GPU-accelerated 2D scene rendering",
       "input": "display objects/textures",
       "output": "WebGL/WebGPU canvas frames",
@@ -207,16 +212,17 @@
         "S16",
         "S18"
       ],
-      "evidenceAndBenchmark": "https://pixijs.com/faq; https://pixijs.com/guides/components/renderers; no matched render",
+      "evidenceAndBenchmark": "Official versions page/docs/license checked 2026-12-20; GPU/WebGPU scene-graph renderer capability overlaps Remotion SVG for this suite; no actual render benchmark. Not installed.",
       "evidenceLinks": [
+        "https://pixijs.com/versions",
         "https://pixijs.com/faq",
-        "https://pixijs.com/guides/components/renderers"
+        "https://pixijs.com/8.x/guides/migrations/v8"
       ],
       "licenseReviewStatus": "confirm exact release license before installation or redistribution"
     },
     {
       "id": "paperjs",
-      "version": "unknown",
+      "version": "0.17.0 (official package metadata, observed)",
       "capabilities": "vector path geometry and scene graph",
       "input": "paths/segments/styles",
       "output": "Canvas vector frame",
@@ -236,10 +242,11 @@
         "S11",
         "S18"
       ],
-      "evidenceAndBenchmark": "https://paperjs.org/about/; https://paperjs.org/license/; no matched render",
+      "evidenceAndBenchmark": "Official about/license/package docs checked 2026-12-20; vector scene graph overlaps current React/SVG path; no measured quality need in suite. Not installed.",
       "evidenceLinks": [
         "https://paperjs.org/about/",
-        "https://paperjs.org/license/"
+        "https://paperjs.org/license/",
+        "https://github.com/paperjs/paper.js"
       ],
       "licenseReviewStatus": "confirm exact release license before installation or redistribution"
     },
@@ -325,7 +332,9 @@
         "https://d3js.org/",
         "https://www.npmjs.com/package/d3-scale"
       ],
-      "licenseReviewStatus": "ISC license checked for d3-scale package metadata; no redistribution of package artifacts."
+      "licenseReviewStatus": "ISC license checked for d3-scale package metadata; no redistribution of package artifacts.",
+      "toolSkillPath": "tool-skills/d3-scale/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "lottie-web",
@@ -380,7 +389,9 @@
       "evidenceLinks": [
         "https://github.com/liabru/matter-js"
       ],
-      "licenseReviewStatus": "MIT license checked on official repository; no redistribution of package artifacts. https://github.com/liabru/matter-js/blob/master/LICENSE"
+      "licenseReviewStatus": "MIT license checked on official repository; no redistribution of package artifacts. https://github.com/liabru/matter-js/blob/master/LICENSE",
+      "toolSkillPath": "tool-skills/matter-js/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "gl-transitions",
@@ -750,24 +761,25 @@
         "S18",
         "S19"
       ],
-      "evidenceAndBenchmark": "https://playwright.dev/; no matched render",
+      "evidenceAndBenchmark": "Official install/browser docs checked 2026-12-20. Downloads pinned browser binaries and adds startup/storage cost; current Remotion CLI and available browser diagnostic already cover this suite. No actual integrated benchmark; not installed.",
       "evidenceLinks": [
-        "https://playwright.dev/"
+        "https://playwright.dev/docs/intro",
+        "https://playwright.dev/docs/browsers"
       ],
       "licenseReviewStatus": "confirm exact release license before installation or redistribution"
     },
     {
       "id": "opencv",
-      "version": "4.10+",
+      "version": "5.1.0.95 opencv-python-headless (isolated QA venv)",
       "capabilities": "image processing and optical flow",
       "input": "frames",
       "output": "vision metrics/flow",
       "dependencies": "native C++ or Python bindings",
       "platformCompatibility": "cross-platform native build",
       "license": "Apache-2.0 since 4.5; older versions BSD-3-Clause",
-      "installationStatus": "not-installed",
-      "installationEvidence": "not installed",
-      "resourceRequirements": "heavy native binaries/CPU/RAM unmeasured",
+      "installationStatus": "available",
+      "installationEvidence": "Installed via uv in /tmp/skill2d-a05-qa using Python 3.12.16; not added to project or global Python. Used Farneback flow diagnostics on baseline/enhanced T01/T08/T10; exact output in benchmarks/logs/opencv-pyscenedetect-comparison.json.",
+      "resourceRequirements": "24.6 MB OpenCV wheel plus NumPy wheel observed during installation; analysis sampled six 8/50s clips serially; process timing/RSS recorded in benchmark report (not yet interpreted as render resources).",
       "invocationMethod": "CLI/native library",
       "knownLimitations": "automatic flow can flag discontinuities, not naturalness; no video to analyze",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
@@ -779,9 +791,13 @@
       ],
       "evidenceAndBenchmark": "https://opencv.org/license/; no matched render",
       "evidenceLinks": [
-        "https://opencv.org/license/"
+        "https://opencv.org/license/",
+        "https://docs.opencv.org/",
+        "https://docs.opencv.org/4.x/dc/d6b/group__video__track.html"
       ],
-      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution",
+      "toolSkillPath": "tool-skills/opencv/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "pyscenedetect",
@@ -792,9 +808,9 @@
       "dependencies": "Python + OpenCV + FFmpeg",
       "platformCompatibility": "cross-platform",
       "license": "BSD-3-Clause",
-      "installationStatus": "not-installed",
-      "installationEvidence": "not installed",
-      "resourceRequirements": "Python/OpenCV dependency cost unmeasured",
+      "installationStatus": "available",
+      "installationEvidence": "PySceneDetect 0.7.4 installed in /tmp/skill2d-a05-qa with OpenCV headless; used on actual baseline and enhanced T01/T08/T10.",
+      "resourceRequirements": "Headless venv total size measured locally; used serial clips; no render dependency.",
       "invocationMethod": "CLI",
       "knownLimitations": "project clips require no cuts detector during current failed render",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
@@ -805,9 +821,13 @@
       ],
       "evidenceAndBenchmark": "https://www.scenedetect.com/download/; no matched render",
       "evidenceLinks": [
-        "https://www.scenedetect.com/download/"
+        "https://www.scenedetect.com/docs/",
+        "https://www.scenedetect.com/download/",
+        "https://www.scenedetect.com/docs/api.html"
       ],
-      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+      "licenseReviewStatus": "confirm exact release license before installation or redistribution",
+      "toolSkillPath": "tool-skills/pyscenedetect/SKILL.md",
+      "toolSkillLoadPolicy": "Progressive disclosure: load only when this capability is selected."
     },
     {
       "id": "ssimulacra2",

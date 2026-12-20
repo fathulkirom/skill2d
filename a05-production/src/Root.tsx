@@ -1,3 +1,4 @@
 import React from 'react';
 import {ProductionCompositions} from './Production';
-export const RemotionRoot: React.FC = () => <ProductionCompositions />;
+import {CharacterStudyComposition} from './CharacterStudy';
+export const RemotionRoot: React.FC = () => <><ProductionCompositions /><CharacterStudyComposition /></>;

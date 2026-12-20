@@ -22,6 +22,14 @@ An adult lifts two visually identical boxes with different assumed masses, carri
 ## Research
 SKILL2D S10 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently extend support, force and load-transfer reasoning; reject fixed proportions, 3D construction and neck-position proxy as universal balance test. Independent biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A05 production refinement
+Select construction and animation technique from the approved visual direction and shot needs. Support traditional hand-drawn, stylized cartoon, semi-realistic, anime, vector, cutout/rigged, frame-by-frame, cinematic and hybrid 2D approaches where relevant. Preserve the style-specific contour, deformation, timing, texture and cleanup rules; do not treat a single style, rig, anatomy simplification or rendering technique as universal.
+
+Estimate support from the combined character and carried load, and treat dynamic momentum separately from a static balance check. Follow center of mass, support transfer, torso counter-rotation, and contact through one action; repair sliding or abrupt weight change at its causal event.
+
+## Character-specific mechanics
+Derive mechanics from the designed body plan, mass distribution, footwear, costume, support and emotional objective. Define center of mass and available support before choosing a pose. Human characters need articulated pelvis/spine/shoulder counteraction and deliberate weight transfer; non-human bodies require their own gait and balance model. Map mechanical plausibility through the selected visual style, preserving graphic exaggeration where intentional. Pose comparisons must keep identity and camera scale fixed.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S10 physical assumptions, S20 anatomy, S24 support and S37 load.
