@@ -18,3 +18,11 @@ Render actual code with near/mid/far scale anchors, moving characters and camera
 Draw a street connected to a cafe interior with two adults at different depths, a bicycle, doorway and foreground occluder. Demonstrate lateral tracking, push-in and reverse coverage using consistent world anchors; compare flat layer motion against coherent projected motion. Inspect actual footage and record assumptions, tolerances, cost and time. NOT_RUN.
 ## Research
 arlinamid/draw-better-svg references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 inspected in part. Independently adapt perspective guides, cross-contours and combined depth cues; exclude fixed cue quotas, universal anatomy ratios and 3D construction implementations. MIT metadata previously observed, license file unverified. No upstream code or assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S07/S50 layout, S41 world state, S42 projection.
+- Proposed writes: world anchors, depth order and spatial constraints.
+- Coordinate with: S13/S43/S46/S48.
+- Invariant: World dimensions remain independent of screen projection; local occlusion can override global layer order.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
