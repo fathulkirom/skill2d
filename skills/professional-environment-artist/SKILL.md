@@ -18,3 +18,11 @@ Render actual code in wide, medium and close coverage, inspect perspective, rela
 Create a connected neighborhood street and cafe interior, showing dry morning and rainy evening with consistent landmarks, pedestrian and bicycle paths, window light and wet-surface reflections. Compare original visual treatments and camera coverage. Record actual render evidence, model, time, costs and unresolved defects under external benchmark protocol. NOT_RUN until executed.
 ## Source study
 Hostlife22/art-motion SKILL.md blob 1a92c90c5b548b0ce0f6787de7431c884044f882 and references/04-code-drawing.md blob b1efac50bdb6234dd55d2c73e0f9b94d06eca935 inspected in part. Independently adapt region-aware texture, separate small objects, compositing and deterministic detail principles. Exclude copied engine, generated character assets, style imitation requirements and motion quotas. License unverified; no source code/text/assets vendored. Further external comparison and actual benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S50 location brief, S41 state and S42 projection.
+- Proposed writes: environment geometry, landmarks and surface artwork.
+- Coordinate with: S11/S13/S38/S40.
+- Invariant: Camera reveals derive from shared geography; weather state is shared rather than independently randomized.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
