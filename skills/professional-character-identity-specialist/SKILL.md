@@ -20,3 +20,11 @@ Render original neutral views, expressions, full-body poses, lighting and wardro
 Three distinct adults appear across cafe, street and home, with changing lighting, clothing, camera and emotional state; include a motivated flashback or age variant. Compare independently redrawn shot designs against canonical identity plus state-aware variants at matched timing. Evaluate recognition, continuity, artistic flexibility, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S06 and WORLD-EXPLAINED .agents/skills/professional-art-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently integrate model sheets, calibrated scale and state continuity; exclude episode-specific numerical assumptions and mandatory asset banks. Independent external character identity skill comparison, license verification where applicable and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S04 approved design, S06/S20 landmarks, S41 chronology and S27/S28 mutable appearance.
+- Proposed writes: versioned identity, permitted variants and continuity state proposals.
+- Coordinate with: S21/S22/S24/S27/S28/S49/S19.
+- Invariant: Separate intrinsic identity, mutable state and presentation; changes to locked identity require approval.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
