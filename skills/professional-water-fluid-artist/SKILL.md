@@ -22,3 +22,11 @@ Render still water, pouring, tilted container, impact and environmental flow wit
 An adult pours water from a bottle into a transparent glass, tilts it and sets it down; cut to a rainy street puddle disturbed by a bicycle and a river flowing past rocks. Compare generic animated blue shapes against volume-aware liquid geometry and coherent optics with matched timing. Assess material recognition, physical plausibility, continuity, render time and cost. NOT_RUN.
 ## Research
 SKILL2D S38 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/effects.md blob 7bdacef69132b17053ec81dd6ed88e334c84d95f inspected in part. Independently adapt explicit backdrop sampling, clipping and renderer-specific distortion verification. Reject fixed material recipes and unsupported portability claims. Independent fluid-specific skill comparison, fluid mechanics reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S10 gravity/contact, S37 container, S34 channels and S38 precipitation.
+- Proposed writes: fluid volume, surface geometry, flow and impact events.
+- Coordinate with: S16/S36/S46/S17/S41.
+- Invariant: Account for source and receiver volume where modeled; distinguish planar area proxy from physical volume.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
