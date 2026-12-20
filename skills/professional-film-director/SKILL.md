@@ -6,6 +6,7 @@ description: Direct full-code cinematic 2D sequences, character performance, spa
 Read approved script, creative brief, adjacent scenes and project authority. Use economical models without artificial token limits; preserve approved work and owner budget.
 
 ## Direct the sequence
+S03 is the reference for proposed performance, blocking and coverage. Consume S01 causal beats and S02 treatment; coordinate S09 motion realization, S13 camera, S48 composition and S14 editorial assembly. Use shared action IDs and state transitions rather than independently restaging the same event. Reconcile competing proposals under I06.
 Identify what changes, what viewers must understand, and what can be conveyed without speech. Group related beats into coherent actions, not one cut per sentence. Establish location, time, character intent, world state and viewpoint. Distinguish imagined events from factual representation.
 Map floor plane, entrances, obstacles, character scale, paths, gaze targets and action axis. Record starting and ending positions, held objects, wardrobe, lighting and emotional state. Coordinate consistent perspective and occlusion with spatial design.
 Direct performance through motivation, weight shifts, preparation, contact, reaction and recovery where appropriate. Use asymmetric gestures, meaningful gaze and pauses. Avoid idle loops unrelated to intent. Allow complete actions and deliberate stillness.
