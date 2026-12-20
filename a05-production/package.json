@@ -16,6 +16,8 @@
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.550",
+    "@types/d3-scale": "4.0.9",
+    "@types/matter-js": "0.20.2",
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
@@ -30,5 +32,9 @@
   },
   "allowScripts": {
     "esbuild": false
+  },
+  "optionalDependencies": {
+    "d3-scale": "4.0.3",
+    "matter-js": "0.20.0"
   }
 }

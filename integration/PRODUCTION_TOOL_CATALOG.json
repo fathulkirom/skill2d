@@ -4,12 +4,12 @@
   "updatedFromBaseline": "304b68385eda1bcf1537082976e7e7b971ec84dc",
   "hostEvidence": {
     "platform": "macOS on Mac mini M4",
-    "node": "22.23.0",
-    "npm": "10.9.0",
+    "node": "22.23.2 observed during final render pass",
+    "npm": "10.9.8 observed during final render pass",
     "ramMiB": 16384,
     "cpuCores": 10,
     "freeDiskAtBaselineGiB": 59,
-    "measurements": "inventory only; transient render process peak RSS ~450 MB; GPU utilization unavailable"
+    "measurements": "Mac mini M4; successful matched 8-second renders peak RSS ~741\u2013744 MB, wall time ~2.9\u20133.1 sec. Memory values are process maximum RSS; GPU utilization unavailable."
   },
   "selectionPolicy": "Read metadata for queried capability only; inspect official docs/license for the exact version before installation; use an optional dependency only after a matched audiovisual benchmark demonstrates meaningful quality or workflow benefit.",
   "tools": [
@@ -23,10 +23,10 @@
       "platformCompatibility": "Mac ARM64; Node 22 observed",
       "license": "Proprietary Remotion License; free eligibility depends on entity/use",
       "installationStatus": "available",
-      "installationEvidence": "installed in a05-production; render CLI blocked",
-      "resourceRequirements": "high startup/RAM; measured failing smoke peak 450 MB",
+      "installationEvidence": "Remotion 4.0.550; isolated JS/TSX static, animated, multiple composition, SVG asset and WAV audio renders passed; full project composition copied into isolated MRE passed; T01 rendered six consecutive times, including three repeats after the final source correction; 10 benchmark outputs decode and FFprobe validation passed. Initial root readiness hang did not recur, exact trigger remains undetermined.",
+      "resourceRequirements": "successful full renders peak RSS ~741\u2013744 MB for 8-second benchmark; M4; render wall time 2.9\u20133.1 sec on matched 8-second trials; GPU utilization unavailable.",
       "invocationMethod": "Node CLI / component",
-      "knownLimitations": "Browser render hangs at root delayRender; no MP4 proof",
+      "knownLimitations": "Initial root delayRender readiness timeout is not reproduced but exact root cause is not identified; benchmark visual quality remains below professional acceptance.",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
       "compatibleSkills": [
         "S03",
@@ -39,7 +39,7 @@
         "S18",
         "S19"
       ],
-      "evidenceAndBenchmark": "https://www.remotion.dev/docs/license/faq; local project; CLI render FAIL, Studio preview PASS",
+      "evidenceAndBenchmark": "benchmarks/REMOTION_RECOVERY.md; benchmarks/logs/T01-recovery-R01.log through R06.log; benchmarks/logs/production-ffprobe-summary.json; local videos under a05-production/out (gitignored).",
       "evidenceLinks": [
         "https://www.remotion.dev/docs/license/faq"
       ],
@@ -301,16 +301,16 @@
     },
     {
       "id": "d3",
-      "version": "7.9.2",
+      "version": "d3-scale 4.0.3 (optional modular D3 package)",
       "capabilities": "data scales, layouts, charts and maps",
       "input": "structured data",
       "output": "SVG/Canvas/DOM visualizations",
       "dependencies": "JS runtime",
       "platformCompatibility": "cross-platform",
       "license": "ISC",
-      "installationStatus": "not-installed",
-      "installationEvidence": "not installed",
-      "resourceRequirements": "moderate optional modules; no measurement",
+      "installationStatus": "partial",
+      "installationEvidence": "Installed as optionalDependency and used through separate candidate entrypoint. Matched T07 manual vs d3-scale layout rendered. Frames have equivalent visual layout; no meaningful quality improvement, so no default production integration.",
+      "resourceRequirements": "Matched 8-second benchmark: 2.89 s baseline vs 2.91 s d3-scale; peak RSS 740,474,880 vs 743,604,224 bytes on one run each. GPU unavailable.",
       "invocationMethod": "optional npm modules",
       "knownLimitations": "visualization domain only; not character/cinematic renderer",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
@@ -320,11 +320,12 @@
         "S18",
         "S19"
       ],
-      "evidenceAndBenchmark": "https://d3js.org/; official page lists ISC; no matched render",
+      "evidenceAndBenchmark": "benchmarks/TOOLS_ACTUAL_BENCHMARK.md; benchmarks/logs/perf-T07-final-baseline.log; benchmarks/logs/perf-T07-final-d3.log; candidate source a05-production/src/candidates/D3Candidate.tsx.",
       "evidenceLinks": [
-        "https://d3js.org/"
+        "https://d3js.org/",
+        "https://www.npmjs.com/package/d3-scale"
       ],
-      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+      "licenseReviewStatus": "ISC license checked for d3-scale package metadata; no redistribution of package artifacts."
     },
     {
       "id": "lottie-web",
@@ -354,16 +355,16 @@
     },
     {
       "id": "matter-js",
-      "version": "unknown",
+      "version": "0.20.0",
       "capabilities": "2D rigid body simulation",
       "input": "bodies/forces/constraints",
       "output": "poses/collisions",
       "dependencies": "JS runtime",
       "platformCompatibility": "cross-platform",
       "license": "MIT",
-      "installationStatus": "not-installed",
-      "installationEvidence": "not installed",
-      "resourceRequirements": "moderate; unmeasured",
+      "installationStatus": "partial",
+      "installationEvidence": "Installed as optionalDependencies and used through separate benchmark entrypoint. Matched T04 Matter vs authored trajectory render completed. Contact sheet suggests only a small cup-path change; hand grip/contact remains unconvincing, so no meaningful overall visual improvement and no default production integration.",
+      "resourceRequirements": "Matched 8-second benchmark after hand-path correction: 3.02 s baseline vs 3.07 s Matter; peak RSS 741,064,704 vs 744,128,512 bytes on one run each. GPU unavailable.",
       "invocationMethod": "optional npm package",
       "knownLimitations": "simulation is not art direction; deterministic fixed-step needed",
       "failureHandling": "Check executable/package presence and version at use time; preserve the Remotion/FFmpeg-only path; return explicit unavailable/failed status; do not silently substitute a different tool or invalidate unrelated cached work.",
@@ -375,11 +376,11 @@
         "S37",
         "S39"
       ],
-      "evidenceAndBenchmark": "https://github.com/liabru/matter-js; no matched render",
+      "evidenceAndBenchmark": "benchmarks/TOOLS_ACTUAL_BENCHMARK.md; benchmarks/logs/perf-T04-final-baseline.log; benchmarks/logs/perf-T04-final-matter.log; candidate source a05-production/src/candidates/MatterCandidate.tsx; videos/contact sheets local and gitignored.",
       "evidenceLinks": [
         "https://github.com/liabru/matter-js"
       ],
-      "licenseReviewStatus": "confirm exact release license before installation or redistribution"
+      "licenseReviewStatus": "MIT license checked on official repository; no redistribution of package artifacts. https://github.com/liabru/matter-js/blob/master/LICENSE"
     },
     {
       "id": "gl-transitions",
