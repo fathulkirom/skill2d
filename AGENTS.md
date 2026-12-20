@@ -1,6 +1,7 @@
 # SKILL2D unified integration contract v1
 Applies to every skill S01 onward, regardless of executor. Read integration/SKILL_REGISTRY.json for discovery. Individual SKILL.md files supply domain techniques under this contract. This is a knowledge system, not a new engine.
 ## Authority
+Follow [I06 Intelligent Conflict Resolution](integration/CONFLICT_RESOLUTION.md) for scoped conflicts, delegated decisions, coupled constraints and owner escalation.
 Owner authorization, consuming project approved canon and locks, this integration contract, then applicable domain guidance. Never silently override locked audio, story, design or spending. Resolve conflicts by evidence, narrative purpose, physical plausibility and explicit artistic intent; escalate unresolved owner decisions. Do not switch models automatically. Economical models first, no artificial token or revision quotas, no paid calls without approval. Full-code original 2D; no stickman default, external visual assets, image/video generators or 3D models.
 ## Shared context
 Follow [I02 Shared Production Context](integration/SHARED_PRODUCTION_CONTEXT.md) as the normative detailed contract for state domains, time mapping, change propagation and validation. 
