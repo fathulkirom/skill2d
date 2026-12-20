@@ -18,3 +18,11 @@ Render actual code, inspect normal-speed with audio and silent playback, test sm
 Explain how compound growth differs from linear growth using explicitly hypothetical equal starting values and stated rates, with animated curves, readable axes and integrated narrative typography. Include a quiet explanatory hold and a motivated transition from a code-drawn everyday scene. Compare diagram-first and metaphor-first treatments using actual footage, comprehension review, cost and time. NOT_RUN.
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-motion-vfx-designer/references/playbook.md inspected. MaizeCobra/motion-graphic-director-skill SKILL.md blob 05d8f66e532b9a26c2901fa7c9acbcbd54627cb5 inspected in part. Independently adapt editorial intent, frame arithmetic, transition risk and spring validation. Reject fixed 22-frame idle ceiling, mandatory fast pacing, fixed palette, mandatory metaphors and approval stages. External license unverified; no upstream code or assets vendored. Comparative benchmark pending.
+
+## Integrated context contract (I03)
+Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
+- Reads: S01 claim ledger, S02 intent, S47 palette and S14 timeline.
+- Proposed writes: semantic graphic layers, exact copy and cue intervals.
+- Coordinate with: S48/S17/S18/S19.
+- Invariant: Preserve factual qualifiers, actual reading time and action visibility; no mandatory overlay quotas.
+- On change: trace affected consumers, reconcile locks and baseline revisions, invalidate affected proofs, and retest relevant joins. Actual integrated benchmark NOT_RUN.
