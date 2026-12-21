@@ -4,13 +4,13 @@ Normative extension of ../AGENTS.md for S01 onward. Logical contract, not a runt
 ## Canonical state domains
 | Domain | Primary contributors | Shared state |
 |---|---|---|
-| narrative | S01, S02, S03, S14 | beat, intent, claims, knowledge, emotion, canon |
+| narrative | S01, S02, S03, S14 | beat, primary/secondary subject, intent, claims, knowledge, emotion, causal proposition, event/state transitions, canon |
 | identity | S04, S06, S20, S21, S25, S26, S27, S28, S30, S49 | entity ID, anatomy, wardrobe, intrinsic design |
 | action | S08, S09, S10, S22, S23, S24, S29, S36, S37, S39, S40 | pose, velocity, support, contact, ownership, causal events |
 | space | S07, S11, S31, S32, S33, S34, S35, S41, S42, S48, S50 | location, anchors, units, topology, scale, continuity |
 | surface | S05, S12, S38, S44, S45, S46, S47 | material, wetness, weather, light, atmosphere, color |
-| presentation | S13, S15, S16, S43 | camera, projection, occlusion, focus, graphic and effect timing |
-| delivery | S17, S18, S19 | audio samples, frame mapping, render versions, evidence |
+| presentation | S13, S15, S16, S43 | shot purpose, camera, projection, occlusion, focus, state-specific visual coverage, quantitative encoding state and label-safe region, typography, graphic and effect timing |
+| delivery | S17, S18, S19 | audio samples, frame mapping, render versions, per-shot and normal-speed review evidence, evidence limits |
 All contributors may read relevant domains and propose cross-domain updates. S41 checks continuity across all domains; S19 audits all. Project owner and approved locks govern changes, not role rank.
 
 ## Record semantics
@@ -36,6 +36,18 @@ These invariants constrain consistency, not artistic style or mandatory implemen
 4. Apply approved changes to canonical records, not duplicate copies. Detect stale baseline revisions and reconcile before overwrite.
 5. Invalidate only affected renders, proofs and downstream state; inspect adjacent shots and revalidate coupled constraints. Record remaining unknowns and regression evidence.
 Independent tasks may run concurrently if writes do not conflict; coupled updates require explicit reconciliation. No new orchestration service required.
+
+## Cross-skill collaboration contract
+
+For a scoped task, identify the canonical state record, its revision, the competency that may propose each field, the consumers that need the field, the invariant it must preserve and the evidence that can verify it. A consultation link is a discovery hint, not proof that the skill was read or that the consumer used the result. Load only skills that own or materially consume the changed fields. Consultation may be reciprocal; authority remains with the canonical record and applicable owner locks. Do not recursively activate every linked skill. Revisit a consumer only when its input field, revision or invariant changes.
+
+Across repositories, keep responsibilities directional and traceable: Skill2D owns reusable knowledge and method; Asset2D owns immutable reusable asset source and its interface/compatibility/provenance; WORLD-EXPLAINED owns episode-specific intent, instances, version locks and production evidence. A project references a precise asset and knowledge revision; an asset may cite a minimum compatible method/interface contract but must not depend on an episode. Production feedback may update Skill2D or Asset2D only after its evidence and applicability are recorded. This avoids duplicated authority and project-to-library dependency cycles.
+
+### Illustrative running-tap coverage, not a universal liquid template
+
+For a narrated running tap, S01 specifies the proposition and phrase-time interval; S02/S04 select a visual treatment; S37 defines tap and basin geometry/contact surfaces; S10/S39 describe the chosen flow assumptions and event; S12/S46 define water/steel/ceramic light response; S11/S42 reconcile basin, camera and scale; S09/S40 animate the continuous stream and restrained splash; S13/S48 stage a readable insert; S14 aligns the cut to the locked words; S17 creates only motivated water/room sound; S18 renders the shared implementation; S19 audits the actual integrated result. One canonical flow event and one scoped time mapping feed those consumers; the sounds or highlights do not cause a second flow event. A changed stream contact or source timing invalidates the affected splash, reflections, Foley and neighboring edit join, not unrelated SC01 shots.
+
+The reusable lesson is to route source, geometry, force/flow, surfaces, light, camera, time, edit and sound through shared event fields; the stream artwork itself remains project-specific. Transfer to rain, a river, an aquarium or a beverage requires new boundary conditions and visual intent. Those transfer tests remain separate from this example and must not be marked PASS until rendered and reviewed.
 ## Worked example (illustrative, NOT_RUN)
 Event E-contact: character C01 steps into puddle P01 at world time 12.4 s; shot mapping defines presentation time. S24/S26 supply foot contact and support, S10/S39 derive water displacement and splash, S38 supplies wetness, S27/S44 update garment and material state, S46 derives reflection, S17 aligns Foley, S13/S42 project action, S14 preserves editorial mapping, S41 carries wetness to next shot, S19 reviews actual playback. If contact moves, all dependent timing and geometry must be reconsidered; camera-only change does not move the world event. No mandatory splash if contact does not physically or artistically warrant it.
 ## Validation

@@ -190,6 +190,90 @@
         "S50"
       ],
       "condition": "Only when this state is relevant to the scoped task; canonical approved record is authority."
+    },
+    {
+      "state": "narrative.visual-intent",
+      "proposers": [
+        "S01",
+        "S02"
+      ],
+      "consumers": [
+        "S03",
+        "S04",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S19",
+        "S48",
+        "S49",
+        "S50"
+      ],
+      "condition": "Carry the proposition, primary/secondary subject, audience knowledge, explicit-versus-implicit meaning and audio anchor only for the scoped beat. A consulted skill proposes a visual treatment; it does not silently alter locked speech or factual canon."
+    },
+    {
+      "state": "physical.interaction-event",
+      "proposers": [
+        "S10",
+        "S37",
+        "S39",
+        "S40"
+      ],
+      "consumers": [
+        "S09",
+        "S12",
+        "S13",
+        "S14",
+        "S17",
+        "S18",
+        "S19",
+        "S41",
+        "S42",
+        "S44",
+        "S46"
+      ],
+      "condition": "Use only relevant event fields: source, object state, contact/surface, force or flow assumptions, world time, material response and visual/audio consequences. A consumer must not replay the same causal event; timing or contact edits invalidate only affected motion, light, sound and continuity proofs."
+    },
+    {
+      "state": "explanatory.system-model",
+      "proposers": [
+        "S01",
+        "S10",
+        "S11",
+        "S37"
+      ],
+      "consumers": [
+        "S02",
+        "S03",
+        "S04",
+        "S09",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S18",
+        "S19",
+        "S41",
+        "S42",
+        "S48",
+        "S49",
+        "S50"
+      ],
+      "condition": "Separate documented mechanism, conditional scenario, teaching simplification and metaphor. When the proposition changes over time, describe the scoped baseline, initiating event, response and result or unresolved hold; consumers share one model revision and scope. Labels, paths, camera moves and sounds cannot upgrade an abstraction into a physical claim."
+    },
+    {
+      "state": "presentation.quantitative-encoding",
+      "proposers": [
+        "S01",
+        "S15"
+      ],
+      "consumers": [
+        "S04",
+        "S13",
+        "S14",
+        "S19"
+      ],
+      "condition": "When a number and shape encode the same quantity, derive both from one value at one presentation time; state units/scope and uncertainty, use fractional geometry when quantization would misstate the value, reserve label-safe bounds, and verify their agreement in the actual render. This is a conditional guidance link, not a required visual form or proof of semantic discovery."
     }
   ]
 }

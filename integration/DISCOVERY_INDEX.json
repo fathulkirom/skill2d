@@ -12,7 +12,15 @@
         "dialogue",
         "narration",
         "cerita",
-        "naskah"
+        "naskah",
+        "primary subject",
+        "secondary subject",
+        "causal proposition",
+        "visual carrier",
+        "state transition",
+        "baseline event response result",
+        "numeric visual encoding",
+        "quantitative narrative claim"
       ],
       "status": "draft"
     },
@@ -25,7 +33,11 @@
         "genre",
         "audience",
         "intent",
-        "konsep"
+        "konsep",
+        "narrative-led visual treatment",
+        "object-led storytelling",
+        "environment-led storytelling",
+        "visual state progression"
       ],
       "status": "draft"
     },
@@ -38,7 +50,11 @@
         "blocking",
         "staging",
         "action",
-        "adegan"
+        "adegan",
+        "shot purpose",
+        "state change staging",
+        "object-led coverage",
+        "cause-and-effect sequence"
       ],
       "status": "draft"
     },
@@ -51,7 +67,11 @@
         "style",
         "design",
         "visual",
-        "grammar"
+        "grammar",
+        "visual grammar variation",
+        "environmental composition",
+        "typography contrast",
+        "integrated visual hierarchy"
       ],
       "status": "draft"
     },
@@ -63,7 +83,11 @@
         "canvas",
         "illustration",
         "contours",
-        "gambar"
+        "gambar",
+        "editable cinematic background",
+        "perspective environment layers",
+        "legible SVG typography",
+        "visual state progression"
       ],
       "status": "draft"
     },
@@ -155,7 +179,13 @@
         "lens",
         "cinematography",
         "framing",
-        "kamera"
+        "kamera",
+        "shot coverage",
+        "foreground background staging",
+        "per-beat visual progression",
+        "contrast and frame readability",
+        "numeric-to-visual consistency",
+        "frame-safe quantitative label"
       ],
       "status": "draft"
     },
@@ -167,7 +197,13 @@
         "cuts",
         "timeline",
         "montage",
-        "penyuntingan"
+        "penyuntingan",
+        "causal event editing",
+        "narrative shot coverage",
+        "repeated card audit",
+        "state progression at normal speed",
+        "time-varying indicator state",
+        "label and bar agreement over time"
       ],
       "status": "draft"
     },
@@ -180,7 +216,15 @@
         "typography",
         "data",
         "text",
-        "tipografi"
+        "tipografi",
+        "integrated typography",
+        "contrast over environment",
+        "narrative information hierarchy",
+        "card repetition audit",
+        "quantitative visual encoding",
+        "fractional bar state",
+        "numeric indicator consistency",
+        "meter label overlap"
       ],
       "status": "draft"
     },
@@ -228,7 +272,15 @@
         "defects",
         "quality",
         "evidence",
-        "review"
+        "review",
+        "per-shot contact sheet",
+        "normal-speed visual rhythm",
+        "frame legibility",
+        "causal state audit",
+        "evidence scope",
+        "numeric indicator consistency",
+        "meter label overlap",
+        "actual-output quantitative-state audit"
       ],
       "status": "draft"
     },
