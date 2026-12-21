@@ -19,6 +19,9 @@ Implement a code-drawn cafe street with articulated human, bicycle, rain, cohere
 ## Research
 Official remotion-dev/skills version 4.0.550: skills/remotion-best-practices/SKILL.md blob a2cc76c821effcb1e2d92e595eb6ded191502b27 and skills/remotion-render/SKILL.md blob ae9df7f834a62cc867335cd333d07f7affa5c964 inspected. Independently adapt version-aware documentation routing, explicit composition selection, bundled browser, preview and render authorization. Detailed markup and multimedia references, license verification and comparative benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Render the same scoped sequence at pinned revisions and keep decoded proof distinct from artistic acceptance.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03/S09 shot plans, S11/S42 projection, S14 EDL and S17 audio.

@@ -20,6 +20,9 @@ Two distinct adults converse in a cafe. One notices an unexpected message, shift
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected in part. Independently adapt head-local landmarks, view-dependent visibility and coordinated motion. Reject 3D skeleton/ray marching, fixed facial ratios, compulsory smile and logo-motion timing quotas. Additional independent facial acting references, license verification and comparative benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use A01 feature semantics and S30 landmarks for shape, blink and profile-specific occlusion.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 identity, S03/S22 acting intent, S17 measured speech.

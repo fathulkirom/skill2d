@@ -240,7 +240,9 @@
         "anatomy",
         "joints",
         "proportions",
-        "anatomi"
+        "anatomi",
+        "anatomy dissection",
+        "pembedahan anatomi"
       ],
       "status": "draft"
     },
@@ -253,7 +255,9 @@
         "gaze",
         "lip",
         "sync",
-        "wajah"
+        "wajah",
+        "eyelid",
+        "kelopak mata"
       ],
       "status": "draft"
     },
@@ -277,7 +281,11 @@
         "ik",
         "fk",
         "constraints",
-        "sendi"
+        "sendi",
+        "joint gap",
+        "sambungan berlubang",
+        "continuous contour",
+        "corrective shape"
       ],
       "status": "draft"
     },
@@ -300,7 +308,9 @@
         "hand",
         "fingers",
         "grip",
-        "tangan"
+        "tangan",
+        "thumb opposition",
+        "ruas jari tangan"
       ],
       "status": "draft"
     },
@@ -312,7 +322,9 @@
         "heel",
         "toe",
         "contact",
-        "kaki"
+        "kaki",
+        "heel strike",
+        "ruas jari kaki"
       ],
       "status": "draft"
     },
@@ -323,7 +335,9 @@
         "costume",
         "clothing",
         "fabric",
-        "pakaian"
+        "pakaian",
+        "garment penetration",
+        "pakaian menembus tubuh"
       ],
       "status": "draft"
     },

@@ -21,6 +21,9 @@ Create a cafe adjoining a street with calibrated doors, tiled floor, two adults,
 ## Research
 SKILL2D S11 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt construction guides, cross-contours, surface-following patterns and coherent vanishing directions. Reject fixed depth-cue quotas, universal anatomical ratios and simplistic lens inference. Independent projection-specific skill comparison, mathematical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Project stable anatomical landmarks and explicitly redraw revealed surface contours.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S11 world anchors, S13 camera, S31–S37 geometry.

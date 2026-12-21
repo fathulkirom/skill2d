@@ -21,6 +21,9 @@ Three distinct adults appear across cafe, street and home, with changing lightin
 ## Research
 SKILL2D S06 and WORLD-EXPLAINED .agents/skills/professional-art-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently integrate model sheets, calibrated scale and state continuity; exclude episode-specific numerical assumptions and mandatory asset banks. Independent external character identity skill comparison, license verification where applicable and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Keep stable identifiers and asymmetries across view and proportion variants; never overwrite locked identity.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04 approved design, S06/S20 landmarks, S41 chronology and S27/S28 mutable appearance.

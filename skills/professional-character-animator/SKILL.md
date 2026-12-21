@@ -21,6 +21,9 @@ A person walks toward a table, stops, reaches for a cup, lifts it, drinks, sets 
 ## Research
 arlinamid/draw-better-svg references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f inspected. Independently adapt joint attachment, animation principles, risk-window inspection and motion-ready structure. Reject logo timing presets, fixed lag/amplitude quotas, mandatory CSS workflow and 3D methods. MIT metadata previously observed; license file not verified. No upstream code or assets vendored. Further external comparison and actual benchmarks pending.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Drive deformation and anchors from the solved pose, then check adjacent frames and seek parity.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S03 action intent, S06 identity, S23 constraints and S10 physical state.

@@ -22,6 +22,9 @@ An adult lifts two visually identical boxes with different assumed masses, carri
 ## Research
 SKILL2D S10 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently extend support, force and load-transfer reasoning; reject fixed proportions, 3D construction and neck-position proxy as universal balance test. Independent biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use coupled balance and support measurements to vet the body response, not just silhouette similarity.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S10 physical assumptions, S20 anatomy, S24 support and S37 load.

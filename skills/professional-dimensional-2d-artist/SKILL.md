@@ -22,6 +22,9 @@ Create a rainy cafe interior overlooking a street, with foreground window frame,
 ## Research
 SKILL2D S42 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt coordinated depth cues, form shading and contact grounding. Reject fixed cue counts, fixed shading zones, 3D construction requirements and simplistic lens inference. Independent dimensional 2D skill comparison, optical reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Read the scope of view-specific depth handoffs and do not sort crossing limbs as whole actors.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S42 projection, S12 light, S45 atmosphere, S13 focus and S41 state.

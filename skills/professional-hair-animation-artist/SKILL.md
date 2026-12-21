@@ -19,6 +19,9 @@ Two adults with short textured hair and a long tied hairstyle walk outside, turn
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S27 inspected. Independently adapt overlapping action and anchored material motion. Reject fixed lag/amplitude quotas and mandatory CSS workflow. Independent hair illustration/animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Drive scalp-attached locks from A01 landmark/pose state; do not bake hairstyle into the head controls.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 hairstyle, S21 head pose, S10 acceleration and S38 wind.

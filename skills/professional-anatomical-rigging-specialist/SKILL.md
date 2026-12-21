@@ -19,6 +19,9 @@ Clothed adult reaches for cup, grips it, lifts it, turns, sets it down and sits.
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/motion.md blob cee68b2beb5ceda08b94408f41e5d88f9692653f and SKILL2D S20 inspected. Independently derive planar FK/IK and contact constraints; reject fixed sample counts, CSS-only workflow and 3D skeleton. Independent external rigging skill comparison and license verification pending; no upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Solve shared joint landmarks in one space; apply corrective contours independently of rigid bone lengths.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 landmarks, S08 poses, S29 support and S37 anchors.

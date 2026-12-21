@@ -22,6 +22,9 @@ An adult opens a laptop, presses a key, picks up a ceramic cup, pours water into
 ## Research
 SKILL2D S25 and arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected. Independently adapt construction masses, cross-contours, surface-following detail and motivated shading. Reject 3D construction requirements, universal light-zone counts and fixed depth-cue quotas. Independent prop illustration skill comparison, functional reference and license verification, and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use the same resolved hand or prop anchor as the actor and recheck occlusion through the contact interval.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S50 design intent, S25 grip, S32 support geometry and S10 mass assumptions.

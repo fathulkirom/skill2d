@@ -20,6 +20,9 @@ Design two distinct adults with different builds and clothing, show each standin
 ## Research
 External arlinamid/draw-better-svg SKILL.md blob ff0aa350836870728c2cd538a0fa8df445ceab40 and references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected (latter partially). Independently adapt landmark-based construction and joint/view checks; explicitly exclude implicit 3D skeleton, ray marching, bundled code, fixed anatomical ratios and mandatory review server. MIT metadata observed; license file verification pending. No external source text or assets vendored. Actual benchmark NOT_RUN.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Separate actor identity from pose, projection and costume before publishing anatomy handoffs.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S04/S30 identity and S20 anatomy, S08 pose requirements.

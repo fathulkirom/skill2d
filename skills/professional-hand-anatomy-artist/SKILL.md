@@ -19,6 +19,9 @@ A clothed adult writes a note, picks up a handled cup, types a short message and
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S23 inspected. Independently adapt knuckle landmarks, finger articulation and contact constraints. Reject upstream 3D skeleton, ray marching and fixed anatomical ratios. Independent hand anatomy and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use A07 finger and thumb opposition anchors to drive the grip and the contact evidence.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 anatomy, S23 rig, S37 object geometry and S22 intent.

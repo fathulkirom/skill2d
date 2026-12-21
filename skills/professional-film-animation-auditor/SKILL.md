@@ -22,6 +22,9 @@ Audit a code-drawn cafe sequence with seeded defects: foot sliding, wrong prop o
 ## Research
 WORLD-EXPLAINED cfeebda5601caa1227567012e7bfa55c6d535e55 .agents/skills/professional-film-auditor/references/playbook.md inspected. salomonMuriel/media-production-skills skills/video-director/SKILL.md blob 614a9e4023e5fd5f7d884b8081c8f0a495451a11 partially inspected and references/qa.md blob f6e8b438d013649c279e953c82121b1c8936f75b inspected. Independently adapt evidence strips, comprehension tests, candidate defect scans and naturalness review. Reject single-review limits, mandatory critics, fixed pacing, blanket stylistic bans and paid judges. License file verification pending; no upstream code or assets vendored. Comparative benchmark NOT_RUN.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use the per-group evidence matrix for joint, geometry, contact and naturalness review; report each untested view separately.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: All relevant specialist state, approved baseline and actual artifacts.

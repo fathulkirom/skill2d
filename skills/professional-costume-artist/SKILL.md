@@ -20,6 +20,9 @@ Two adults wearing distinct fitted cotton shirt and loose jacket walk, sit, reac
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md blob 131da1575b78dc4998e9cb203b96a031867e1561 partially inspected and SKILL2D S20 inspected. Independently adapt cross-contour pattern deformation, volume and pose-specific construction. Reject fixed proportions, 3D construction requirements and copied implementation. Independent costume and cloth-animation skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Fit garment ease against the canonical surface, with distinct seam, contact and fold parameters.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S30 wardrobe identity, S20 anatomy, S23 pose and S38 weather.

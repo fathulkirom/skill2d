@@ -20,6 +20,9 @@ An adult in flexible shoes walks across a sidewalk, climbs a step, pivots and st
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 and SKILL2D S24 inspected. Independently adapt ankle landmarks, heel/instep construction and terrain contact. Reject upstream 3D skeleton, ray marching and fixed ratios. Independent foot anatomy/biomechanics and external skill comparison, license verification and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Use A11 heel, support, arch and toe landmarks before attaching footwear or driving sole contact.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 foot anatomy, S24 gait, S11 terrain and S27 footwear.

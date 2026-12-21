@@ -20,6 +20,9 @@ Two distinct clothed adults with different builds enter a cafe, sit and reach fo
 ## Research
 arlinamid/draw-better-svg plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md blob 3eee10fd27ea74d30da1f378957544420816b7c2 inspected. Independently adapt landmark preservation, asymmetric contour rhythm and pose sheets. Reject upstream 3D skeleton, ray marching, fixed ratios and gender stereotypes. License file verification and additional independent anatomy reference comparison pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](./ANATOMY_A01_A12.md). Use this canonical protocol for A01–A12 decisions, test boundaries and downstream readers.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S06/S30 identity, S08 pose, S23 constraints and S29 support.

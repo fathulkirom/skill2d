@@ -19,6 +19,9 @@ Two distinct adults traverse a cafe sidewalk, accelerate, stop, turn, climb stai
 ## Research
 SKILL2D S08 and WORLD-EXPLAINED .agents/skills/professional-animation-director/references/playbook.md at cfeebda5601caa1227567012e7bfa55c6d535e55 inspected. Independently extend contact scheduling, gait phase and terrain adaptation. External independent locomotion skill and biomechanics reference comparison, license verification where applicable, and actual benchmark pending. No upstream code or assets vendored.
 
+## A01–A12 anatomy handoff
+[Canonical anatomy and surface integration protocol](../professional-human-anatomy-artist/ANATOMY_A01_A12.md). Measure native support and contact landmarks before projection; distinguish sole rock, toe-off and slip.
+
 ## Integrated context contract (I03)
 Follow [root authority](../../AGENTS.md) and [shared production context](../../integration/SHARED_PRODUCTION_CONTEXT.md). Use existing canonical records.
 - Reads: S20 anatomy, S11 terrain, S29 load and S26 sole geometry.
